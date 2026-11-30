@@ -1,5 +1,4 @@
 deck,commander,bracket,played,won,draw,lost,type,W,U,B,R,G,identity,artist,plane,moxfield,themes,location
-The Sound of Colours,Abigale,low,0,0,0,0,Unfinished,TRUE,FALSE,TRUE,FALSE,FALSE,Orzhov,Mark Zug,Arcavios,PAkeaScPV0-_y5DyNE8khw,lifelink&colours,Brighton
 Symbiosis,Abomination of Llanowar,mid,14,8,0,6,LGS,FALSE,FALSE,TRUE,FALSE,TRUE,Golgari,Vincent Proce,Dominaria,n5_lUaLKukO3Ws6D2c3tvA,elves,Brighton
 In The Blink Of Time,Abuelo,mid,1,0,0,1,LGS,TRUE,TRUE,FALSE,FALSE,FALSE,Azorius,Victor Adame Minguez,Ixalan,EljY3Na7l0WaPysXIttfNA,blink,Ennepetal
 Clueing for Looks,Sophia,mid,2,1,1,0,LGS,FALSE,TRUE,FALSE,FALSE,TRUE,Bant,Campbell White,Ravnia,olB3hqF_4k26-YAFuVkufw,clues,Ennepetal
@@ -11,7 +10,6 @@ Gems of the Planescape,Codie,mid,0,0,0,0,Unfinished,TRUE,TRUE,T,T,TRUE,WUBRG,Ste
 Through All Of Time,Amy&11,mid,0,0,0,0,Unfinished,TRUE,TRUE,FALSE,TRUE,FALSE,Jeskai,Greg Staples&Justyna Dura,Tardis&Tardis,gwePuLEanUmQLZxmR6Rj_Q,suspend,Brighton
 Enchanted to Meet You,Anikthea,mid,8,4,1,3,LGS,FALSE,FALSE,TRUE,TRUE,FALSE,Abzan,Magali Villeneuve,Theros,D7fsR8drH0agux6bpYfvLQ,enchantress,Brighton
 Sleep Through The Apocalypse,Archelos,mid,0,0,0,0,Unfinished,FALSE,TRUE,TRUE,FALSE,TRUE,Sultai,Dan Murayama Scott,Bloomburrow,dVo-Yw1-x02eeyxdinXQCw,regenerate,Brighton
-Postmortem Valor,Aryel,mid,0,0,0,0,Unfinished,TRUE,FALSE,TRUE,FALSE,FALSE,Orzhov,Grzegorz Rutkowski,Dominaria,ACn-LbtdDUGFROCaNdMrnA,knights,Brighton
 Therizinosaur Nursery,Atla,mid,11,3,1,7,LGS,TRUE,FALSE,FALSE,TRUE,TRUE,Naya,Ekaterina Burmak,Ixalan,Ea_PikFnwEe1gc7ruQFJWw,stax,Brighton
 Dungeons & Angels,Bane,mid,0,0,0,0,Unfinished,TRUE,TRUE,TRUE,FALSE,FALSE,Esper,Billy Christian,Forgotten Realms,QomJJkNFoUGqgWUuRu7pjQ,dungeons&angels,Ennepetal
 The Hand That Feeds,Beamtown Bullies,mid,0,0,0,0,Unfinished,FALSE,FALSE,TRUE,TRUE,TRUE,Jund,Tyler Jacobson,New Capenna,j0IBfAzGS0SFyCtNaENDGA,gifts,Ennepetal
@@ -26,8 +24,6 @@ We Are Legion,Brigid,mid,0,0,0,0,Unfinished,TRUE,FALSE,FALSE,FALSE,TRUE,Selesnya
 Fantastic!,Clara Oswald & The Ninth Doctor,2,6,2,2,2,LGS,FALSE,TRUE,FALSE,FALSE,TRUE,Grixis,Colin Boyer&Marta,Tardis&Tardis,B3Inuu0IU0q9tuKeDVvygw,monarch&upkeeps,Brighton
 Lesson Learned,Cormela,mid,1,0,0,1,Unifinished,FALSE,TRUE,TRUE,TRUE,FALSE,Grixis,Bram Sels,New Capenna,Wa-aI1ACk0OtQtq8UFhDxw,theft&cascade,Ennepetal
 Pride of the House,Daghatar,mid,1,0,0,1,LGS,TRUE,FALSE,TRUE,FALSE,TRUE,Abzan,Zack Stella,Tarkir,NPCHSG_h9EiLYZzDMHgRhA,counters,Brighton
-Smeltery,Dalakos,low,0,0,0,0,Unfinished,FALSE,TRUE,FALSE,TRUE,FALSE,Izzet,Ryan Pancoast,Theros,Wcn-zNyk_EWm4aUAJ9PshQ,artifacts,Brighton
-Scared Birds,Derevi,mid,0,0,0,0,Unfinished,TRUE,TRUE,FALSE,FALSE,TRUE,Bant,Michael Komarck,Alara,C5bWi7j7VkCEDb58fKP_-Q,birds,Brighton
 Pest Garden,Dina,mid,2,1,1,0,LGS,FALSE,FALSE,TRUE,FALSE,TRUE,Golgari,Pauline Voss,Arcavios,gbHDnoq0ukuzR1RP-4in-g,counters,Brighton
 Meet the Doggo,Dogmeat,mid,0,0,0,0,LGS,TRUE,FALSE,FALSE,TRUE,TRUE,Naya,Kieran Yanner,Fallout,w-V3IKcL60mHXq_lmZw1qA,equipment,Ennepetal
 Sleeper,Eddie Brock,low,0,0,0,0,Unfinished,FALSE,FALSE,TRUE,TRUE,TRUE,Jund,Greg Staples,Earth,ouN0T8AVAkGqVmBqXP-Ifw,sacrifice,Brighton
@@ -72,7 +68,6 @@ The Weatherlight is Under Construction,Jhoira,high,9,0,1,8,Unfinished,FALSE,TRUE
 Undercity Palace,Kadena,mid,6,1,2,3,LGS,FALSE,TRUE,TRUE,FALSE,TRUE,Sultai,Caio Monteiro,Tarkir,LGds2ftYTkaqJJJMBDpQCw,morph,Brighton
 Stegosaurus Combat Behaviour,Kalamax,mid,12,4,0,8,LGS,FALSE,TRUE,FALSE,TRUE,TRUE,Temur,Nicholas Gregory,Ikoria,NfyGFCgkIkK9D-uWsk98pA,Zada&voltron&vehicles&copy&adventures&combat,BrightonR
 Centaur for Disease Control,Karador,mid,7,2,0,5,LGS,TRUE,FALSE,TRUE,FALSE,TRUE,Abzan,Laura Plansker,Theros,LRVblcVLPUK-Kmn4TRrq0w,poison&-1/-1 counters,Brighton
-Tapajos Jungle,Kaseto,mid,0,0,0,0,Unfinished,FALSE,TRUE,FALSE,FALSE,TRUE,Simic,Aaron Miller,Kamigawa,OuB9Zt9n4kmLE-yCVrfmKg,snakes,Brighton
 Dawnheart,Katilda and Lier,mid,0,0,0,0,Unfinished,TRUE,TRUE,FALSE,FALSE,TRUE,Bant,Justyna Dura&Justyna Dura,Innistrad&Innistrad,pQQtTeBzeUupUqcGz-uz-w,spellslinger&humans,Ennepetal
 Whispering Woods,Kaust,low,0,0,0,0,Unfinished,TRUE,FALSE,FALSE,TRUE,TRUE,Naya,Volkan Baǵa,Ravnica,38hg2qMxg0-OkRKrYSX1ow,morph,Brighton
 Nine Gates of Hell,Keene,low,0,0,0,0,Unfinished,FALSE,TRUE,TRUE,FALSE,TRUE,Sultai,Nils Hamm,Forgotten Realms,4uZKuwjmfkihEJ2QcV6Z0g,gates,Brighton
@@ -106,11 +101,11 @@ Olivia's Seaside Retreat,Olivia,mid,0,0,0,0,Unfinished,FALSE,FALSE,TRUE,TRUE,FAL
 Quest for Creation,Omnath,mid,0,0,0,0,Unfinished,TRUE,TRUE,FALSE,TRUE,TRUE,Altruism,Uta Natsume,Zendikar,hYAGI9mdqkmt1erS9qG4uQ,quests,Ennepetal
 Savage Her Reply,Oona,mid,0,0,0,0,Unfinished,FALSE,TRUE,TRUE,FALSE,FALSE,Dimir,Mila Pesic,Lorwyn,aWdELFwBJE6SbHkzffMS7w,faeries&flash,Ennepetal
 Scrapyard,Oskar,low,0,0,0,0,Unfinished,FALSE,TRUE,TRUE,FALSE,FALSE,Dimir,New Capenna,Leonardo Santanna,r1_5E726EUyv6T07i4AJmg,discard,Brighton
-CpG Dinucleotides,Otrimi,mid,10,1,1,8,LGS,FALSE,TRUE,TRUE,FALSE,TRUE,Sultai,Victor Adame Minguez,Ikoria,huEOD7HpdU2by-g5oy0cAw,mutate&copy,Brighton
-Thyreophora Combat Behaviour,Owen&Blue,mid,1,0,0,1,LGS,FALSE,TRUE,FALSE,TRUE,TRUE,Temur,Jaroslav Kosmina&Jaroslav Kosmina,Jurassic Park&Jurassic Park,GOKEr4tLOEWcedOt977e_g,fighting&dinosaurs,Brighton
-The Stack Is Your Wonderland,Parnesse,mid,15,2,1,12,LGS,FALSE,TRUE,TRUE,TRUE,FALSE,Grixis,Svetlin Velinov,New Capenna,FxogC8HyLESeMO0RKeZ5iQ,chaos&coin flip,Brighton
-A Shrine to Gallifrey,Peri Brown & The Fourteenth Doctor,mid,4,1,2,1,LGS,TRUE,TRUE,FALSE,TRUE,TRUE,Altruism,Justyna Dura&Wangjie Li,Tardis&Tardis,s0waMyW5ukyNVx8EPgAv4g,doctors&arcane&shrines,Brighton
-Bouncing Through Brooklyn,Peter Parker,mid,0,0,0,0,Unfinished,TRUE,TRUE,FALSE,FALSE,TRUE,Bant,Thanh Tuấn,Earth,Ohhx3WzghEidNWvtAlPSHg,bounce&stax,Brighton
+CpG Dinucleotides,Otrimi,3,10,1,1,8,LGS,FALSE,TRUE,TRUE,FALSE,TRUE,Sultai,Victor Adame Minguez,Ikoria,huEOD7HpdU2by-g5oy0cAw,mutate&copy,Brighton
+Thyreophora Combat Behaviour,Owen&Blue,2,1,0,0,1,LGS,FALSE,TRUE,FALSE,TRUE,TRUE,Temur,Jaroslav Kosmina&Jaroslav Kosmina,Jurassic Park&Jurassic Park,GOKEr4tLOEWcedOt977e_g,fighting&dinosaurs,Brighton
+The Stack Is Your Wonderland,Parnesse,1,15,2,1,12,LGS,FALSE,TRUE,TRUE,TRUE,FALSE,Grixis,Svetlin Velinov,New Capenna,FxogC8HyLESeMO0RKeZ5iQ,chaos&coin flip,Brighton
+A Shrine to Gallifrey,Peri Brown & The Sixth Doctor,3,4,1,2,1,LGS,TRUE,TRUE,FALSE,FALSE,TRUE,Bant, Wangjie Li&Matt Stewart,Tardis&Tardis,s0waMyW5ukyNVx8EPgAv4g,doctors&arcane&shrines,Brighton
+Bouncing Through Brooklyn,Peter Parker,3,1,0,2,0,LGS,TRUE,TRUE,FALSE,FALSE,TRUE,Bant,Thanh Tuấn,Earth,Ohhx3WzghEidNWvtAlPSHg,bounce&stax,Brighton
 Civilisation,Phabine,mid,0,0,0,0,Unfinished,TRUE,FALSE,FALSE,TRUE,TRUE,Naya,Ryan Pancoast,New Capenna,KobdigWUs0WxN8XP9fuSJw,citizens&mill,Brighton
 Mother's Machines,Pia Nalaar,mid,0,0,0,0,Unfinished,FALSE,TRUE,FALSE,TRUE,TRUE,Temur,Bram Sels,Avishkar,/75RczxAbcEGZAn9d3P00nQ,energy,Ennepetal
 Siege,Piru,mid,0,0,0,0,Unfinished,TRUE,FALSE,TRUE,TRUE,FALSE,Mardu,Greg Staples,Dominaria,-nCX0TSSQUSQcv-6gntvdA,big butts&stuffy doll&poison,Ennepetal
@@ -156,13 +151,10 @@ Gathering Forces,Tomik,mid,0,0,0,0,Unfinished,TRUE,FALSE,TRUE,FALSE,FALSE,Orzhov
 The Blind Bandit Returns,Toph,mid,0,0,0,0,Unfinished,FALSE,FALSE,FALSE,TRUE,TRUE,Gruul,Brian Yuen,Beyond,NLKKFMOsGkubDtumXsj3dw,lands,Brighton
 Renfield's Keeper,Torens,mid,0,0,0,0,Unfinished,TRUE,FALSE,FALSE,FALSE,TRUE,Selesnya,Greg Staples,Innistrad,LcxznChE8kSkRATYm8-Cog,tokens,Brighton
 Need for Speed,Tsagan,mid,0,0,0,0,Unfinished,TRUE,FALSE,TRUE,TRUE,FALSE,Mardu,Brian Valeza,Muraganda,mBeQIecbD02LpR15DrrXsQ,combat,Brighton
-Mist Over Moors,Uril,mid,0,0,0,0,Unfinished,TRUE,FALSE,FALSE,TRUE,TRUE,Naya,Jaime Jones,Alara,ia8eO3Q8S0m_FBocTezI0g,enchantress,Brighton
 Excavation,Vazi,mid,0,0,0,0,Unfinished,FALSE,FALSE,TRUE,TRUE,TRUE,Jund,José Parodi,New Capenna,hSq0KzuFu0KCjNhyYX3fQQ,treasures,Ennepetal
 Ankle Shanker,Vial Smasher,low,0,0,0,0,Unfinished,FALSE,FALSE,TRUE,TRUE,FALSE,Rakdos,Borja Pindado,Tarkir,nC7UEqFsMEmU_Lj42jUSxQ,goblins&outlaws,Ennepetal
 Wolf in Sheep's Clothing,Vislor&The Second Doctor,mid,3,2,0,1,LGS,TRUE,TRUE,TRUE,FALSE,FALSE,Esper,Wangjie Li&Bryan Sola,Tardis&Tardis,fD7I-DpVe0eQ1xVii4L7cg,group hug&drawing cards,Ennepetal
-In Vitro,Volrath,mid,0,0,0,0,Unfinished,FALSE,TRUE,TRUE,FALSE,TRUE,Sultai,Heonhwa,Dominaria,CTykquhxYUegSVGMSnfDZg,poison,Brighton
 Tam's New Friends,Tam,mid,3,1,0,2,LGS,T,TRUE,TRUE,T,T,WUBRG,Aleksi Briclot,Archavios,27BleU9wSE-THUunFagFKA,superfriends,Brighton
-Desecrated,Yarok,mid,0,0,0,0,Unfinished,FALSE,TRUE,TRUE,FALSE,TRUE,Sultai,Jessica Rossier,Zendikar,x_kS9RTez0yyccIMyD22Yg,landfall&etb,Brighton
 Favours,Yume,low,0,0,0,0,Unfinished,TRUE,FALSE,FALSE,FALSE,FALSE,White,Hendry Iwanaga,Kamigawa,f4intwTQXU6ERyEya8ktRQ,stax,Brighton
 Tribble Adoption Centre,Zedruu,PreCon,1,0,0,1,proxied,TRUE,TRUE,FALSE,TRUE,FALSE,Jeskai,Mark Zug,Ikoria,OyJB7Ux9cUyQ8c9tzjDpzg,mutate&gifts,Ennepetal
 The Wola Sequence,Zimone,mid,4,1,1,2,LGS,FALSE,TRUE,FALSE,FALSE,TRUE,Simic,Sam Wolfe Connelly,Arcavios,LHhGpoY6M0OCX3Z-BmTgmw,landfall&counters&maths,Brighton
@@ -183,13 +175,12 @@ Let's All Get Along,Sen Triplets,mid,0,0,0,0,Unfinished,T,T,T,F,F,Esper,TMRWLND,
 Democracy,Karona&Marina,mid,0,0,0,0,Unfinished,T,T,T,T,T,WUBRG,David Robert Hovey&Scott Okumura&Jack Hughes,Dominaria&Duskmourn,3M2MHleQG0Wh0mx2gybPRg,rooms&enchantress,Brighton
 X Factor Investigations,Magik,mid,0,0,0,0,Unfinished,F,F,T,T,F,Rakdos,Fariba Khamseh,Earth-616,xT0E49KZQ0mLGMY92waTAQ,cascade,Brighton
 Imaginary Numbers,Doran,mid,0,0,0,0,Unfinished,T,F,T,F,T,Abzan,Carl Critchlow,Lorwyn,GcEv-q-gpUuhyFj9Zy3JGw,toughness&negative power,Brighton
-Missed It,Kira,mid,1,0,0,1,LGS,F,T,F,T,F,Boros,Pauline Voss,Deep Space Nine,GeMuwUl6RkaaCc2mwu4K-g,combat,Brighton
+Missed It,Kira,mid,5,1,1,3,LGS,F,T,F,T,F,Boros,Pauline Voss,Deep Space Nine,GeMuwUl6RkaaCc2mwu4K-g,combat,Brighton
 Quest for Ferengigar,Lara Croft,mid,0,0,0,0,F,T,T,F,T,Temur,Unfinished,Greg Staples,Earth,Cyqh_Z2brkO8d9itfAaJ4A,artifacts,Brighton
 This Landing Party Violates the Prime Directive,Pavel Chekov,mid,0,0,0,0,Unfinished,F,T,F,F,T,Simic,Matt Stewart,Earth,1uYAdgm0oEyXSF2nNqe8nw,landfall,Brighton
 Avenging K'Ehleyr,Worf,mid,0,0,0,0,Unfinished,T,F,T,T,F,Mardu,Flavio Greco Paglia,Qo'noS,YpbOtZGNXUGm13lwaT45iw,warriors&combat,Brighton
 Starfleet Academy,Kathryn Janeway,mid,0,0,0,0,Unfinished,T,T,F,T,F,Jeskai,Jason Pastrana,Earth,XIVdk03hpk67IZcRR1A1iQ,voltron,Brighton
 Assimilate Please,Locutus,mid,0,0,0,0,Unfinished,T,T,T,F,F,Esper,Anton Solovianchyk,Borg Cube,SQMpn53U3E2Xi0_xo28Msw,artifacts&borg,Brighton
-Counter Library,Perrie,mid,0,0,0,0,Unfinished,T,T,F,F,T,Bant,Joshua Raphael,New Capenna,S32Jqk3FoE282THYjseTOQ,counters,Brighton
 Family Fleet,Picard,mid,0,0,0,0,Unfinished,T,T,F,T,F,Jeskai,ason Pastrana,Enterprise,uHcKFWOAh06iM9u1cPi5-w,spacecraft,Brighton
-Liga Enterprise,Kirk,mid,0,0,0,0,proxied,T,T,F,F,T,Bant,Josh Newton,Enterprise,-NAcrWX9LUGVNl-zftzxOw,spacecraft,Brighton
-Peaceful Resolution Rejected,Sarek,mid,1,1,0,0,LGS,T,T,F,F,T,Bant,Oliver Barrett,Vulcan,ytb1X2dyPk-RflW5Ya-f3Q,counters&federation,Brighton
+Liga Enterprise,Kirk,mid,4,2,0,2,proxied,T,T,F,F,T,Bant,Josh Newton,Enterprise,-NAcrWX9LUGVNl-zftzxOw,spacecraft,Brighton
+Peaceful Resolution Rejected,Sarek,mid,4,1,0,3,LGS,T,T,F,F,T,Bant,Oliver Barrett,Vulcan,ytb1X2dyPk-RflW5Ya-f3Q,counters&federation,Brighton
