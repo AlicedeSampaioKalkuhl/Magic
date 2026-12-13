@@ -1,0 +1,130 @@
+    	Susan Foremane & the Twelfth Doctor 
+1 Alchemist's Refuge (LCC) 318
+1 Apex Devastator (M3C) 220
+1 Averna, the Chaos Bloom (CMR) 269
+1 Battle Mammoth (CLB) 818
+1 Bigger on the Inside (WHO) 115
+1 Captivating Cave (LCI) 268 *F*
+1 Círdan the Shipwright (LTC) 50
+1 Clara Oswald (WHO) 9 *F*
+1 Command Tower (C20) 264
+1 Dowsing Device / Geode Grotto (LCI) 146
+1 Dreamroot Cascade (VOW) 282
+1 Edric, Spymaster of Trest (CM1) 8 *F*
+1 Elrond of the White Council (LTC) 51
+1 Elvish Mystic (SLD) 805 *F*
+1 Emissary Green (CLU) 5
+1 Ensnared by the Mara (WHO) 84 *F*
+1 Erestor of the Council (LTC) 53
+1 Errant, Street Artist (SNC) 41
+1 Escape to the Wilds (OTC) 223
+1 Etali, Primal Storm (SLD) 1123
+1 Exotic Orchard (MIC) 173
+1 Flamekin Herald (CMR) 179
+1 Flaming Tyrannosaurus (WHO) 385 *F*
+3 Forest (ONE) 266 *F*
+1 Fractured Powerstone (PCA) 111
+1 Frontier Bivouac (WHO) 281
+1 Fyndhorn Elves (CMR) 228
+1 Galadriel, Elven-Queen (LTC) 3 *F*
+1 Gallifrey Council Chamber (WHO) 188
+1 Healing Technique (C21) 63
+1 Hit the Mother Lode (LCI) 404 *F*
+1 Ichor Elixir (MOC) 46
+1 Imoti, Celebrant of Bounty (CMR) 280
+1 Impending Flux (WHO) 87 *F*
+1 Iraxxa, Empress of Mars (WHO) 89
+3 Island (ONE) 263
+1 K-9, Mark I (WHO) 47
+1 Keeper of Secrets (40K) 78
+1 Llanowar Elves (SLD) 1129
+1 Loot, the Key to Everything (BIG) 21 *F*
+1 Maelstrom Wanderer (PCA) 101
+1 Messenger Jays (PLST) CN2-35
+1 Mind's Desire (C21) 123
+1 Mob Verdict (MKC) 33
+1 Model of Unity (LTC) 78
+3 Mountain (ONE) 265 *F*
+1 Opal Palace (C21) 306
+1 Orion (TRK) 288 *F*
+1 Path of the Animist (MOC) 38
+1 Path of the Enigma (MOC) 23
+1 Path of the Pyromancer (MOC) 34
+1 Plea for Power (LTC) 195
+1 Prisoner's Dilemma (MKC) 34
+1 Pyromancer's Goggles (C21) 259
+1 Replication Technique (C21) 31
+1 Return the Past (WHO) 697 *F*
+1 Rockfall Vale (WHO) 298
+1 Rogue's Passage (WHO) 299
+1 Rootbound Crag (WHO) 1102 *F*
+1 Rousing Refrain (OTC) 178
+1 Rugged Highlands (MOM) 271 *F*
+1 Sail into the West (LTC) 68
+1 Savvy Trader (OTC) 33
+1 Seize the Spotlight (OTC) 179
+1 Sol Talisman (MH2) 236 *F*
+1 Sonic Screwdriver (SLD) 803 *F*
+1 Spatial Anomaly (TRK) 296 *F*
+1 Split Decision (CNS) 25
+1 Start the TARDIS (WHO) 56
+1 Stolen Identity (NCC) 233
+1 Stormcarved Coast (WHO) 308
+1 Sulfur Falls (LCC) 354
+1 Sunbird's Invocation (SCD) 159
+1 Surge of Brilliance (WHO) 57 *F*
+1 Swarm Intelligence (HOU) 50
+1 Swiftwater Cliffs (DFT) 265 *F*
+1 TCRI Building (TMT) 189
+1 Temple of Abandon (WHO) 1114 *F*
+1 Temple of Epiphany (MOC) 433
+1 Temple of Mystery (WHO) 318
+1 Temple of the False God (WOC) 172
+1 Temur Battlecrier (PTDM) 228p
+1 The Lost and the Damned (40K) 129
+1 The Thirteenth Doctor (WHO) 609 *F*
+1 Thornwood Falls (EMA) 246
+1 Trap the Trespassers (LTC) 25
+1 Travel Through Caradhras (LTC) 44
+1 Trenzalore Clocktower (WHO) 190 *F*
+1 Truth or Consequences (WHO) 163
+1 U.S.S. Discovery, at Black Alert (TRK) 221
+1 Venture Forth (CLB) 683
+1 Wild-Magic Sorcerer (CLB) 816
+    Planes 
+1 Glimmervoid Basin (MOC) 143
+1 Hedron Fields of Agadeem (MOC) 146
+1 Jund (MOC) 148
+1 Reality Shaping (MOC) 155
+1 Selesnya Loft Gardens (MOC) 156
+1 Sokenzan (MOC) 157
+1 Spatial Merging (MOC) 158
+1 Stronghold Furnace (MOC) 160
+1 The Great Forest (MOC) 144
+1 Truga Jungle (MOC) 161
+1 Turri Island (MOC) 162
+1 Undercity Reaches (MOC) 163
+
+    In 
+1 Brass's Tunnel-Grinder / Tecutlan, the Searing Rift (LCI) 135
+1 Expropriate (PLST) CN2-30
+1 Genesis Storm (C18) 30
+1 Heartwood Crafter / Soul Tether (FRA) 105
+1 Illusion of Choice (CN2) 31
+1 Mox Tantalite (MH1) 226
+1 Orchard Elemental (CN2) 68
+1 Quandrix, the Proof (SOS) 218
+1 Selvala's Stampede (CN2) 71
+
+    Out 
+
+    Tokens 
+Alien Warrior 
+Eldrazi 
+Food 
+Goblin 
+Morph 
+Spawn 
+The Ring 
+Treasure 
+Wolf 

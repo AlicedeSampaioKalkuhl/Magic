@@ -1,0 +1,106 @@
+Primo, the Unbounded
+1 Additive Evolution (SOS) 139 *F*
+1 Ambitious Augmenter (SOS) 337 *F*
+1 Applied Geometry (SOS) 172
+1 Arcane Signet (SOC) 127
+1 Berta, Wise Extrapolator (SOS) 175
+1 Biomathematician (STX) 164
+1 Body of Research (STX) 168
+1 Charix, the Raging Isle (ZNR) 386 *F*
+1 Cloudfin Raptor (RVR) 37
+1 Command Tower (SOC) 129
+1 Dawnhart Mentor (MID) 179
+1 Deekah, Fractal Theorist (SOC) 193
+1 Deepglow Skate (SLD) 1093
+1 Duskshell Crawler (MH2) 156
+1 Elusive Krasis (GTC) 160
+1 Emil, Vastlands Roamer (SOS) 146
+1 Exotic Orchard (TDC) 360
+1 Experimental Aviator (KLD) 46
+1 Fathom Mage (PGTC) 162★ *F*
+1 Fertilid (CMR) 226
+1 Flooded Grove (SOC) 373
+1 Forest (SOS) 271 *F*
+4 Forest (SOS) 281
+2 Forest (SOS) 281 *F*
+1 Forest (SOS) 280 *F*
+1 Forgotten Ancient (SOC) 267
+1 Fractal Anomaly (SOS) 50
+1 Fractal Harness (SOC) 268
+1 Fractal Mascot (SOS) 189 *F*
+1 Fractal Summoning (STX) 187
+1 Fractalize (SOS) 51
+1 Full Flowering (C19) 32
+1 Geometric Nexus (C21) 77
+1 Great Forest Druid (ECL) 178 *F*
+1 Growth Curve (SOS) 193
+1 Hardened Scales (SOC) 272
+1 Hedron Crawler (OGW) 164
+1 Helium Squirter (RVR) 45
+1 Hinterland Harbor (SOC) 381
+1 Incubation Druid (NCC) 296
+1 Inspiring Call (PIP) 203
+1 Invigorating Surge (M21) 190
+1 Island (SOS) 268 *F*
+5 Island (SOS) 275
+1 Island (SOS) 275 *F*
+1 Island (SOS) 274 *F*
+1 Kalonian Hydra (MOC) 305
+1 Kosei, Penitent Warlord (NEC) 26
+1 Lattice Library (SOC) 40
+1 Leyline Invocation (STX) 136
+1 Lifecrafter's Gift (CMR) 240
+1 Lily Bowen, Raging Grandma (PIP) 79
+1 Mosswort Bridge (C21) 303
+1 Opal Palace (CMR) 352
+1 Ornithopter of Paradise (BLC) 281
+1 Oversimplify (SOC) 322
+1 Paradox Gardens (SOS) 258
+1 Path of Ancestry (SOC) 393
+1 Pensive Professor (SOS) 63 *F*
+1 Plaxcaster Frogling (C21) 226
+1 Quandrix Campus (SOC) 395
+1 Realm Seekers (J25) 705
+1 Restless Vinestalk (WOE) 307
+1 Roaring Earth (NEO) 204
+1 Rogue's Passage (SOC) 400
+1 Roiling Canopy (FRA) 187
+1 Sequence Engine (C21) 67
+1 Serpentine Curve (STX) 52
+1 Sigiled Starfish (PLST) ORI-73
+1 Simic Manipulator (GTC) 50
+1 Sodden Verdure (SOC) 406
+1 Sol Ring (SOC) 128
+1 Soul's Might (CMR) 257
+1 Study Hall (SOC) 407
+1 Sunshower Druid (BLB) 195
+1 Sweet-Gum Recluse (CLB) 835
+1 Temple of Mystery (SOC) 414
+1 Temple of the False God (SOC) 416
+1 Tester of the Tangential (SOS) 69 *F*
+1 Thijarian Witness (WHO) 111
+1 Threefold Thunderhulk (EOC) 145
+1 Topiary Lecturer (SOS) 165
+1 Tyranid Prime (40K) 145
+1 Unity of Purpose (OGW) 66
+1 Verdant Kraken (FRA) 118
+1 Vigean Graftmage (DIS) 35
+1 Wave Goodbye (LCC) 79
+1 Wild Hypothesis (SOS) 167
+1 Yavimaya Coast (SOC) 425
+1 Zameck Guildmage (PGTC) 209
+1 Zimone, All-Questioning (SOC) 340
+    In 
+1 Emergent Sequence (STX) 129
+1 Fractal Tender (SOS) 190
+1 Gyre Sage (MOC) 300
+1 Infested Roothold (DST) 76
+1 Paradox Zone (C21) 64
+    Out 
+Zameck Guildmage out 
+Duskshell Crawler out 
+Zimone, All-Questioning out 
+Fractal Mascot out 
+Fractal Summoning out 
+Sol Ring out 
+Arcane Signet out 

@@ -1,0 +1,189 @@
+    Codie, Ravenous Codex with Umori, the Collector
+        Deck
+1 Codie, Ravenous Codex (FRA) 431
+1 Abigale, Poet Laureate // Heroic Stanza (SOS) 170
+1 Aclazotz, Deepest Betrayal // Temple of the Dead (LCI) 88
+1 Adventurous Eater // Have a Bite (SOS) 72
+1 Akoum Warrior // Akoum Teeth (ZNR) 134
+1 Amareth, the Lustrous (CMR) 266
+1 Animal Attendant (TLE) 128 *F*
+1 Ashaya, Soul of the Wild (DSC) 170
+1 Biblioplex Tomekeeper (SOS) 247 *F*
+1 Blazing Firesinger // Seething Song (SOS) 109
+1 Bloom Tender (EVE) 66
+1 Blossom-Blessed Angel // Seed Suture (FRA) 3
+1 Boggart Trawler // Boggart Bog (MH3) 243
+1 Braids, Conjurer Adept (PLC) 36
+1 Burning-Tree Emissary (DDS) 55
+1 Cheerful Osteomancer // Raise Dead (SOS) 76
+1 Cradle Clearcutter (BRO) 198
+1 Dawnhart Rejuvenator (MID) 180
+1 Defacing Duskmage // Vandal's Edit (SOC) 45
+1 Defiler of Dreams (DMU) 46
+1 Defiler of Faith (DMU) 16
+1 Defiler of Flesh (DMU) 90
+1 Defiler of Instinct (DMU) 119
+1 Defiler of Vigor (DMU) 160
+1 Dirgur Focusmage // Braingeyser (SOC) 18
+1 Disciple of Freyalise // Garden of Freyalise (MH3) 250
+1 Diviner of Victory // Unwind History (FRA) 425 *F*
+1 Drowner of Truth // Drowned Jungle (MH3) 253
+1 Dryad Arbor (DSC) 273
+1 Elite Interceptor // Rejoinder (SOS) 12
+1 Elvish Mystic (M15) 173
+1 Elvish Spirit Guide (DMR) 157
+1 Emergency Phytomedic // Seed Suture (FRA) 130
+1 Emeritus of Abundance // Regrowth (SOS) 145
+1 Emeritus of Conflict // Lightning Bolt (SOS) 113
+1 Emeritus of Truce // Swords to Plowshares (SOS) 13
+1 Fatehold Chronologist // Peer Review (FRA) 133
+1 Galadriel, Light of Valinor (LTC) 498 *F*
+1 Generator Servant (PLST) M15-143
+1 Glasspool Mimic // Glasspool Shore (ZNR) 60
+1 Goblin Glasswright // Craft with Pride (SOS) 117
+1 Gold Myr (MRD) 180
+1 Golden Guardian // Gold-Forge Garrison (RIX) 179
+1 Great Forest Druid (ECL) 178
+1 Greenhouse Propagator (FRA) 104
+1 Hallway Heckler // Vicious Verse (FRA) 85
+1 Harmonized Trio // Brainstorm (SOS) 52
+1 Hoarding Broodlord (MOM) 110
+1 Hydroelectric Specimen // Hydroelectric Laboratory (MH3) 240
+1 Infirmary Healer // Stream of Life (SOS) 152
+1 Inga and Esika (MOM) 229
+1 Inspired Skypainter // Maestro's Gift (SOC) 48
+1 Iron Myr (MRD) 187
+1 Jadzi, Steward of Fate // Oracle's Gift (SOS) 55
+1 Joined Researchers // Secret Rendezvous (PSOS) 23p *F*
+1 Katilda, Dawnhart Prime (MID) 230 *F*
+1 Kellan, the Kid (OTJ) 213
+1 Kinnan, Bonder Prodigy (PIKO) 192p
+1 Kirol, History Buff // Pack a Punch (SOS) 198
+1 Konstrari Improviser // Soul Tether (FRA) 139
+1 Landscape Painter // Vibrant Idea (SOS) 56
+1 Leaden Myr (MRD) 191
+1 Llanowar Elves (EMA) 175
+1 Lorehold Archivist // Restore Relic (SOC) 49
+1 Mr. Foxglove (BLC) 6 *F*
+1 Naktamun Lorespinner // Wheel of Fortune (SOC) 33
+1 Ojer Axonil, Deepest Might // Temple of Power (LCI) 158
+1 Ojer Kaslem, Deepest Growth // Temple of Cultivation (LCI) 204
+1 Ojer Pakpatiq, Deepest Epoch // Temple of Cyclical Time (LCI) 67
+1 Ojer Taq, Deepest Foundation // Temple of Civilization (LCI) 26
+1 Orochi Merge-Keeper (NEO) 203
+1 Party Thrasher (MH3) 129
+1 Pigment Wrangler // Striking Palette (SOS) 126
+1 Pinnacle Monk // Mystic Peak (MH3) 246
+1 Raucous Audience (TLA) 190
+1 Rosethorn Acolyte // Seasonal Ritual (ELD) 174
+1 Semester Foreseer // Peer Review (FRA) 39
+1 Siege Wurm (GRN) 144
+1 Simian Spirit Guide (TSR) 190
+1 Skyclave Cleric // Skyclave Basilica (ZNR) 40
+1 Skycoach Conductor // All Aboard (SOS) 67
+1 Spellbook Seeker // Careful Study (SOS) 68 *F*
+1 Spider Manifestation (SPM) 148
+1 Stingerquill Voxmancer // Vicious Verse (FRA) 151
+1 Striding Shotcaller // Run the Play (SOC) 50
+1 Strife Scholar // Awaken the Ages (SOS) 131 *F*
+1 Supportive Parents (SPM) 119
+1 Susan Foreman (WHO) 110
+1 Tangled Florahedron // Tangled Vale (ZNR) 211 *F*
+1 Theorix Metamage // Omit Variables (FRA) 156
+1 Three Tree Rootweaver (BLB) 198
+1 Umara Wizard // Umara Skyfalls (ZNR) 86
+1 Undercover Skrull (MSH) 194
+1 Vastlands Scavenger // Bind to Life (SOS) 166
+1 Vigorbloom Vanguard // Seed Suture (FRA) 161
+1 Void Extrapolator // Omit Variables (FRA) 70
+1 Whiplash Wordsmith // Vicious Verse (FRA) 164
+1 Winter, Team Player (FRA) 256
+1 Witch Enchanter // Witch-Blessed Meadow (MH3) 239
+1 Yavimaya Bloomsage // Channel (SOC) 44
+
+SIDEBOARD:
+1 Umori, the Collector (MUL) 62 *F*
+
+    Check 
+1 Alloy Myr (MM2) 201
+1 Animal Attendant (TLE) 128 *F*
+1 Beastcaller Savant (BFZ) 170
+1 Benthic Explorers (ALL) 24a
+1 Bighorner Rancher (PIP) 73
+1 Birds of Paradise (LTC) 235
+1 Boreal Druid (CSP) 105
+1 Bramble Familiar // Fetch Quest (WOE) 164 *F*
+1 Bronze Walrus (CLB) 302
+1 Centaur Nurturer (WAR) 156
+1 Circle of Elders (DTK) 176
+1 Dawnhart Rejuvenator (MID) 180
+1 Deathbloom Gardener (DMU) 159 *F*
+1 Defiler of Faith (DMU) 16
+1 Defiler of Vigor (PDMU) 160p
+1 Delighted Halfling (LTR) 158
+1 Diamond Lion (MH2) 225
+1 Disciple of Freyalise // Garden of Freyalise (MH3) 250
+1 Druid of the Cowl (AER) 106
+1 Dryad Arbor (DSC) 273
+1 Foreboding Statue // Forsaken Thresher (VOW) 256
+1 Fyndhorn Elder (7ED) 246
+1 Gold Myr (MRD) 180
+1 Golden Hind (JOU) 124
+1 Gyre Sage (GTC) 123
+1 Helga, Skittish Seer (BLB) 217
+1 Heronblade Elite (MIC) 26
+1 Hydroelectric Specimen // Hydroelectric Laboratory (MH3) 240
+1 Ilysian Caryatid (CMM) 297 *F*
+1 Incubation Druid (PRNA) 131p
+1 Inga and Esika (MOM) 229
+1 Kazandu Mammoth // Kazandu Valley (ZNR) 305
+1 Kinnan, Bonder Prodigy (PIKO) 192p
+1 Magus of the Library (PLC) 134
+1 Manakin (TMP) 296
+1 Nightshade Dryad (MH3) 163
+1 Phyrexian Walker (VIS) 152
+1 Quirion Elves (MIR) 234
+1 Quirion Explorer (PLS) 90
+1 Raucous Audience (TLA) 190
+1 Skyclave Cleric // Skyclave Basilica (ZNR) 40 *F*
+1 Somberwald Sage (AVR) 194
+1 Steward of Valeron (ALA) 198
+1 Sylvan Caryatid (TDC) 272
+1 Twitching Doll (DSK) 201
+1 Utopia Tree (INV) 219
+1 Whisperer of the Wilds (2XM) 187 *F*
+    In 
+1 Allosaurus Rider (DD1) 2
+1 Arboretum Elemental (GRN) 122
+1 Autochthon Wurm (RAV) 191
+1 Bloom Tender (EVE) 66
+1 Circle of Dreams Druid (AFR) 176
+1 Conspiracy Unraveler (MKM) 47
+1 Crystalline Crawler (C16) 54
+1 Endurance (MH2) 157
+1 Enduring Vitality (DSK) 176
+1 Fanatic of Rhonas (MH3) 152
+1 Glasspool Mimic // Glasspool Shore (ZNR) 60
+1 Greenweaver Druid (ZEN) 164
+1 Harvester Druid (JUD) 120
+1 Lifespring Druid (PLST) BFZ-177
+1 Memnite (SOM) 174
+1 Noble Hierarch (CON) 87
+1 Oasis Ritualist (HOU) 124
+1 Old-Growth Troll (KHM) 185
+1 Poison Dart Frog (LCI) 207
+1 Runadi, Behemoth Caller (J22) 44
+1 Shaman of Forgotten Ways (DTK) 204
+1 Shield Sphere (ALL) 129
+1 Snapping Voidcraw (MH3) 204
+1 Solitude (MH2) 32
+1 Subtlety (MH2) 67
+1 Sylvok Explorer (5DN) 93
+1 Three Tree Rootweaver (BLB) 198
+1 Vine Dryad (MMQ) 284
+1 Viridian Joiner (MRD) 138
+1 Weaver of Currents (AKH) 209
+1 Werebear (ODY) 282
+1 Wirewood Elf (ONS) 301
+1 Witch Enchanter // Witch-Blessed Meadow (MH3) 239
+1 Woodland Mystic (M20) 344

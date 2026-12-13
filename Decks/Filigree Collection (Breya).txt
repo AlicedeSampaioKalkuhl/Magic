@@ -1,0 +1,83 @@
+Breya, Etherium Sculptor
+    In 
+1 Access Denied (NEC) 11
+1 Alloy Myr (JMP) 457
+1 Ancient Den (EOC) 148
+1 Arcane Signet (SOC) 127
+1 Archway of Innovation (MH3) 214
+1 Aspiring Aeronaut (ORI) 46
+1 Aviation Pioneer (M19) 46
+1 Barbed Spike (MH2) 5
+1 Bender's Waterskin (TLA) 255
+1 Breya's Apprentice (MH2) 117
+1 Broadcast Rambler (DFT) 6
+1 Chrome Courier (MH2) 190
+1 Coretapper (EOC) 132
+1 Darksteel Citadel (C21) 285
+1 Detective's Satchel (MKM) 196
+1 Efficient Construction (CMM) 88
+1 Etherium Spinner (MH2) 40
+1 Exotic Orchard (SOC) 369
+1 Experimental Aviator (KLD) 46
+1 Fabrication Foundry (LCI) 12
+1 Fellwar Stone (SOC) 347
+1 Foundry of the Consuls (C18) 248
+1 Genesis Chamber (BBD) 235
+1 Ghirapur Gearcrafter (DDU) 46
+1 Gold Myr (NEC) 153
+1 Gold-Forged Thopteryx (MAT) 31
+1 Hangarback Walker (SOC) 348
+1 Harried Dronesmith (MKM) 131
+1 Haunt the Network (DFT) 207
+1 Hope of Ghirapur (AER) 154
+1 Hovermyr (NPH) 138
+1 Inspired Sphinx (KHC) 40
+1 Iron Myr (SOM) 168
+1 Launch Mishap (J22) 14
+1 Leaden Myr (SOM) 170
+1 Leonardo da Vinci (ACR) 20
+1 Loyal Apprentice (TDC) 222
+1 Master Trinketeer (KLD) 21
+1 Maverick Thopterist (C18) 185
+1 Mirrodin Besieged (MH1) 57
+1 Mistvault Bridge (MH2) 249
+1 Origin Spellbomb (SOM) 189
+1 Ornithopter (DMR) 233
+1 Ornithopter of Paradise (CMM) 966
+1 Padeem, Consul of Innovation (CMM) 109
+1 Palladium Myr (CMM) 967
+1 Parasitic Implant (JMP) 262
+1 Parcel Myr (MH2) 54
+1 Perilous Myr (CMR) 330
+1 Pia Nalaar (C21) 177
+1 Pia, Determined Rebuilder (FRA) 250
+1 Pilgrim's Eye (CMM) 402
+1 Reliquary Tower (SOC) 398
+1 Retrofitter Foundry (C18) 57
+1 Rustvale Bridge (EOC) 175
+1 Saheeli, Jewel of Avishkar (FRA) 275
+1 Scene of the Crime (MKM) 267
+1 Secluded Starforge (EOE) 257
+1 Sharding Sphinx (MOC) 235
+1 Silver Myr (NEC) 158
+1 Skyscanner (M21) 238
+1 Slagstone Refinery (BRO) 243
+1 Snare Thopter (GNT) 57
+1 Sol Ring (SOC) 128
+1 Spined Thopter (NPH) 45
+1 Spire of Industry (EOC) 183
+1 Spotter Thopter (BRO) 80
+1 Stridehangar Automaton (DRC) 19
+1 Suntouched Myr (HOP) 128
+1 Tezzeret, Artifice Master (M19) 79
+1 Thopter Assembly (MOC) 386
+1 Thopter Engineer (C21) 181
+1 Thopter Fabricator (DFT) 68
+1 Thopter Foundry (2XM) 222
+1 Thopter Mechanic (BRO) 68
+1 Thopter Shop (BRC) 19
+1 Thopter Squadron (EXO) 140
+1 Tomb of the Spirit Dragon (CMM) 1048
+1 Vault of Whispers (DSC) 322
+1 Whirler Rogue (OTC) 122
+1 Whirlermaker (KLD) 239

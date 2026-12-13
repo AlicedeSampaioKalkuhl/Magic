@@ -1,0 +1,111 @@
+    Loot, the Pathfinder 
+    In 
+1 Aang's Journey (TLA) 1
+1 Adrenaline Jockey (DFT) 112
+1 Afterburner Expert (DFT) 150
+1 Amonkhet Raceway (DFT) 248
+1 Avishkar Raceway (DFT) 249
+1 Baloth Gorger (DOM) 156
+1 Boom Scholar (DFT) 189
+1 Boommobile (DFT) 113
+1 Chocobo Kick (FIN) 178
+1 Citanul Woodreaders (TSR) 199
+1 Comet Storm (CMR) 411
+1 Command Tower (SOC) 129
+1 Conjurer's Closet (INR) 259
+1 Consult the Star Charts (EOE) 51
+1 Coralhelm Chronicler (ZNR) 54
+1 Cragplate Baloth (ZNR) 183
+1 Cultivate (SOC) 265
+1 Deadeye Navigator (INR) 59
+1 Deathforge Shaman (CNS) 141
+1 Depth Defiler (MH3) 58
+1 Displace (EMN) 55
+1 Displacer Kitten (CLB) 63
+1 Dour Port-Mage (BLB) 47
+1 Elfhame Druid (DOM) 159
+1 Elvish Hydromancer (DMU) 162
+1 Elvish Mystic (SOC) 266
+1 Elvish Refueler (DFT) 161
+1 Enclave Elite (CNS) 96
+1 Endrider Catalyzer (DFT) 124
+1 Everflowing Chalice (EOC) 137
+1 Faerie Squadron (INV) 58
+1 Fellwar Stone (SOC) 347
+1 Field Research (ZNR) 58
+1 Firebending Lesson (TLA) 138
+1 Fires of Victory (DMU) 123
+1 Flametongue Yearling (MH2) 125
+1 Ghitu Chronicler (DOM) 125
+1 Ghostly Flicker (CMM) 98
+1 Gnarlid Colony (FDN) 224
+1 Gnarlid Pack (MM2) 144
+1 Grow from the Ashes (FDN) 225
+1 Grunn, the Lonely King (DOM) 165
+1 Gruul Signet (CLU) 223
+1 Hallar, the Firefletcher (DOM) 196
+1 Highly Illogical (TRK) 62
+1 Hullbreaker Horror (INR) 68
+1 Inscription of Abundance (DSC) 186
+1 Inscription of Insight (ZNR) 61
+1 Ioreth of the Healing House (LTR) 56
+1 Izzet Signet (TDC) 320
+1 Jace, Mirror Mage (CMM) 852
+1 Jet's Brainwashing (TLA) 143
+1 Joint Exploration (DMU) 56
+1 Kiora's Follower (LCC) 273
+1 Kodama's Reach (ECC) 113
+1 Lessons from Life (TMT) 155
+1 Lilysplash Mentor (BLB) 222
+1 Llanowar Elite (INV) 196
+1 Lullmage's Familiar (ZNR) 227
+1 Mai, Jaded Edge (TLA) 147
+1 Marvin, Murderous Mimic (DSK) 253
+1 Mega Flare (FIC) 456
+1 Mold Shambler (DDM) 60
+1 Muraganda Raceway (DFT) 257
+1 Myriad Construct (CMM) 963
+1 Peregrine Drake (DMR) 65
+1 Pit Automaton (DFT) 238
+1 Planar Incision (NEO) 72
+1 Pouncing Wurm (PLC) 136
+1 Primal Growth (CMA) 137
+1 Racers' Scoreboard (DFT) 239
+1 Rangers' Aetherhive (DFT) 217
+1 Reclaim the Wastes (ZNR) 200
+1 Redshift, Rocketeer Chief (DFT) 218
+1 Rite of Replication (SOC) 202
+1 Rough Rhino Cavalry (TLA) 152
+1 Saproling Migration (DOM) 178
+1 Sea Gate Stormcaller (ZNR) 77
+1 Shatterskull Charger (ZNR) 159
+1 Simic Signet (DSC) 252
+1 Skizzik (DOM) 145
+1 Skyclave Relic (MOC) 380
+1 Skyclave Sentinel (ZNR) 253
+1 Skyserpent Seeker (DFT) 224
+1 Sol Ring (SOC) 128
+1 Spell Contortion (WWK) 38
+1 Starting Column (DFT) 244
+1 Strength of the Tajuru (C20) 192
+1 Talisman of Creativity (SOC) 357
+1 Talisman of Curiosity (MKC) 241
+1 Talisman of Impulse (TDC) 332
+1 Thassa, Deep-Dwelling (THB) 71
+1 Thought Vessel (DSC) 256
+1 Thousand-Year Elixir (C21) 271
+1 Throne of Makindi (ZNR) 265
+1 Untamed Kavu (DOM) 186
+1 Vastwood Surge (NEC) 133
+1 Verduran Emissary (DDE) 43
+1 Vines of Vastwood (MM2) 168
+1 Vineshaper Prodigy (DMU) 187
+1 Vodalian Mindsinger (DMU) 76
+1 Vodalian Serpent (INV) 86
+1 Volshe Tideturner (DMU) 77
+1 Voyager Drake (WWK) 45
+1 Wastescape Battlemage (MH3) 17
+1 Whoosh! (SPM) 48
+1 Wild Onslaught (DOM) 188
+1 Wolfbriar Elemental (CMA) 168
+1 Yavimaya Iconoclast (DMU) 190

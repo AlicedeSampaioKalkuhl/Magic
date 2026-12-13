@@ -1,0 +1,45 @@
+Phabine 
+    In 
+1 Altar of Dementia (MH1) 218
+1 Altar of the Brood (KTK) 216
+1 Animal Attendant (TLE) 128
+1 Annie Joins Up (OTJ) 191
+1 Backup Agent (SNC) 2
+1 Boss's Chauffeur (NCC) 13
+1 Cat Collector (FDN) 4
+1 Cheering Crowd (SPM) 126
+1 Codex Shredder (CMR) 304
+1 Daily Bugle Reporters (SPM) 6
+1 Damage Control Crew (SPM) 99
+1 Darling of the Masses (SNC) 181
+1 Delighted Halfling (LTR) 158
+1 First Responder (NCC) 60
+1 Flash Thompson, Spider-Fan (SPM) 7
+1 Gallant Citizen (SPM) 129
+1 Gary Clone (PIP) 16
+1 Grand Crescendo (TDC) 118
+1 Guinan, Ancient Advisor (TRC) 17
+1 Halo Fountain (SNC) 15
+1 Harvestrite Host (BLB) 15
+1 Head of the Homestead (BLB) 216
+1 Impact Tremors (FDN) 717 *F*
+1 Intrepid Tenderfoot (EOE) 193
+1 J. Jonah Jameson (SPM) 81
+1 Kindly Customer (TLE) 79
+1 Kitt Kanto, Mayhem Diva (NCC) 4
+1 Miles Morales / Ultimate Spider-Man (SPM) 108
+1 Mindcrank (CLB) 866
+1 Prosperous Innkeeper (AFR) 200
+1 Prosperous Partnership (NCC) 78
+1 Ragost, Deft Gastronaut (EOE) 224
+1 Raucous Audience (TLA) 190
+1 Roar of Resistance (ONC) 15
+1 Rumor Gatherer (CLB) 705
+1 Saradoc, Master of Buckland (LTR) 282
+1 Scepter of Celebration (NCC) 64
+1 Staff of the Storyteller (SOC) 111
+1 Swooping Protector (SNC) 33
+1 Unlucky Cabbage Merchant (TLA) 201
+1 Vengeful Townsfolk (OTJ) 37
+1 Witty Roastmaster (SNC) 131
+    Out

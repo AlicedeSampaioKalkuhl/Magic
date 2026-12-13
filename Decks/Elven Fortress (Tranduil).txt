@@ -1,0 +1,91 @@
+Tranduil, the Elvenking 
+
+    In 
+1 Abomination of Llanowar (KHC) 81
+1 Aftermath Analyst (MKM) 148
+1 Allosaurus Rider (DD1) 2
+1 Ambush Commander (PLST) EVG-1
+1 Argothian Elder (PLST) USG-233
+1 Baldur's Gate (CLB) 345
+1 Basilisk Gate (M3C) 320
+1 Black Dragon Gate (CLB) 347
+1 Circuitous Route (FDN) 635
+1 Civic Wayfinder (10E) 255
+1 Coiling Oracle (MM3) 157
+1 Deathrite Shaman (RTR) 213
+1 Deserted Temple (MH3) 301
+1 Dimir Guildgate (FDN) 688
+1 Disciple of Freyalise / Garden of Freyalise (MH3) 250
+1 District Guide (GRN) 128
+1 Echoing Deeps (LCI) 271
+1 Elder Druid (6ED) 223
+1 Elven Raft-Steerer (HOB) 37
+1 Elvish Mariner (LTR) 283
+1 Elvish Pioneer (ONS) 257
+1 Elvish Reclaimer (M20) 169
+1 Elvish Rejuvenator (OTC) 191
+1 Emil, Vastlands Roamer (SOS) 146
+1 Explore the Underdark (CLB) 232
+1 Farhaven Elf (CMR) 225
+1 Frontier Guide (ZEN) 161
+1 Galadriel of Lothlórien (LTR) 206
+1 Gatecreeper Vine (DDM) 48
+1 Gateway Plaza (WAR) 246
+1 Gilanra, Caller of Wirewood (CMR) 230
+1 Gilt-Leaf Archdruid (PLST) MOR-124
+1 Glissa Sunseeker (MRD) 120
+1 Glowspore Shaman (2X2) 220
+1 Golgari Guildgate (FDN) 689
+1 Gond Gate (CLB) 353
+1 Greenseeker (TSP) 198
+1 Greenside Watcher (GTC) 122
+1 Guild Summit (GRN) 41
+1 Haldir, Lórien Lieutenant (LTC) 39
+1 Izoni, Thousand-Eyed (GRN) 180
+1 Jarad, Golgari Lich Lord (TDC) 293
+1 Joiner Adept (5DN) 89
+1 Jungle Wayfinder (BBD) 72
+1 Kagha, Shadow Archdruid (CLB) 426
+1 Llanowar Scout (DOM) 170
+1 Lluwen, Imperfect Naturalist (ECL) 375
+1 Lonis, Cryptozoologist (MKC) 215
+1 Lonis, Genetics Expert (CLU) 37
+1 Maester Seymour (FIC) 68
+1 Manor Gate (CLB) 356
+1 Maze's End (DGM) 152
+1 Mirkwood Pathmaker (HOB) 129
+1 Mul Daya Channelers (ROE) 198
+1 Navigation Orb (CLB) 329
+1 Nine-Fingers Keene (CLB) 289
+1 Nissa, Resurgent Animist (PMAT) 22p
+1 Oracle of Mul Daya (EOC) 102
+1 Plaza of Harmony (RNA) 254
+1 Prime Speaker Vannifar (RNA) 195
+1 Primeval Herald (J25) 702
+1 Quirion Trailblazer (INV) 205
+1 Realm Seekers (C16) 162
+1 Rhys the Exiled (KHC) 73
+1 Rootpath Purifier (BRC) 44
+1 Sage of the Maze (M3C) 119
+1 Saruli Gatekeepers (DGM) 48
+1 Sea Gate (CLB) 359
+1 Shadowheart, Dark Justiciar (CLB) 146
+1 Silvan Reveler (HOB) 163
+1 Simic Guildgate (FDN) 695
+1 Skyshroud Ranger (10E) 297
+1 Sutina, Speaker of the Tajuru (J25) 56
+1 Sylvan Ranger (MM3) 140
+1 Talon Gates of Madara (M3C) 82
+1 The Black Gate (HOC) 47
+1 Thespian's Stage (2XM) 327
+1 Thran Portal (DMU) 259
+1 Thranduil the Strategist (HOC) 106
+1 Thranduil, Sindarin Liege / Silvan Rally (HOB) 166
+1 Thranduil's Company (HOB) 168
+1 Tireless Provisioner (H2R) 15
+1 Tromell, Seymour's Butler (FIC) 73
+1 Trystan, Callous Cultivator / Trystan, Penitent Culler (ECL) 199
+1 Vesuva (TSR) 289
+1 Viridian Emissary (CMA) 162
+1 Wild Wanderer (KLD) 173
+    Out 

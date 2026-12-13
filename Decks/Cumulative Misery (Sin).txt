@@ -1,0 +1,73 @@
+    Sin 
+
+    In 
+1 Aftermath Analyst (EOC) 91
+1 Ancestral Knowledge (WTH) 32
+1 Ancient Greenwarden (ZNR) 178
+1 Azusa, Lost but Seeking (CMM) 274
+1 Baloth Prime (EOC) 13
+1 Blossoming Tortoise (WOE) 163
+1 Bojuka Bog (SOC) 363
+1 Breath of Dreams (ICE) 62
+1 Briarhorn (DDR) 3
+1 Cankerbloom (ONE) 161
+1 Command Beacon (TDC) 352
+1 Conduit of Worlds (TDC) 251
+1 Crucible of Worlds (2X2) 303
+1 Culling Ritual (SOC) 302
+1 Cultivate (SOC) 265
+1 Doc Aurlock, Grizzled Genius (OTJ) 201
+1 Elephant Grass (VIS) 104
+1 Eternal Witness (CMM) 286
+1 Expedition Map (FDN) 724 *F*
+1 Exploration Broodship (EOC) 14
+1 Farseek (EOC) 50
+1 Font of Fertility (CMM) 895
+1 Foundation Breaker (ECC) 108
+1 Glacial Chasm (ICE) 353
+1 Gravebreaker Lamia (THB) 98
+1 Halls of Mist (ICE) 354
+1 Hedge Shredder (DSK) 183
+1 Hermit Druid (INR) 202
+1 Insidious Fungus (DSK) 186
+1 Lotus Cobra (ZNR) 193
+1 Lotus Field (SOC) 385
+1 Malignant Growth (MIR) 272
+1 Mana Chains (WTH) 41
+1 Matzalantli, the Great Door / The Core (LCI) 256
+1 Mole Man, Moloid Master (MSH) 177
+1 Muldrotha, the Gravetide (ECC) 128
+1 Mulldrifter (ECC) 67
+1 Mystic Remora (DMR) 59
+1 Nature's Lore (SOC) 278
+1 Neerdiv, Devious Diver (J25) 36
+1 Ob Nixilis, the Fallen (TDC) 192
+1 Oracle of Mul Daya (EOC) 102
+1 Perpetual Timepiece (SOC) 354
+1 Phyrexian Soulgorger (CSP) 141
+1 Planar Engineering (SOS) 158
+1 Rootcoil Creeper (MID) 238
+1 Sakura-Tribe Elder (SOC) 285
+1 Satyr Wayfinder (EOC) 106
+1 Seal of Primordium (TSR) 228
+1 Secrets of the Dead (C19) 95
+1 Sheltering Ancient (CSP) 121
+1 Shriekmaw (ECC) 85
+1 Six (MH3) 169
+1 Skull Prophet (TDC) 304
+1 Slithermuse (ECC) 69
+1 Spore Frog (MH1) 180
+1 Springbloom Druid (FDN) 767
+1 Survivor of the Unseen (CSP) 48
+1 Syr Konrad, the Grim (DSC) 158
+1 Tatyova, Benthic Druid (FDN) 247
+1 The Gitrog Monster (EOC) 117
+1 Three Visits (SOC) 289
+1 Titania, Protector of Argoth (EOC) 111
+1 Vessel of Nascency (A25) 193
+1 Vexing Sphinx (DMR) 73
+1 Wayfarer's Bauble (TDC) 335
+1 Wight of the Reliquary (SOC) 338
+1 World Shaper (OTC) 214
+Carnivorous Cultivator
+Primal Witchstalker

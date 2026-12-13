@@ -1,0 +1,140 @@
+    Alela, Cunning Conqueror
+1 Arcane Signet (ONC) 125
+1 Arwen Undómiel (LTR) 194
+1 Beast-Kin Ranger (FDN) 100
+1 Blightsoil Druid (PLST) EMA-80
+1 Blightwing Bandit (WOC) 13
+1 Bojuka Bog (MOC) 391
+1 Brazen Borrower / Petty Theft (SOC) 190
+1 Celeborn the Wise (LTR) 156
+1 Chance-Met Elves (LTR) 157
+1 Command Tower (ZNC) 124
+1 Culling Ritual (SOA) 62
+1 Dimir Aqueduct (PCA) 116
+1 Dream Spoilers (WOE) 85
+1 Eclipsed Elf (ECL) 336
+1 Elrond, Lord of Rivendell (LTR) 49
+1 Elrond, Master of Healing (LTR) 200
+1 Elvish Archdruid (FDN) 219
+1 Elvish Mystic (M14) 169
+1 Elvish Regrower (FDN) 104
+1 Elvish Visionary (SLD) 763 *F*
+1 Essence Warden (LTC) 242
+1 Exotic Orchard (TDC) 360
+1 Faebloom Trick (FDN) 38
+1 Faerie Bladecrafter (WOC) 14
+1 Faerie Formation (WOC) 91
+1 Faerie Invaders (M13) 51
+1 Faerie Mastermind (SOC) 114
+1 Faerie Seer (WOC) 92
+1 Feywild Caretaker (CLB) 69
+1 Feywild Visitor (CLB) 484 *E*
+1 Flooded Grove (LTC) 309
+2 Forest (SNC) 270 *F*
+1 Forest (BRO) 276 *F*
+2 Forest (VOW) 402 *F*
+1 Forest (SNC) 271 *F*
+1 Freyalise, Llanowar's Fury (CC1) 1 *F*
+1 Fyndhorn Elves (PLST) CMR-228
+1 Galadhrim Guide (LTR) 168
+1 Glamermite (ECL) 50
+1 Glen Elendra Pranksters (LRW) 67
+1 Glorfindel, Dauntless Rescuer (LTR) 171
+1 Golgari Rot Farm (DSC) 279
+1 Grey Havens Navigator (LTR) 53
+1 Imperious Perfect (PLST) PCMP-9
+1 Inspired Sprite (MOR) 37
+2 Island (ECL) 275
+2 Island (ECL) 275 *F*
+1 Island (SNC) 264 *F*
+1 Latchkey Faerie (PLST) MOR-39
+1 Lathril, Blade of the Elves (KHC) 1
+1 Legolas, Counter of Kills (LTR) 324
+1 Lifecrafter's Bestiary (PW23) 2
+1 Llanowar Elves (DOM) 168
+1 Llanowar Empath (ORI) 185
+1 Llanowar Scout (DOM) 170
+1 Lothlórien Lookout (LTR) 175 *F*
+1 Lys Alana Huntmaster (KHC) 67
+1 Maraleaf Pixie (ELD) 196 *F*
+1 Mocking Sprite (FDN) 159
+1 Nightmare Sower (ECL) 114
+1 Nimrodel Watcher (HOC) 181
+1 Nymris, Oona's Trickster (CMR) 288
+1 Oona, Queen of the Fae (ZNC) 98
+1 Opulent Palace (PLST) KTK-238
+1 Path of Ancestry (TDC) 382
+1 Pixie Illusionist (DMU) 61 *F*
+1 Presence of Gond (C13) 161
+1 Quickling (M15) 76
+1 Rally the Galadhrim (LTC) 499 *F*
+1 Reclamation Sage (SCD) 205
+1 Rivendell (LTR) 259
+1 Scryb Ranger (PLST) TSP-215
+1 Selfless Safewright (ECL) 193
+1 Sharpshooter Elf (CLB) 253
+1 Simic Growth Chamber (C19) 274
+1 Skemfar Shadowsage (KHM) 110
+1 Sol Ring (C19) 221
+1 Spellscorn Coven / Take It Back (WOE) 237
+1 Stolen by the Fae (ELD) 66
+4 Swamp (ZNR) 382 *F*
+1 Swamp (NEO) 287
+1 Tegwyll, Duke of Splendor (WOC) 1 *F*
+1 Temple of Deceit (DSC) 307
+1 Temple of Malady (PIP) 306
+1 Temple of Mystery (40K) 299
+1 Temple of the False God (OTC) 334
+1 Thought Vessel (BRC) 167
+1 Thranduil, Sindarin Liege / Silvan Rally (HOB) 233 *F*
+1 Twilight Mire (OTC) 337
+1 Voracious Tome-Skimmer (ECL) 250
+1 Woodland Champion (M20) 205
+1 Yeva, Nature's Herald (SLD) 1284
+    In 
+1 Alela, Cunning Conqueror (WOC) 3
+1 Archmage of Echoes (WOC) 9
+1 Bitterbloom Bearer (ECL) 88
+1 Bitterblossom (2X2) 69
+1 Cloudseeder (TSR) 57
+1 Dewdrop Spy (MOR) 30
+1 Elvish Mariner (LTR) 283
+1 Elvish Warmaster (KHM) 167
+1 Faerie Harbinger (LRW) 61
+1 Frilled Mystic (RVR) 183
+1 Glamer Gifter (ECL) 49
+1 Haunt of the Dead Marshes (HOC) 186
+1 High Fae Trickster (FDN) 40
+1 Lost Isle Calling (LTR) 61
+1 Malleable Impostor (WOC) 10
+1 Notorious Throng (ZNC) 33
+1 Obyra, Dreaming Duelist (WOE) 210
+1 Scion of Oona (MMA) 63
+1 Scuttling Sentinel (CLU) 42
+1 Shadow Puppeteers (WOC) 12
+1 Spellstutter Sprite (MMA) 65
+1 Tegwyll's Scouring (WOC) 16
+1 Thranduil the Strategist (HOC) 106
+1 Vendilion Clique (A25) 76
+1 Violet Pall (MOR) 81
+1 Wydwen, the Biting Gale (C20) 235
+    Out
+Arcane Signet out
+Beast-Kin Ranger out 
+Elvish Hydromancer out
+Elvish Visionary out 
+Faerie Bladecrafter out
+Faerie Invaders out
+Glen Elendra Pranksters out
+Inspired Sprite out
+Latchkey Faerie out
+Llanowar Scout out
+Mocking Sprite out
+Nimrodel Watcher out
+Pixie Illusionist out
+Quickling out
+Sharpshooter Elf out
+Spellscorn Coven out 
+Sol Ring out
+Tegwyll, Duke of Splendor out
+Thought Vessel out

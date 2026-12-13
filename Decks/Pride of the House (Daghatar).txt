@@ -1,0 +1,133 @@
+    Daghtar, the Adamant 
+1 Abzan Ascendancy (C20) 198
+1 Abzan Battle Priest (MOC) 164
+1 Agatha's Soul Cauldron (PWOE) 242p *F*
+1 Alharu, Solemn Ritualist (CMR) 4
+1 Anafenza, the Foremost (KTK) 163
+1 Aragorn, Company Leader (LTR) 316
+1 Arcane Signet (FRC) 20
+1 Arcus Acolyte (MH2) 361
+1 Armament Dragon (TDM) 168
+1 Arwen, Weaver of Hope (LTC) 35
+1 Betor, Ancestor's Voice (TDC) 1 *F*
+1 Blossoming Sands (TDM) 251 *F*
+1 Captured by Lagacs (MH2) 188
+1 Champion of Lambholt (2XM) 156
+1 Clamavus (40K) 90
+1 Command Tower (TDC) 107
+1 Conclave Mentor (MOC) 320
+1 Corpsejack Menace (PIP) 214
+1 Disowned Ancestor (PLST) KTK-70
+1 Drix Fatemaker (EOE) 178 *F*
+1 Duneblast (C20) 211
+1 Duty Beyond Death (SOA) 4
+1 Elite Scaleguard (MOC) 181
+1 Emiel the Blessed (2X2) 10
+1 Enduring Scalelord (MOC) 325
+1 Exotic Orchard (FRC) 70
+1 Feast of the Victorious Dead (MAT) 80
+1 Feat of Resistance (M21) 19
+2 Forest (FRA) 289 *F*
+1 Forest (FRA) 290 *F*
+1 Forest (OTJ) 285 *F*
+1 Forest (DMU) 275 *F*
+1 Forest (BRO) 276 *F*
+1 Forest (ECL) 273 *F*
+1 Forest (LTR) 271 *F*
+1 Forest (EOE) 276 *F*
+1 Forgotten Ancient (BLC) 217
+1 Ghave, Guru of Spores (SLD) 1137
+1 Gleam of Authority (DTK) 19
+1 Guardian Scalelord (SOC) 149
+1 Hagra Constrictor (ZNR) 105
+1 Hardened Scales (LCC) 243
+1 Haruspex (40K) 91
+1 Inspiring Call (FDN) 226 *F*
+1 Inspiring Roar (CMR) 23
+1 Isolated Chapel (FRC) 74
+1 Lae'zel, Vlaakith's Champion (CLB) 29
+1 Lathiel, the Bounteous Dawn (CMR) 285
+1 Leinore, Autumn Sovereign (MIC) 1 *F*
+1 Llanowar Reborn (NCC) 413
+1 Managorger Hydra (C21) 199
+1 Map the Wastes (PLST) FRF-134
+1 Oathsworn Knight (ELD) 98
+1 Oran-Rief, the Vastwood (SOC) 391
+1 Overgrown Farmland (WHO) 292
+1 Ozolith, the Shattered Spire (MOM) 198 *F*
+2 Plains (BRO) 269 *F*
+2 Plains (ZNR) 380 *F*
+5 Plains (BRO) 268 *F*
+1 Practiced Offense (PSOS) 25p
+1 Prairie Dog (OTJ) 24
+1 Pridemalkin (M21) 196
+1 Renata, Called to the Hunt (THB) 267
+1 Reyhan, Last of the Abzan (CMR) 534 *E*
+1 Sandsteppe Citadel (CMM) 1024
+1 Sandsteppe War Riders (MOC) 39
+1 Scale Blessing (2X2) 27 *F*
+1 Scoured Barrens (M20) 251
+1 Scurry Oak (MH2) 172
+1 Shaile, Dean of Radiance / Embrose, Dean of Shadow (STX) 158 *F*
+1 Silver Sable, Mercenary Leader (SPM) 13
+1 Skyclave Shadowcat (ZNR) 126
+1 Sol Ring (FRC) 21
+1 Storm the Seedcore (MOM) 206 *F*
+1 Sunbringer's Touch (DTK) 209 *F*
+1 Sunscorch Regent (MOC) 209
+1 Surgical Suite / Hospital Room (DSK) 34
+1 Swamp (BLB) 374 *F*
+1 Swamp (BLB) 373 *F*
+1 Swamp (BRO) 272 *F*
+2 Swamp (THB) 282 *F*
+4 Swamp (MOM) 279 *F*
+1 Tenured Inkcaster (OTC) 149
+1 Terrasymbiosis (EOE) 312
+1 Vastwood Fortification / Vastwood Thicket (ZNR) 216
+1 Victory's Envoy (MIC) 96
+1 Will of the Abzan (TDC) 31
+1 Yoshimaru, Beloved Companion (FRA) 209
+        In 
+1 Abzan Advantage (FRF) 2
+1 Abzan Banner (KTK) 215
+1 Abzan Charm (C20) 199
+1 Abzan Devotee (TDM) 68
+1 Abzan Falconer (KTK) 2
+1 Abzan Monument (TDM) 238
+1 Abzan Skycaptain (FRF) 4
+1 Anafenza, Kin-Tree Spirit (DTK) 2 *F*
+1 Anafenza, Unyielding Lineage (TDM) 2
+1 Armament Corps (KTK) 165
+1 Avatar of the Resolute (DTK) 175
+1 Battlefront Krushok (FRF) 125
+1 Cached Defenses (FRF) 126
+1 Descendant of Storms (TDM) 8
+1 Dominion Supervisor (TRK) 195
+1 Dragonscale General (FRF) 11
+1 Dromoka's Command (2X2) 206
+1 Dusyut Earthcarver (TDM) 141
+1 Echoes of the Kin Tree (DTK) 15
+1 Felothar, Dawn of the Abzan (TDM) 184
+1 Fortress Kin-Guard (TDM) 12
+1 Herald of Anafenza (KTK) 12
+1 High Sentinels of Arashin (KTK) 13
+1 Hollowmurk Siege (PTDM) 192p
+1 Honor's Reward (FRF) 14
+1 Inspirited Vanguard (TDM) 146
+1 Ivorytusk Fortress (PKTK) 179 *F*
+1 Jadzia Dax, Living Legacy (TRK) 204
+1 Kin-Tree Nurturer (TDM) 83
+1 Kin-Tree Severance (TDM) 200
+1 Krumar Initiate (TDM) 84
+1 Longshot Squad (KTK) 140
+1 Mer-Ek Nightblade (KTK) 79
+1 Perennation (TDM) 212
+1 Reputable Merchant (TDM) 217
+1 Retribution of the Ancients (KTK) 85
+1 Salt Road Patrol (KTK) 21
+1 Sandskitter Outrider (TDM) 89
+1 Sandsteppe Mastodon (FRF) 137
+1 Sinkhole Surveyor (TDM) 93
+1 Stalwart Successor (TDM) 227
+1 Tuskguard Captain (KTK) 156
+1 Warden of the Grove (TDM) 166

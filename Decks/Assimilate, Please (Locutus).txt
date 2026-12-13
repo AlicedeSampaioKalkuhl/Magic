@@ -1,0 +1,87 @@
+    Locutus of Borg 
+1 Academy Ruins (DRC) 58
+1 Alela, Artful Provocateur (NCC) 325
+1 Ambulatory Reactor (TRC) 35
+1 Antagonist Incorporator (TRK) 3
+1 Arcane Sanctum (CM2) 234
+1 Arcane Signet (ZNC) 106
+1 Assault Drone (TRK) 92
+1 Assimilate the Wounded (TRC) 55
+1 Assimilation Assessor (TRC) 56
+1 Astral Cornucopia (BRR) 5
+1 Battle of Wolf 359 (TRC) 57
+1 Bio-Asset Allocator (TRC) 196
+1 Black Market (C15) 116
+1 Borg Cube (TRK) 227
+1 Borg Incursion (TRC) 12
+1 Borg Scout Sphere (TRC) 36
+1 Canoptek Spyder (40K) 151
+1 Class-4 Tactical Cube (TRC) 110
+1 Co-Option Adjutant (TRC) 39
+1 Collective Override (TRC) 90
+1 Command Subadjunct (TRK) 9
+1 Command Tower (ELD) 333
+1 Conquest Mission (TRK) 10
+1 Contaminated Landscape (MH3) 218
+1 Death Is Irrelevant (TRK) 102
+1 Deliver from Chaos (TRC) 93
+1 Dispatch (FIC) 241
+1 Door of Destinies (MSC) 198
+1 Drowned Catacomb (FRC) 69
+1 Emergency Regeneration (TRC) 14
+1 Encroaching Mycosynth (ONE) 380
+1 Everflowing Chalice (CM2) 188
+1 Exotic Orchard (C19) 242
+1 Extraction Integrant (TRC) 59
+1 Free Borg Revolutionaries (TRK) 19
+1 Gift of Perfection (TRC) 44
+1 Glacial Fortress (BLC) 307
+1 Hive Mind Coprocessor (TRK) 115
+1 Hugh, First of Many (TRC) 94
+6 Island (TRK) 319
+1 Isolated Chapel (DOM) 241
+1 Join the Collective (TRC) 20
+1 Jurati, Cordial Queen (TRC) 95
+1 Korok, Liberated Rage (TRC) 22
+1 Lightning Greaves (WHO) 243
+1 Locutus, the One Who Speaks (TRK) 245
+1 Master of Etherium (MOC) 226
+1 Maturation Chamber (TRC) 24
+1 Mechanized Production (MKC) 109
+1 Metallic Rebuke (2XM) 59
+1 Moonlit Meditation (EOE) 69
+1 Morphic Pool (BBD) 83
+1 One, Borg Evolved (TRC) 100
+1 Optimization Annex (TRC) 48
+1 Path of Ancestry (C20) 298
+7 Plains (TRK) 317
+1 Primary Unimatrix Adjunct (TRK) 30
+1 Queen's Diamond (TRC) 118
+1 Reclamation Specialist (TRC) 62
+1 Reconnaissance Partition (TRC) 119
+1 Rogue's Passage (MIC) 179
+1 Seven of Nine, Tertiary Adjunct (TRC) 50
+1 Skullclamp (CLB) 870
+1 Sol Ring (PLST) C18-222
+1 Spire of Industry (NEC) 178
+1 Stonespeaker Crystal (CLB) 450
+1 Stratagem Emulator (TRC) 30
+1 Supplementation Node (TRC) 31
+6 Swamp (TRK) 321
+1 Swiftfoot Boots (C20) 254
+1 Tempered Steel (2XM) 34
+1 Terramorphic Expanse (CM2) 273
+1 The Best of Both Worlds (TRC) 83
+1 The Borg Queen (TRC) 1 *F*
+1 Transwarp Hub (TRC) 52
+1 Type-03 Borg Vessel (TRC) 33
+1 Vivid Creek (CMR) 500
+1 Vivid Marsh (CMD) 296
+1 Vivid Meadow (C17) 293
+1 Võx, Child of the Collective (TRC) 54
+1 Warp Core (TRK) 274
+1 Wayfarer's Bauble (NCC) 384
+1 Whispersilk Cloak (PLST) PCA-115
+In 
+
+Out 

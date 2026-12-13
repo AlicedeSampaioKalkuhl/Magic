@@ -1,0 +1,93 @@
+    Captain Janeway, Endgame
+1 +2 Mace (AFR) 1
+1 Aegis of the Legion (CLU) 22
+1 Always Watching (SOI) 1
+1 An Offer You Can't Refuse (SNC) 51
+1 Ancestral Blade (CMR) 5 *F*
+1 Arcane Denial (VOC) 102
+1 Arcane Signet (TRC) 485
+1 Armory of Iroas (CMR) 299
+1 Astral Wingspan (MOM) 48 *F*
+1 Battle Plan (MH2) 114
+1 Beaming Defiance (STX) 9
+1 Bespoke Battlegarb (WOE) 122
+1 Bloodforged Battle-Axe (MOC) 349
+1 Bone Saw (BRR) 7 *F*
+1 Bronze Sword (THB) 232 *F*
+1 Colossus Hammer (M20) 223
+1 Command Beacon (TRC) 520
+1 Command Tower (TRC) 521
+1 Commander's Sphere (TRC) 487
+1 Counterspell (5ED) 77
+1 Danitha Capashen, Paragon (PLST) DOM-12
+1 Day of Destiny (WHO) 464
+1 Dispel (RTR) 36
+1 Ensign Harry Kim, Operations (TRC) 15
+1 Essence Capture (OTP) 10 *F*
+1 Everybody Lives! (WHO) 929 *F*
+1 Exotic Orchard (TRC) 528
+1 Flaming Fist (CLB) 474 *E*
+1 Flowering of the White Tree (LTR) 15
+1 Friendly Neighborhood (SPM) 8
+1 Glacial Fortress (TRC) 535
+1 Grand Crescendo (TRC) 423
+1 Greatsword of Tyr (CLB) 22
+1 Inferno Fist (M15) 150
+8 Island (TRK) 319
+1 Jackhammer (SNC) 111
+1 Knife (CLU) 10
+1 Lofty Dreams (ECL) 58
+1 Loran's Escape (BRO) 14 *F*
+1 Markov Waltzer (VOW) 313 *F*
+1 Minor Misstep (ONE) 64
+8 Mountain (TRK) 323
+1 Mystic Monastery (TRC) 543
+1 Negate (TRC) 439
+1 Nerd Rage (PIP) 34
+1 Octopus Umbra (C18) 11
+1 Path of Ancestry (TRC) 545
+1 Perilous Landscape (TRC) 546
+1 Pia, Determined Rebuilder (FRA) 250 *F*
+8 Plains (TRK) 317
+1 Promise of Loyalty (TRC) 426
+1 Quietus Spike (BRR) 46
+1 Reliquary Tower (TRC) 551
+1 Reprieve (LTR) 26
+1 Rising of the Day (LTR) 427
+1 Ro Laren, Double Agent (TRC) 75
+1 S.H.I.E.L.D. Spy Kit (MSH) 36
+1 Scavenged Blade (ZNR) 157
+1 Scourge of the Nobilis (EVE) 146
+1 Shark Typhoon (IKO) 67
+1 Sol Ring (TRC) 499
+1 Stonespeaker Crystal (TRC) 500
+1 Stormbeacon Blade (TDM) 27
+1 Sulfur Falls (TRC) 563
+1 Swan Song (EOC) 46
+1 Swiftfoot Boots (TRC) 501
+1 Take Flight (BRO) 65 *F*
+1 Talisman of Conviction (TRC) 503
+1 Talisman of Creativity (TRC) 504
+1 Talisman of Progress (TRC) 508
+1 Thought Vessel (TRC) 509
+1 Tom Paris, Risk-Taker (TRC) 105
+1 Training Center (TRC) 572
+1 Vanquisher's Axe (DMU) 240
+1 Vic Fontaine, One Night Only (TRC) 108
+1 Web-Shooters (SPM) 22
+1 Worf, Chief Tactical Officer (TRC) 141
+1 Worf, Son of Mogh (TRC) 109
+    In 
+1 Ajani Steadfast (CMM) 813
+1 Cantankerous Captain (TRK) 141
+1 Captain Jean-Luc Picard (TRK) 7
+1 Elspeth, Knight-Errant (MMA) 13
+1 Gray and Adira, Forever Joined (TRK) 238
+1 Hologram Janeway (TRK) 21
+1 Looming Spires (BFZ) 238
+1 Picard, Leading by Example (TRK) 29
+1 Picard, Steadfast Captain (TRC) 193
+1 Tactical Officer (TRK) 38
+1 Una Chin-Riley, Number One (TRK) 42
+1 Will Riker, Assuming Command (TRC) 140
+1 Worf, Honor-Bound Warrior (TRK) 256

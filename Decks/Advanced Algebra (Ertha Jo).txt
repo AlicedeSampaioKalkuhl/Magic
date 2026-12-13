@@ -1,0 +1,122 @@
+    Ertha Jo, Frontier Mentor 
+1 Aether Vial (MMA) 197
+1 Ancient Copper Dragon (CLB) 161
+1 Ancient Gold Dragon (CLB) 3
+1 Arcane Signet (TRC) 485
+1 Archangel Avacyn / Avacyn, the Purifier (SLD) 1156 *F*
+1 Battlefield Forge (TRC) 514
+1 Boros Signet (TDC) 314
+1 Castle Ardenvale (TDC) 346
+1 Cathar Commando (MID) 10
+1 Clifftop Retreat (TRC) 518
+1 Command Tower (TRC) 521
+1 Cursed Mirror (FRC) 49
+1 Dark Depths (DMR) 454
+1 Dollmaker's Shop / Porcelain Gallery (DSK) 4
+1 Eldrazi Displacer (OGW) 13
+1 Emergence Zone (WAR) 245
+1 Emeria, the Sky Ruin (SOC) 368
+1 Éomer, Marshal of Rohan (LTR) 120
+1 Etali, Primal Storm (FDN) 194
+1 Faith's Reward (M13) 14
+1 Feldon of the Third Path (C21) 169
+1 Flawless Maneuver (FRC) 25
+1 Fleeting Effigy (TDM) 108
+1 Flickering Hound (PFRA) 7p
+1 Frantic Scapegoat (MKM) 347
+1 Githzerai Monk (CLB) 20
+1 Glitterfang (SOK) 100
+1 Glorious Protector (CLB) 695
+1 Guardian Sunmare (DFT) 15
+1 Guinan, Ancient Advisor (TRC) 223
+1 Hall Monitor (STX) 105
+1 Holy Cow (OTJ) 16 *F*
+1 Iroas, God of Victory (JOU) 150
+1 Justiciar's Portal (RNA) 13
+1 Kiki-Jiki, Mirror Breaker (IMA) 136
+1 Kinbinding (ECL) 20
+1 Lightning Greaves (TRC) 496
+1 Masako the Humorless (CHK) 33
+1 Meek Attack (ECL) 151
+1 Mimic Vat (C19) 219
+1 Moonshaker Cavalry (SOC) 110
+14 Mountain (TRK) 323
+1 Mysterious Stranger (PIP) 63
+1 Personify (ECL) 28
+1 Phelia, Exuberant Shepherd (MH3) 40
+14 Plains (TRK) 317
+1 Purphoros, Bronze-Blooded (THB) 150
+1 Quicksilver Amulet (BRR) 45
+1 Quicksilver, Brash Blur (MSH) 148
+1 Rabble Rousing (SNC) 24 *F*
+1 Rally the Ancestors (FRF) 22
+1 Rally the Monastery (TDM) 19
+1 Resolute Reinforcements (FDN) 145
+1 Restoration Angel (MOC) 201
+1 Rogue's Passage (TRC) 552
+1 Saavik, Stoic Student (TRK) 406
+1 Scout's Warning (FUT) 16
+1 Sigrid, God-Favored (KHM) 29
+1 Sneak Attack (EMA) 148
+1 Sol Ring (TRC) 499
+1 Soul of Eternity (CMR) 50
+1 Sparring Mummy (AKH) 29
+1 Sun Titan (TRC) 428
+1 Surprise Deployment (PLS) 18
+1 Swiftfoot Boots (TRC) 501
+1 Talisman of Conviction (TRC) 503
+1 The Jolly Balloon Man (PDSK) 219p
+1 Thespian's Stage (WHO) 323 *F*
+1 Torch Courier (GRN) 119
+1 Vexilus Praetor (40K) 19
+1 Village Bell-Ringer (DDQ) 22
+1 Whispersilk Cloak (DST) 160
+1 Windbrisk Heights (TDC) 411
+    In 
+1 Ajani, Adversary of Tyrants (M19) 3
+1 Ballynock Trapper (EVE) 2
+1 Basilisk Collar (CLB) 300
+1 Eiganjo Castle (CHK) 275
+1 Furystoke Giant (SHM) 93
+1 Gideon of the Trials (AKH) 14
+1 Goblin Sharpshooter (C13) 111
+1 Heartfire Hero (BLB) 138
+1 Hellspur Posse Boss (OTJ) 128
+1 Hidden Volcano (LCI) 277
+1 Jeska, Warrior Adept (JUD) 93
+1 Kamahl, Pit Fighter (DDS) 39
+1 Kirol, Attentive First-Year (PECL) 231p
+1 Leonin Battlemage (DST) 5
+1 Looming Spires (BFZ) 238
+1 Magewright's Stone (DIS) 162
+1 Manriki-Gusari (SOK) 156
+1 Nahiri, Heir of the Ancients (ZNR) 230
+1 Rowan, Fearless Sparkmage (ELD) 304
+1 Sandstone Bridge (BFZ) 243
+1 Smoldering Spires (E01) 96
+1 Spikeshot Goblin (CMM) 256
+1 Sting, the Glinting Dagger (LTR) 250
+1 Teetering Peaks (ZEN) 226
+1 Teyo, Geometric Tactician (CMM) 725
+1 The Wandering Emperor (NEO) 42
+1 Ugin, the Spirit Dragon (M21) 1
+1 Urza's Cave (MH3) 234
+1 Valakut, the Molten Pinnacle (ZEN) 228
+1 Viridian Longbow (AFC) 221
+1 Zariel, Archduke of Avernus (AFR) 172
+    Out 
+Infantry Veteran 
+Abzan Falconer 
+Duergar Mine-Captain 
+Prickly Pair 
+Adaptive Gemguard 
+High Sentinels of Arashin 
+Requisition Raid 
+Kor Halberd 
+Wrench 
+Lightning Greaves 
+Swiftfoot Boots 
+Spinning Wheel 
+Batterbone 
+Lassoed by the Law 
+Cathars' Crusade

@@ -1,0 +1,108 @@
+Saruman, the White Hand 
+1 Adaptive Automaton (BRR) 64
+1 An Offer You Can't Refuse (BLC) 170
+1 Ancestors' Aid (LCI) 132
+1 Barad-dûr (LTR) 253
+1 Big Score (BLC) 193
+1 Blazing Firesinger / Seething Song (SOS) 109
+1 Bojuka Bog (BRC) 176
+1 Braid of Fire (SLD) 729 *F*
+1 Breaking of the Fellowship (LTR) 117 *F*
+1 Canyon Slough (WHO) 259
+1 Chain Reaction (EOC) 87
+1 Coastal Peak (SOC) 52
+1 Command Tower (MIC) 170
+1 Consider (LTC) 187
+1 Crumbling Necropolis (LTC) 302
+1 Dark Ritual (40K) 196
+1 Darkwater Catacombs (NCC) 398
+1 Deadly Dispute (PIP) 184
+1 Deceive the Messenger (LTR) 47
+1 Deep Analysis (LTC) 188
+1 Dimir Aqueduct (2X2) 322
+1 Double Vision (M21) 142
+1 Dragon Fodder (PTKDF) 135
+1 Dreadhorde Invasion (DRC) 91
+1 Empty the Warrens (SOA) 43
+1 Exotic Orchard (TDC) 360
+1 Faithless Looting (CMM) 642
+1 Fake Your Own Death (SNC) 79
+1 Feed the Swarm (SOA) 29
+1 Ferrous Lake (OTC) 294
+1 Fetid Pools (PIP) 496
+1 Gandalf's Sanction (LTR) 208
+1 Glorious Gale (LTR) 51 *F*
+1 Go for the Throat (LTC) 201
+1 Goblin Chieftain (SLD) 1615 *F*
+1 Goblin Dark-Dwellers (LTC) 219
+1 Goblin King (SLD) 1705
+1 Goblin Surprise (FDN) 200
+1 Goblin-town Flunkies (HOB) 100
+1 Goldvein Pick (FDN) 253
+1 Grapeshot (TSR) 166
+1 Grim Bounty (AFR) 106
+1 Guttersnipe (HOC) 196
+1 Involuntary Employment (FDN) 203
+2 Island (ONE) 263 *F*
+2 Island (ONE) 263
+1 Island (MKM) 273
+1 Island (MKM) 273 *F*
+1 Izzet Chemister (CLB) 798
+1 Lash of the Balrog (LTR) 408
+1 Lightning Bolt (CLB) 401
+1 Lightning Strike (SLD) 724
+1 March from the Black Gate (LTR) 94
+1 Mordor Muster (LTR) 96
+6 Mountain (SNC) 278
+1 Night's Whisper (LTC) 205
+1 Opt (LTC) 194
+1 Orcish Medicine (LTR) 104
+1 Pelakka Predation / Pelakka Caverns (ZNR) 120
+1 Pyretic Ritual (SLD) 1064
+1 Rakdos Carnarium (C20) 300
+1 Rapturous Moment (SOS) 219
+1 Reckless Ransacking (ECL) 152
+1 Relentless Advance (WAR) 64
+1 Rite of Flame (SS3) 7
+1 Rogue's Passage (MOC) 421
+1 Sauron, Lord of the Rings (LTC) 4
+1 Seething Song (9ED) 216
+1 Sleight of Hand (SOA) 22
+1 Smite the Deathless (LTR) 148 *F*
+1 Soothing of Sméagol (LTR) 70
+1 Spellweaver Volute (PLST) FUT-59 *F*
+1 Spikefield Hazard / Spikefield Cave (ZNR) 166
+1 Stern Scolding (LTR) 71
+1 Strike It Rich (MH2) 143
+1 Sulfur Falls (BLC) 333
+1 Summons of Saruman (LTC) 70
+1 Surrounded by Orcs (LTR) 73 *F*
+1 Swamp (VOW) 272
+1 Swamp (VOW) 273
+4 Swamp (MID) 272
+1 Swarming of Moria (LTR) 150
+1 Swat (ONS) 174
+1 The Mouth of Sauron (LTR) 216
+1 Tidings of War (HOB) 115
+1 Trade the Helm (DFT) 69 *F*
+1 Treason of Isengard (LTR) 74 *F*
+1 Village Rites (KHM) 117 *F*
+1 Wisdom of Ages (PSOS) 71p
+    In 
+1 Along the Crooked Way (HOB) 60
+1 Ashenmoor Liege (2X2) 174
+1 Bothersome Noisemaker (HOB) 89
+1 Dropkick Bomber (FDN) 537
+1 Glen Elendra Liege (WOC) 138
+1 Goblin Electromancer (TDC) 99
+1 Goblin Flectomancer (GPT) 116
+1 Goblin Trashmaster (PM19) 144p
+1 Hobgoblin Bandit Lord (PAFR) 147p
+1 Mad Auntie (PLST) MMA-90
+1 Mindwrack Liege (2X2) 255
+1 Mizzix of the Izmagnus (CMM) 348
+1 Molten-Core Maestro (SOS) 125
+1 Pompous Battlemage / Improvised Act (FRA) 90
+1 Rundvelt Hordemaster (PLST) DMU-142
+1 Sanar, Unfinished Genius / Wild Idea (SOS) 223
+1 Taster of Wares (ECL) 121

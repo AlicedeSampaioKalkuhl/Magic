@@ -1,0 +1,57 @@
+    Worf
+1 Alexander, Ship's Fool (TRC) 81
+1 Ambassador K'Ehleyr (TRC) 9
+1 Arcane Signet (TRC) 485
+1 Blood-Sport Champion (TRC) 58
+1 Cha'DIch Investigator (TRK) 97
+1 Combat Celebrant (TRC) 451
+1 Curzon Dax, Bound by Blood (TRC) 92
+1 Disrupt Decorum (TRC) 452
+1 Gagh Slinger (TRC) 66
+1 Gnarling Targ (TRC) 69
+1 Grilka, Widowed Warrior (TRC) 70
+1 Herald's Horn (TRC) 493
+1 Imperial Hullbreachers (TRC) 18
+1 Indelicate Healer (TRC) 19
+1 Kang, Suspicious Captain (TRC) 71
+1 Klingon Strike Force (TRC) 199
+1 Kor, Cause of Vengeance (TRC) 96
+1 Kruge, Genesis Seeker (TRC) 165
+1 Kurn, Son of Mogh (TRC) 60
+1 Martok, Hero of the Empire (TRC) 23
+1 Merciful Mandate (TRC) 25
+1 Munitions Enthusiast (PW26) 18
+1 Own the Day (TRC) 73
+1 Professional Face-Breaker (TRC) 453
+1 Qo'noS Quartermaster (TRC) 74
+1 Right of Vengeance (TRC) 27
+1 Sol Ring (TRC) 499
+1 Space Marine Devastator (40K) 14
+1 The Promise of Kahless (TRC) 61
+1 Ultramarines Honour Guard (40K) 18
+1 Voq, Torchbearer (TRC) 63
+1 Worf, Chief Tactical Officer (TRC) 141
+1 World at War (TRC) 456
+1 Zephyrim (40K) 20
+    In 
+1 Blood-Chin Fanatic (DTK) 88
+1 Brighthearth Banneret (MOR) 88
+1 Chief of the Edge (KTK) 169
+1 Chief of the Scale (KTK) 170
+1 Dahar Master (TRK) 146
+1 General Chang, Cold Warrior (TRK) 109
+1 Gowron, Eager for Battle (TRK) 237
+1 Herald of Dromoka (DTK) 22
+1 Kargan Warleader (ZNR) 224
+1 L'Rell, Fierce Visionary (TRK) 247
+1 Oketra's Monument (DMC) 188
+1 Raiders' Spoils (KTK) 83
+1 Rush of Battle (KTK) 19
+1 Suki, Kyoshi Captain (TLE) 85
+1 Targ Wrangler (TRK) 175
+1 Test of Identity (TRK) 177
+1 The Duras Sisters (TRK) 235
+1 Within Range (TDC) 32
+1 Worf, Honor-Bound Warrior (TRK) 256
+1 Worf, Intelligence Contractor (TRK) 180
+1 Zurgo, Thunder's Decree (TDM) 237

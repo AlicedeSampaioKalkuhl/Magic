@@ -1,0 +1,37 @@
+    Picard, Luminary 
+
+    In 
+1 Adagia, Windswept Bastion (PEOE) 250p
+1 Andoria (TRK) 275
+1 Bajor (TRK) 277
+1 Captain Jean-Luc Picard (TRK) 7
+1 Class-F Shuttlecraft (TRK) 259
+1 Debris Field Crusher (EOE) 131
+1 Drill Too Deep (EOE) 133
+1 Federation Resupply (TRK) 18
+1 Galvanizing Sawship (EOE) 136
+1 Gaseous Anomaly (TRK) 284
+1 Genesis Effect (TRK) 151
+1 Guidance Failure (TRK) 60
+1 Inspirit, Flagship Vessel (EOC) 2
+1 Jefferies Tube (TRC) 114
+1 K'Vort-Class Raider (TRC) 116
+1 Kavaron, Memorial World (EOE) 255
+1 Lt. Cmdr. Geordi La Forge (TRK) 70
+1 Rutherford, Upgraded Ensign (TRK) 32
+1 Sarcophagus, Ship of the Dead (TRK) 170
+1 Shore Leave Planet (TRC) 130
+1 Spatial Anomaly (TRK) 296
+1 Subspace Anomaly (TRK) 300
+1 U.S.S. Defiant, Tough Little Ship (TRC) 125
+1 U.S.S. Enterprise-A, Free Spirit (TRK) 43
+1 U.S.S. Enterprise-E, Sovereign (TRC) 34
+1 U.S.S. Prometheus, Prototype (TRC) 128
+1 U.S.S. Stargazer, Here and There (TRC) 129
+1 Unification (TRC) 107
+1 Uthros Research Craft (EOC) 7
+1 Uthros, Titanic Godcore (PEOE) 260p
+1 Vulcan (TRK) 305
+1 Warmaker Gunship (EOE) 167
+1 Warp Core (TRK) 274
+1 Wedgelight Rammer (EOE) 43

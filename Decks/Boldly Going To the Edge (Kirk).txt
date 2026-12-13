@@ -1,0 +1,78 @@
+    Kirk, Boldy Going 
+1 70,000 Light-Years from Home (TRK) 1
+1 Astral Cornucopia (EOC) 131
+1 Atmospheric Greenhouse (EOE) 171
+1 Austere Command (TRC) 418
+1 Body of Knowledge (BLC) 163
+1 Brad Boimler, Eager Ensign (TRK) 5
+1 Captain America, Living Legend (MSH) 210
+1 Captain Jean-Luc Picard (TRK) 7
+1 Class-F Shuttlecraft (TRK) 259
+1 Coalition Relic (DDE) 54
+1 Command Tower (LTC) 301
+1 Coordinated Maneuver (TDM) 6
+1 Coretapper (EOC) 132
+1 Darksteel Reactor (EOC) 134
+1 Disallow (DRC) 74
+1 Dispatch (EOC) 64
+1 Disruption Protocol (NEO) 51
+1 Dominion Supervisor (TRK) 195
+1 Dr. Joseph M'Benga (TRK) 469
+1 Earth, Sector 001 (TRK) 281
+1 Emergency Holographic Crew (TRK) 55
+1 Enterprise NX-01 (TRK) 58
+1 Exploration Broodship (EOC) 14
+7 Forest (TRK) 325
+1 Hemmer, Fixing What Is Broken (TRK) 239
+1 Iron Spider, Stark Upgrade (LMAR) 4 *F*
+8 Island (TRK) 319
+1 Jefferies Tube (TRC) 114
+1 Karn's Bastion (EOC) 163
+1 Kirk, Man of Action (TRC) 180
+1 Loading Zone (PEOE) 196p
+1 Lt. Cmdr. Geordi La Forge (TRK) 70
+1 Lumen-Class Frigate (PEOE) 25p
+1 Lux Artillery (EOC) 140
+1 McCoy, Not a Bricklayer (TRC) 99
+1 Moxite Refinery (EOC) 17
+1 Nanoform Sentinel (EOE) 71
+1 Nesting Grounds (NCC) 418
+1 Oberth-Class Starship (TRK) 26
+1 Padeem, Consul of Innovation (FDC) 71
+1 Patrolling Peacemaker (EOC) 5
+10 Plains (TRK) 317
+1 Reliquary Tower (PF23) 3 *F*
+1 Requisition Raid (SOA) 10
+1 Rescue Skiff (EOE) 32
+1 Resourceful Defense (EOC) 67
+1 Risa (TRK) 293 *F*
+1 Rutherford, Upgraded Ensign (TRK) 32
+1 Scour for Scrap (EOE) 73
+1 Seaside Citadel (TRC) 556
+1 Shields Up! (TRK) 35
+1 Starfleet Communicator (TRC) 121
+1 Starship Enterprise (TRC) 122
+1 Sulu, Heroic Helmsman (TRC) 185 *F*
+1 Suurok-Class Science Vessel (TRK) 83
+1 Tale of Katara and Toph (TLE) 143
+1 Test of Courage (TRK) 220
+1 The Eternity Elevator (PEOE) 241p
+1 Time Wipe (DMC) 173
+1 Type-03 Borg Vessel (TRC) 33
+1 U.S.S. Cerritos, Following Up (TRK) 272
+1 U.S.S. Defiant, Tough Little Ship (TRC) 125
+1 U.S.S. Discovery, at Black Alert (TRK) 554 *F*
+1 U.S.S. Enterprise-A, Free Spirit (TRK) 43
+1 U.S.S. Enterprise-D, Galaxy-Class (TRK) 557 *F*
+1 U.S.S. Excelsior, Cutting Edge (TRK) 44
+1 U.S.S. Prometheus, Prototype (TRC) 128
+1 U.S.S. Voyager, Lone Wanderer (TRK) 222
+1 Unwinding Clock (TRC) 510
+1 Uthros Research Craft (EOC) 7
+1 Vulcan (TRK) 305 *F*
+1 Walking Ballista (SLD) 1265 *F*
+1 Warp Core (TRK) 274
+1 Wedgelight Rammer (EOE) 43
+1 Wylie Duke, Atiin Hero (OTJ) 239
+1 Xenobotanist (TRK) 224 *F*
+1 Zefram Cochrane, Warp Pioneer (TRK) 90

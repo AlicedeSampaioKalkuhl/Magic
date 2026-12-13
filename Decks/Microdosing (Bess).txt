@@ -1,0 +1,100 @@
+    Bess, Soul Nourisher 
+1 Access Tunnel (STX) 262
+1 Ajani, Sleeper Agent (DMU) 192
+1 Akroma's Will (M3C) 165
+1 Annex Sentry (ONE) 2
+1 Arbor Elf (WWK) 95
+1 Arcane Signet (MIC) 157
+1 Avacyn's Pilgrim (PLST) MM3-119
+1 Basilica Shepherd (ONE) 4
+1 Bloated Contaminator (ONE) 159
+1 Boss's Chauffeur (BLC) 137
+1 Branchloft Pathway / Boulderloft Pathway (PLST) ZNR-258
+1 Brushland (LTC) 297
+1 Carrion Call (SOM) 115
+1 Charge of the Mites (ONE) 6
+1 Clifftop Lookout (BLB) 168
+1 Command Tower (MKC) 256
+1 Compleat Devotion (ONE) 7
+1 Contagion Clasp (ECC) 140
+1 Crawling Chorus (ONE) 8
+1 Cultivate (LTC) 236
+1 Disenchant (BRO) 6 *F*
+1 Elvish Mystic (CMM) 648
+1 Elvish Rejuvenator (ZNC) 63
+1 Elvish Visionary (LTC) 240
+1 Farhaven Elf (LTC) 243
+1 Fell the Mighty (LTC) 167
+2 Forest (ONE) 276 *F*
+5 Forest (ONE) 266
+4 Forest (ONE) 271
+1 Fynn, the Fangbearer (MUL) 91 *E*
+1 Glistener Elf (NPH) 111
+1 Haazda Marshal (GRN) 13 *F*
+1 Haywire Mite (SOC) 349
+1 Ichorclaw Myr (SOM) 166
+1 Ichorspit Basilisk (ONE) 170 *F*
+1 Indoctrination Attendant (ONE) 16
+1 Infectious Bite (ONE) 172
+1 Infested Fleshcutter (ONE) 17
+1 Llanowar Elves (DOM) 168
+1 Mage's Attendant (SNC) 21
+1 Maze's Mantle (ONE) 174
+1 Mite Overseer (ONE) 404
+1 Mosswort Bridge (MKC) 275
+1 Myr Convert (ONE) 234
+1 Necropede (SOM) 185
+1 Norn's Decree (ONC) 9
+1 Noxious Assault (ONE) 176 *F*
+1 Overgrown Farmland (TDC) 381
+1 Panharmonicon (DRC) 135
+1 Phyrexian Atlas (ONE) 237
+1 Plague Myr (MBS) 125
+1 Plague Nurse (ONE) 179
+3 Plains (ONE) 262
+8 Plains (MOM) 277 *F*
+1 Raise the Past (FDN) 22
+1 Rampant Growth (TDC) 265
+1 Rogue's Passage (LCC) 349
+1 Sakura-Tribe Elder (C19) 177
+1 Scute Swarm (ZNR) 203
+1 Selesnya Sanctuary (C13) 322
+1 Selesnya Signet (C13) 257
+1 Selfless Savior (SLD) 732
+1 Slaughter Singer (ONE) 216
+1 Sol Ring (WHO) 245
+1 Spirited Companion (NEO) 38
+1 Sunpetal Grove (TDC) 399
+1 Swords to Plowshares (BLC) 109
+1 Tangle Angler (SOM) 128
+1 Temple of the False God (VOC) 187
+1 Thirsting Roots (ONE) 185 *F*
+1 Three Tree Rootweaver (BLB) 198
+1 Trigon of Infestation (SOM) 214
+1 Triumph of the Hordes (PLST) NPH-123
+1 Unbounded Potential (MH2) 36
+1 Urban Daggertooth (MH2) 181 *F*
+1 Venerated Rotpriest (PONE) 192p
+1 Viral Spawning (ONE) 194 *F*
+1 Vitu-Ghazi, the City-Tree (SCD) 332
+1 Weathered Wayfarer (2X2) 34
+1 White Sun's Twilight (ONE) 38
+1 Wood Elves (LTC) 263
+1 Zealot's Conviction (ONE) 39
+        In 
+1 Assemble the Players (MKM) 3
+1 Decimator Web (MBS) 105
+1 Glistening Sphere (ONC) 20
+1 Goliath Hatchery (ONE) 408
+1 Grateful Apparition (ONC) 73
+1 Huatli, Radiant Champion (RIX) 159
+1 Inkmoth Nexus (SLD) 1207 *F*
+1 Jawbone Duelist (ONE) 18
+1 Pendelhaven (A25) 244
+1 Pendelhaven Elder (TSP) 209
+1 Pistus Strike (MBS) 86 *F*
+1 Skrelv, Defector Mite (ONE) 33
+1 Skrelv's Hive (ONE) 34
+1 The Seedcore (ONE) 259
+1 Tocasia's Welcome (BRO) 30
+        Out

@@ -1,0 +1,88 @@
+    Iroh
+1 Aang's Journey (TLA) 1
+1 Accumulate Wisdom (TLA) 44
+1 Arcane Signet (SCD) 257
+1 Catalyst Stone (ODY) 297
+1 Cursed Mirror (WHO) 474 *F*
+1 Elemental Teachings (TLA) 178
+1 Fire Nation Cadets (TLA) 134
+1 Glittering Stockpile (SNC) 107
+1 Gran-Gran (TLA) 54
+1 Guru Pathik (TLA) 223
+1 Hermitic Herbalist (TLA) 226
+1 How to Start a Riot (TLA) 140
+1 Iroh's Demonstration (TLA) 141
+1 Jeong Jeong, the Deserter (TLA) 142
+1 Longshot, Rebel Bowman (TLE) 120
+1 Origin of Metalbending (TLA) 187
+1 Professor Zei, Anthropologist (TLA) 238
+1 Reckless Blaze (TLE) 124
+1 Resonating Lute (SOS) 221
+1 Shared Roots (TLA) 196
+1 Sokka, Bold Boomeranger (TLA) 240
+1 Sol Ring (DSC) 94
+1 Storm-Kiln Artist (SOC) 255
+1 The Lion-Turtle (TLA) 232
+1 True Ancestry (TLA) 199
+1 Uncle Iroh (TLA) 248
+1 Zuko's Exile (TLA) 3
+    Check 
+1 Academic Dispute (STX) 91
+1 Arcane Subtraction (STX) 36
+1 Big Score (SNC) 102
+1 Collected Conjuring (MH1) 196
+1 Dig Through Time (DSC) 115
+1 Divide by Zero (STX) 41
+1 Draconic Intervention (STX) 96
+1 Elemental Summoning (STX) 183
+1 Enthusiastic Study (STX) 99
+1 Environmental Sciences (STX) 1
+1 Expanded Anatomy (STX) 2
+1 Experimental Overload (M21) 218
+1 Finale of Promise (WAR) 127
+1 First Day of Class (STX) 102
+1 Frantic Search (DMR) 51
+1 Gandalf's Sanction (LTR) 208
+1 Goblin Electromancer (NCC) 341
+1 Hit the Mother Lode (LCI) 404 *F*
+1 Igneous Inspiration (STX) 107
+1 Illuminate History (STX) 312 *F*
+1 Inevitable Betrayal (MH2) 446
+1 Introduction to Annihilation (STX) 3
+1 Introduction to Prophecy (STX) 4
+1 It'll Quench Ya! (TLA) 58
+1 Lier, Disciple of the Drowned (MID) 59
+1 Mana Geyser (5DN) 75
+1 Mascot Exhibition (STX) 5 *F*
+1 Master Pakku (TLA) 63
+1 Mercurial Transformation (STX) 47
+1 Muse Vortex (C21) 28
+1 Pop Quiz (STX) 49
+1 Rooftop Nuisance (SNC) 57
+1 Seize the Storm (INR) 170
+1 Snap (WOC) 110
+1 Start from Scratch (STX) 114
+1 Startle (MID) 78
+1 Surge to Victory (SOC) 256
+1 Teach by Example (STX) 241
+1 Teachings of the Archaics (STX) 299
+1 Unexpected Windfall (PIP) 193
+1 Volcanic Vision (DTK) 167
+    In 
+1 Back from the Brink (ISD) 44
+1 Beacon Bolt (GRN) 154
+1 Burning Wish (CN2) 152
+1 Cast Through Time (ROE) 55
+1 Chakra Meditation (TLE) 91
+1 Cosmic Epiphany (DMU) 283
+1 Cunning Wish (JUD) 37
+1 Dual Casting (AVR) 133
+1 Improvisation Capstone (SOS) 120
+1 Invasion of Arcavios / Invocation of the Founders (MOM) 61
+1 Overwhelming Victory (TLE) 123
+1 Ral, Crackling Wit (BLB) 230
+1 Reckless Blaze (TLE) 197
+1 Storm of Memories (TLE) 126
+1 Triple Triad (FIN) 166
+1 Waterbender's Restoration (TLE) 99
+1 Wild Ricochet (M14) 162

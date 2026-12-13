@@ -5,7 +5,7 @@ library(ggrepel)
 library(ggwordcloud)
 
 # If you don't wan to edit your decks from within R, you can import any table with the same column names. 
-decks<-read.csv("Decks.csv",quote="",stringsAsFactors=F,header=T) |> 
+decks<-read.csv("Decks.csv",quote="",stringsAsFactors=F,header=T) |>  
   mutate(won=ifelse(is.na(won),0,won),
          draw=ifelse(is.na(draw),0,draw),
          lost=ifelse(is.na(lost),0,lost)) |> 
@@ -51,7 +51,7 @@ col<-colours|>ggplot(aes(x="",colour,fill=identity))+
 
 #deck stats 
 low_decks <- decks|>
-  filter(played != 0 & type!="Unfinished" & power == "low")
+  filter(played != 0 & type!="Unfinished" & bracket %in% c("low","1","2"))
 low_games<- ggplot(low_decks,aes(played,deck,fill=played))+
         geom_bar(stat="identity")+
         scale_fill_viridis_c()+
@@ -60,7 +60,7 @@ low_games<- ggplot(low_decks,aes(played,deck,fill=played))+
         theme_bw()+
         theme(legend.position="none")
 mid_decks <- decks|>
-  filter(played != 0 & type!="Unfinished" & power == "mid") |> 
+  filter(played != 0 & type!="Unfinished" & bracket %in% c("mid","3")) |> 
   arrange(played)
 mid_games<- ggplot(mid_decks,aes(played,reorder(deck,played),fill=played))+
   geom_bar(stat="identity")+
@@ -70,7 +70,7 @@ mid_games<- ggplot(mid_decks,aes(played,reorder(deck,played),fill=played))+
   theme_bw()+
   theme(legend.position="none")
 high_decks <- decks|>
-  filter(played != 0 & type!="Unfinished" & power == "high")
+  filter(played != 0 & type!="Unfinished" & bracket %in% c("high","4"))
 high_games<- ggplot(high_decks,aes(played,reorder(deck,played),fill=played))+
   geom_bar(stat="identity")+
   ylab("decks")+
@@ -85,7 +85,7 @@ ggsave(mid_games,filename ="played_mid_power.png",width=3000,height =2255, dpi=3
 ggsave(high_games,filename ="played_high_power.png",width=3000,height =2255, dpi=300,units="px",device='png')
 
 decks|>
-  group_by(power)|>
+  group_by(bracket)|>
   count()
 # playable decks
 decks|>
@@ -127,8 +127,8 @@ cEDH_results
 ggsave('cEDH_results.png')
 
 
-buildme<-decks|>filter(type=="Unfinished")
-buildme|>pull(commander)
+buildme<-decks|>filter(type=="Unfinished")|>pull(commander)
+sample(buildme, 1)
 # wishlist (This is currently a little behind)
 
 artists<-decks|>separate_rows(artist,sep='&')|>group_by(artist)|>summarise(n=n())|>arrange(desc(n))
@@ -142,7 +142,7 @@ art <-  artists |>
 art
 ggsave('artists.png')
 # search for a specific artist 
-decks|>dplyr::filter(str_detect(artist,"Jesper Ejsing"))|>arrange(commander)|>pull(commander) 
+decks|>dplyr::filter(str_detect(artist,"Greg Staples"))|>arrange(commander)|>pull(commander) 
 
 # filter by colour
 decks|>dplyr::filter(U==T&W==T)|>pull(commander)

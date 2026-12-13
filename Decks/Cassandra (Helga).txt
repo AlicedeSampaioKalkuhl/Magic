@@ -1,0 +1,125 @@
+    Helga, Skittish Seer 
+1 Animist's Awakening (SOC) 261
+1 Arcane Signet (CLB) 298
+1 Astral Cornucopia (EOC) 131
+1 Azorius Chancery (C13) 274
+1 Benevolent Hydra (SOC) 124
+1 Berta, Wise Extrapolator (SOS) 175
+1 Biomass Mutation (SOC) 297
+1 Brass Infiniscope (SOC) 99
+1 Broodlord (40K) 89
+1 Capricopian (C20) 58
+1 Cathedral Acolyte (PIP) 75
+1 Command Tower (MIC) 170
+1 Commander's Insight (SOC) 113
+1 Communal Brewing (BLC) 29
+1 Curse of the Swine (TDC) 149
+1 Elementalist's Palette (C21) 76
+1 Elusive Otter / Grove's Bounty (WOE) 225
+1 Entrancing Melody (SOC) 196
+1 Entreat the Angels (DSC) 99
+1 Exotic Orchard (CLB) 893
+1 Expansion Algorithm (SOC) 69
+1 Finale of Glory (CLU) 61
+1 Forest (BRO) 277 *F*
+1 Forest (MOM) 281 *F*
+2 Forest (BRO) 276 *F*
+3 Forest (MID) 384 *F*
+1 Forest (LCI) 401 *F*
+1 Forest (ECL) 273 *F*
+1 Fractalize (SOS) 51
+1 Frog Butler (TMT) 114
+1 Goldvein Hydra (OTJ) 167 *F*
+1 Grand Crescendo (NCC) 16
+1 Hangarback Walker (SOC) 348
+1 Hungering Hydra (C20) 177
+1 Hydroid Krasis (MKC) 212
+1 Ingenious Prodigy (SOC) 115
+1 Island (BLB) 267 *F*
+1 Island (BLB) 268
+1 Island (BLB) 268 *F*
+1 Island (MKM) 279 *F*
+1 Island (MKM) 280 *F*
+4 Island (BLB) 266
+1 Island (MID) 381 *F*
+1 Island (BLB) 269
+1 Island (VOW) 399 *F*
+1 Kami of Whispered Hopes (MOM) 196
+1 Kinetic Ooze (SOC) 39
+1 Lair of the Hydra (PAFR) 259s *F*
+1 Lifeblood Hydra (SOC) 274
+1 Luxurious Libation (SNC) 152
+1 Mana Bloom (SOC) 275
+1 March of Swirling Mist (PNEO) 61p
+1 Marketback Walker (PDFT) 235p *F*
+1 Martial Coup (NCC) 206
+1 Mind into Matter (SOS) 202
+1 Nev, the Practical Dean (SOC) 89
+1 Nexos (40K) 95
+1 Nimbus Swimmer (GTC) 181
+1 Nissa, Steward of Elements (C20) 224
+1 Opal Palace (SOC) 390
+1 Open the Way (SOC) 280
+1 Owlin Spiralmancer (SOC) 72
+1 Plains (BLB) 262 *F*
+1 Plains (BLB) 263 *F*
+1 Plains (BLB) 263
+1 Plains (BLB) 264
+2 Plains (ONE) 272 *F*
+1 Primordial Hydra (SLD) 1330 *F*
+1 Raised by Giants (CLB) 520 *E*
+1 Seaside Citadel (NCC) 425
+1 Selesnya Sanctuary (MKC) 290
+1 Silkguard (SOC) 286
+1 Simic Growth Chamber (MOC) 424
+1 Sita Varma, Masked Racer (DFT) 223
+1 Sol Ring (KHC) 104
+1 Sporocyst (40K) 98
+1 Steelbane Hydra (NCC) 313
+1 Stonecoil Serpent (SLD) 1226 *F*
+1 Striding Shotcaller / Run the Play (SOC) 50
+1 Stroke of Genius (MOC) 238
+1 Syncopate (INR) 89
+1 Termagant Swarm (40K) 99
+1 Tervigon (40K) 100
+1 The Goose Mother (WOE) 204
+1 Transcendent Message (MOM) 354 *F*
+1 Tribute to the World Tree (MOM) 211
+1 Troyan, Gutsy Explorer (WOE) 217 *F*
+1 Tyvar's Stand (ONE) 190
+1 Unbound Flourishing (SOC) 126
+1 Vastwood Hydra (C20) 194
+1 Voracious Hydra (SLD) 1491
+1 Zimone, Infinite Analyst (SOC) 10 *F*
+         In 
+1 Aberrant (40K) 86
+1 Boon of Boseiju (NEO) 176
+1 Dazzling Theater / Prop Room (DSK) 3
+1 Decanter of Endless Water (CLB) 309
+1 Forgotten Ancient (MOC) 297
+1 Geometer's Arthropod (SOS) 191
+1 Guiding Hydra (FRA) 11
+1 Mikaeus, the Lunarch (MOC) 197
+1 Mosswort Bridge (MKC) 275
+1 Nyxborn Hydra (MH3) 164
+1 Ochre Jelly (AFR) 196
+1 Ozolith, the Shattered Spire (MOM) 198
+1 Protean Hydra (M11) 194
+1 Rampaging Yao Guai (PIP) 82
+1 Reliquary Tower (BLC) 132
+1 Rogue's Passage (OTC) 313
+1 Saryth, the Viper's Fang (MID) 197
+1 Shining Shoal (BOK) 21
+1 Stumpsquall Hydra (CMR) 367
+1 Temper (STH) 20
+1 Temple of the False God (OTC) 334
+1 Thought Vessel (BLC) 289
+1 Twenty-Toed Toad (PLST) BLC-16
+1 Tyrant Guard (40K) 103
+1 Wren's Run Hydra (MH2) 183
+        Out 
+Sol Ring Out 
+Arcane Signet out 
+Fractalize out 
+Syncopate out 
+Open the Way out 

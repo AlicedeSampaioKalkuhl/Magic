@@ -1,0 +1,146 @@
+Narci 
+1 Ancestral Mask (EMA) 157
+1 Barbara Wright (WHO) 14
+1 Battle for Bretagard (CMM) 916
+1 Befriending the Moths / Imperial Moth (NEO) 4
+1 Binding the Old Gods (KHM) 206
+1 Boseiju Reaches Skyward / Branch of Boseiju (NEO) 177 *F*
+1 Braids's Frightful Return (DMU) 85
+1 Candletrap (MID) 9
+1 Cybertron (SLD) 710
+1 Dark Tutelage (WOT) 28
+1 Dawn of a New Age (LTR) 5
+1 Deathreap Ritual (NCC) 336
+1 Deceptive Landscape (MH3) 219
+1 Demon of Fate's Design (CMM) 731
+1 Destiny Spinner (CMM) 890
+1 Elspeth Conquers Death (THB) 13
+1 Elspeth's Nightmare (THB) 91
+1 Esper Origins / Summon: Esper Maduin (FIN) 185
+1 Evolutionary Leap (NCC) 288
+1 Exotic Orchard (C21) 288
+1 Firja's Retribution (CLB) 846
+1 Font of Fertility (CMM) 895
+1 Forest (MKM) 286 *F*
+2 Forest (MKM) 285 *F*
+1 Forest (THB) 286 *F*
+1 Forest (DSK) 285 *F*
+1 Forest (DSK) 286 *F*
+1 Forest (NEO) 292 *F*
+1 Golgari Rot Farm (TDC) 368
+1 Graypelt Refuge (PCA) 118
+1 Gylwain, Casting Director (WOC) 4 *F*
+1 Heliod's Pilgrim (THB) 20
+1 Idyllic Tutor (THB) 24
+1 Jukai Naturalist (NEO) 225
+1 Jungle Hollow (DFT) 256
+1 Leyline of Sanctity (M11) 21
+1 Life of Toshiro Umezawa / Memory of Toshiro (NEO) 108
+1 Long List of the Ents (LTR) 174
+1 Love Song of Night and Day (CMM) 827
+1 Master Weaver, Web Protector (MAR) 32
+1 Mesa Enchantress (CMM) 828
+1 Michiko's Reign of Truth / Portrait of Michiko (NEO) 29
+1 Midnight Snack (FDN) 65
+1 Momentum Breaker (DFT) 97 *F*
+1 No Rest for the Wicked (USG) 142
+1 Nyxborn Behemoth (CMM) 742
+1 Oath of the Grey Host (LTR) 101
+1 Omen of the Hunt (CMM) 906
+1 One Ring to Rule Them All (LTR) 102
+1 Orzhov Basilica (2X2) 327
+1 Phyrexian Scriptures (MOC) 266
+2 Plains (DSK) 272
+1 Plains (THB) 278 *F*
+1 Plains (THB) 279 *F*
+1 Plains (SNC) 263 *F*
+1 Plains (DSK) 278 *F*
+1 Plains (DSK) 277 *F*
+1 Reliquary Tower (PF23) 3
+1 Rite of Harmony (PMID) 236p
+1 Sanctum Weaver (CMM) 910
+1 Sandsteppe Citadel (PLST) CM2-264
+1 Sanguine Bond (C13) 92
+1 Scoured Barrens (TDM) 267 *F*
+1 Selesnya Sanctuary (C20) 308
+1 Setessan Champion (CMM) 912
+1 Sigil of the Empty Throne (PCA) 11
+1 Song of Freyalise (DOM) 179
+1 Soul Snare (MKC) 85
+1 Starfield Mystic (CMM) 839
+1 Sterling Grove (MH2) 293
+1 Summon: Fat Chocobo (FIN) 371
+1 Summon: Primal Garuda (FIN) 37
+1 Swamp (DSK) 282 *F*
+2 Swamp (WOE) 272 *F*
+2 Swamp (WOE) 271 *F*
+1 Sythis, Harvest's Hand (MH2) 214
+1 Tale of Tinúviel (LTR) 34
+1 Tales of Master Seshiro / Seshiro's Living Legacy (NEO) 210 *F*
+1 Temple of Malady (TDC) 403
+1 Temple of Plenty (MKC) 304
+1 Temple of Silence (TDC) 406
+1 The Binding of the Titans (CMM) 886
+1 The Death of Gwen Stacy (SPM) 223
+1 The Eldest Reborn (DSC) 139
+1 The Fall of Lord Konda / Fragment of Konda (NEO) 12
+1 The First Iroan Games (THB) 170
+1 The Girl in the Fireplace (WHO) 21 *F*
+1 The Long Reach of Night / Animus of Night's Reach (NEO) 109
+1 The Night of the Doctor (WHO) 24
+1 The War in Heaven (40K) 69
+1 Tribute to the World Tree (MOM) 373 *F*
+1 Verduran Enchantress (SLD) 1004
+1 Welcome to Sweettooth (WOE) 198
+1 Wicked Visitor (WOE) 118
+1 Yuna, Hope of Spira (FIN) 250
+    In 
+1 Ajani Fells the Godsire (MH3) 19
+1 Azusa's Many Journeys / Likeness of the Seeker (NEO) 172
+1 Balance of Terror (TRC) 10
+1 Carmen, Cruel Skymarcher (LCC) 5
+1 Crystal Chimes (C15) 250
+1 Crystal Fragments / Summon: Alexander (FIN) 13
+1 Dáin, Lord of the Iron Hills (HOB) 8
+1 Down, Down to Goblin-town (HOB) 65
+1 Era of Enlightenment / Hand of Enlightenment (NEO) 11
+1 Fall of the Impostor (KHM) 208
+1 Femeref Enchantress (VIS) 129
+1 Ghostly Dancers (DSK) 13
+1 Historian's Boon (DMC) 21
+1 In the Pale Moonlight (TRK) 117
+1 Jugan Defends the Temple / Remnant of the Rising Star (NEO) 194
+1 Neva, Stalked by Nightmares (WOE) 209
+1 Origin of Spider-Man (SPM) 9
+1 Seal of Cleansing (MKC) 80
+1 Starfield of Nyx (CMM) 840
+1 Summon: Anima (FIN) 120
+1 Summon: Magus Sisters (FIC) 71
+1 Summon: Primal Odin (FIN) 121
+1 Summon: Yojimbo (FIC) 28
+1 Teachings of the Kirin / Kirin-Touched Orochi (NEO) 212
+1 The Dragon-Kami Reborn / Dragon-Kami's Egg (NEO) 181
+1 The Inner Light (TRK) 241
+1 The Legend of Yangchen / Avatar Yangchen (TLA) 27
+1 The Restoration of Eiganjo / Architect of Restoration (NEO) 34
+1 The Witch's Vanity (WOE) 119
+1 Three Blind Mice (WOE) 35
+1 Triumph of Gerrard (DOM) 38
+1 Urza's Saga (MH2) 259
+1 Vorinclex / The Grand Evolution (MOM) 213
+    Out 
+Long List of the Ents out 
+Midnight Snack out
+The Girl in the Fireplace out
+The Binding of the Titans out 
+Evolutionary Leap out
+Welcome to Sweettooth out 
+Momentum Breaker out
+No Rest for the Wicked out 
+Deathreap Ritual out 
+Firja's Retribution out
+Vault 12 out
+The War in Heaven out
+The Night of the Doctor out
+Gylwain out 
+Leyline of Sanctity out 

@@ -1,0 +1,176 @@
+Firja 
+1 Access Tunnel (PW26) 9
+1 Adventurous Eater / Have a Bite (SOS) 72 *F*
+1 Arcane Signet (C20) 237
+1 Austere Command (LCC) 126
+1 Bastion Protector (MIC) 80
+1 Bojuka Bog (DSC) 265
+1 Caves of Koilos (DSC) 268
+1 Celebrity Fencer (SNC) 7
+1 Celestine, the Living Saint (40K) 10
+1 Cheerful Osteomancer / Raise Dead (SOS) 76
+1 Cleansing Nova (SLD) 730
+1 Command Tower (TDC) 107
+1 Cut Short (MOM) 10 *F*
+1 Dark Dabbling (UMA) 91
+1 Deadly Precision (TLA) 95
+1 Drana and Linvala (MOM) 305
+1 Elspeth, Knight-Errant (SLD) 1001
+1 Elspeth, Sun's Champion (MKC) 62
+1 Endless Obedience (M15) 94
+1 Everybody Lives! (WHO) 18
+1 Fabled Passage (SOC) 130
+1 Fetid Heath (MOC) 399
+1 Forum of Amity (SOS) 256
+1 Graduation Day (SOS) 16 *F*
+1 Honorbound Page / Forum's Favor (SOS) 19 *F*
+1 Indulging Patrician (TDC) 292
+1 Inkshape Demonstrator (SOS) 21
+1 Interjection (SOS) 22 *F*
+1 Joined Researchers / Secret Rendezvous (SOS) 23
+1 Karmic Guide (SOC) 151
+1 Kaya, Intangible Slayer (ONE) 205
+1 Kaya's Onslaught (KHM) 18 *F*
+1 Keen Duelist (SOC) 218
+1 Killian's Confidence (SOS) 197 *F*
+1 Knight of the White Orchid (SLD) 1045
+1 Liliana of the Dark Realms (SLD) 1107
+1 Liliana, Death's Majesty (MIC) 121
+1 Massacre Girl (OTC) 140
+1 Melancholic Poet (SOS) 90
+1 Minas Tirith (LTR) 256
+1 Mistveil Plains (SOC) 386
+1 Mortify (RNA) 192
+1 Myrel, Shield of Argive (BRO) 18
+1 Nightshade Harvester (CMR) 138
+1 One Last Job (OTJ) 22
+1 Orzhov Basilica (CMM) 1018
+1 Orzhov Signet (LCC) 310
+1 Perfect Intimidation (ECL) 115
+1 Plains (ZNR) 266 *F*
+1 Plains (DSK) 272 *F*
+1 Plains (MKM) 272
+1 Plains (MKM) 272 *F*
+3 Plains (SNC) 272
+1 Plains (SNC) 272 *F*
+1 Plains (SNC) 273
+1 Plains (DSK) 272
+1 Potioner's Trove (SOS) 251
+1 Protection Racket (NCC) 39
+1 Pull from the Grave (SOS) 95
+1 Regna's Sanction (BBD) 30
+1 Renewed Faith (A25) 31
+1 Rumor Gatherer (SNC) 29
+1 Scathing Shadelock / Venomous Words (SOS) 98
+1 Scheming Silvertongue / Sign in Blood (SOS) 99
+1 Scolding Administrator (SOS) 224
+1 Secret Rendezvous (SOC) 166
+1 Serra Paragon (SOC) 169
+1 Shelter (ODY) 46
+1 Skycoach Waypoint (SOS) 261
+1 Snooping Page (SOS) 227 *F*
+1 Social Snub (SOS) 228
+1 Sol Ring (BLC) 129
+1 Stensian Sanguinist / Exsanguinate (SOC) 29
+1 Stirring Hopesinger (SOS) 35
+1 Sungold Sentinel (MID) 37
+1 Swamp (NEO) 298 *F*
+1 Swamp (SNC) 277
+2 Swamp (SNC) 276
+2 Swamp (MKM) 274
+2 Swamp (MKM) 274 *F*
+1 Tainted Field (CMM) 1039
+1 Talisman of Hierarchy (DRC) 142
+1 Temple of Silence (DRC) 178
+1 Temple of the False God (CLB) 925
+1 Tergrid, God of Fright / Tergrid's Lantern (KHM) 112
+1 Teysa, Envoy of Ghosts (C15) 234
+1 Teysa, Opulent Oligarch (MKM) 234
+1 The Eternal Wanderer (ONE) 11
+1 Triad of Fates (THS) 206
+1 True Love's Kiss (ELD) 34 *F*
+1 Umbral Expanse (SOC) 60
+1 Vault of the Archangel (MOC) 443
+1 Windbrisk Heights (CLB) 930
+ In 
+1 Angelic Renewal (UMA) 10
+1 Animate Dead (MKC) 125
+1 Archpriest of Shadows (MOM) 356
+1 Ascent of the Worthy (KHM) 202
+1 Bitter Ordeal (FUT) 80
+1 Bolas's Citadel (PWAR) 79p
+1 Clever Lumimancer (STX) 10
+1 Coiling Rebirth (BLB) 86
+1 Conciliator's Duelist (SOS) 182
+1 Consuming Vapors (ROE) 101
+1 Cut of the Profits (PSNC) 72p
+1 Debtors' Knell (C21) 215
+1 Defacing Duskmage / Vandal's Edit (SOC) 93
+1 Dig Up the Body (SNC) 76
+1 Dread Return (CMM) 153
+1 Eager First-Year (STX) 16
+1 Emeria Shepherd (ZNC) 16
+1 Emeria's Call / Emeria, Shattered Skyclave (ZNR) 12
+1 Forum Necroscribe (SOS) 84
+1 Grave Researcher / Reanimate (SOS) 85
+1 Grisly Sigil (SNC) 82
+1 Hagra Mauling / Hagra Broodpit (ZNR) 106
+1 Illicit Shipment (SNC) 83
+1 Informed Inkwright (SOS) 20
+1 Join the Maestros (SNC) 85
+1 Killian, Ink Duelist (STX) 197
+1 Lecturing Scornmage (SOS) 87
+1 Leonin Lightscribe (STX) 20
+1 Lively Dirge (OTJ) 93 *F*
+1 Living Death (LTC) 203
+1 Malakir Rebirth / Malakir Mire (ZNR) 111
+1 Necromancy (MKC) 131
+1 Practiced Offense (SOS) 25
+1 Professor Onyx (DSC) 153
+1 Raise the Draugr (KHM) 105
+1 Reanimate (FIC) 282
+1 Sevinne's Reclamation (SOC) 170
+1 Silverquill Apprentice (STX) 231 *F*
+1 Silverquill, the Disputant (SOS) 226
+1 Songs of the Damned (UMA) 115
+1 Storm Herd (GPT) 19
+1 Sun Titan (C20) 101
+1 Tendrils of Agony (SCG) 75
+1 Tortured Existence (STH) 74
+1 Unburial Rites (2X2) 95 *F*
+1 Victimize (CMR) 157
+1 Village Rites (LCC) 212
+1 Wayfarer's Bauble (LCC) 317
+1 Xander's Pact (NCC) 43
+
+    Out 
+Elspeth, Knight Errant out 
+Liliana of the Dark Realms out 
+Liliana, Death's Majesty out 
+Elspeth, Sun's champion otu 
+The Eternal Wandere out 
+Kaya Intangible Slayer out 
+Keen Duelist out 
+Knight of the White Orchid out 
+Sungold Sentinel out 
+Bastion Protector out 
+Rumor Gatherer out 
+Indulging patrician out 
+Teysa, Opulent Oligarh out 
+Celebrity Fencer out 
+Honorbound page out 
+Inkshape Demonstrator out 
+Myrel, Shield of Argive out 
+Nightshade Harvester out 
+Triad of Fates out 
+massacre girl out 
+Tergrid out 
+Teysa, Envoy of Ghosts out 
+Scathing Shadelock out 
+Perfect Intimidator out 
+Ragna's Sanction out 
+Interjection out 
+Shelter out 
+Cut Short out 
+Renewed Faith out 
+Protection Racket out 

@@ -1,0 +1,135 @@
+Riku 
+1 Aether Channeler (BLC) 160
+1 Amazing Acrobatics (SPM) 25
+1 Arcane Signet (MKC) 223
+1 Artistic Process (SOS) 108 *F*
+1 Atarka's Command (2X2) 176 *F*
+1 Borrowed Hostility (PLST) EMN-121
+1 Caught in the Crossfire (OTJ) 117
+1 Change the Equation (MOM) 50 *F*
+1 Choose Your Weapon (AFR) 175
+1 Choreographed Sparks (SOS) 331 *F*
+1 Clan Defiance (GTC) 151
+1 Command Tower (OTC) 280
+1 Crushing Canopy (PLST) GRN-126
+1 Crushing Vines (CMR) 221
+1 Diary of Dreams (SOS) 248 *F*
+1 Djinn of the Fountain (DMU) 47
+1 Evolution Charm (C20) 171
+1 Exotic Orchard (PCA) 117
+1 Explosive Derailment (OTJ) 122
+1 Fiery Confluence (LCC) 226
+1 Fire Magic (FIN) 136 *F*
+1 Flame of Anor (LTR) 203 *F*
+1 Forest (SNC) 271 *F*
+4 Forest (MOM) 281 *F*
+2 Forest (OTJ) 286 *F*
+1 Frontier Bivouac (MOC) 402
+1 Glorious Decay (SOS) 150
+1 Go Forth (J25) 20
+1 Go Nuts! (MSH) 168
+1 Gruul Signet (PLST) C16-256
+1 Gruul Turf (PCA) 119
+1 Hull Breach (PLS) 111
+1 Hullbreaker Horror (INR) 303
+1 Hydro-Channeler (SOS) 54
+1 Ice Magic (FIN) 56
+1 Into the Fire (MOM) 364
+2 Island (DFT) 281 *F*
+2 Island (DFT) 280 *F*
+1 Island (OTJ) 273 *F*
+1 Island (DFT) 282 *F*
+1 Izzet Boilerworks (CLB) 897
+1 Izzet Charm (RVR) 368
+1 Izzet Signet (BLC) 278
+1 Lightning Greaves (PIP) 233
+1 Metamorphic Blast (OTJ) 57
+1 Mind Stone (LTC) 282
+1 Mishra's Onslaught (BRO) 143
+6 Mountain (ONE) 265 *F*
+1 Mystic Confluence (NCC) 227
+1 Mystic Sanctuary (ELD) 247
+1 Open the Omenpaths (KHM) 143 *F*
+1 Ovika, Enigma Goliath (ONE) 213
+1 Perplexing Test (SOC) 197
+1 Pick Your Poison (MKM) 170
+1 Pollenbright Druid (WAR) 173
+1 Potioner's Trove (SOS) 251
+1 Prismari Campus (STX) 270
+1 Prismari Charm (SOS) 211 *F*
+1 Prismari Command (SOC) 323
+1 Quandrix Charm (SOS) 217
+1 Quandrix Command (STX) 217
+1 Raiding Schemes (ECL) 239
+1 Rapid Augmenter (BLC) 38
+1 Rattleclaw Mystic (KTK) 144
+1 Reliquary Tower (MKC) 282
+1 Return the Favor (SOA) 47
+1 Rootcast Apprenticeship (BLC) 32
+1 School Daze (SPM) 42
+1 Season of Renewal (NEO) 205
+1 Sentinel Tower (BBD) 79
+1 Shifting Grift (OTJ) 66
+1 Simic Growth Chamber (LCC) 352
+1 Simic Signet (C21) 262
+1 Sol Ring (NCC) 379
+1 Stormcatch Mentor (BLB) 234
+1 Swiftfoot Boots (FDN) 258
+1 Temple of Abandon (WHO) 523
+1 Temple of Epiphany (M3C) 387
+1 Temple of Mystery (OTC) 332
+1 Temur Charm (C20) 230
+1 Third Path Iconoclast (TDC) 307
+1 Unforgiving Aim (ECL) 200
+1 Untimely Malfunction (DSK) 161
+1 Veyran, Voice of Duality (TDC) 310
+1 Wreck and Rebuild (WHO) 169 *F*
+1 You Find a Cursed Idol (AFR) 213
+1 Young Pyromancer (M14) 163
+1 Zimone's Hypothesis (SOC) 206
+    In 
+1 Applied Biomancy (RNA) 153
+1 Artistic Refusal (MOM) 46
+1 Avengers Disassembled (MSH) 124
+1 Branching Bolt (ARC) 82
+1 Brilliance Unleashed (TMT) 141
+1 Brutal Expulsion (BFZ) 200
+1 Captain James T. Kirk (TRK) 142
+1 Collective Defiance (INR) 149
+1 Collective Resistance (MH3) 147
+1 Craftwork Crusher (FRA) 127
+1 Docent of Perfection / Final Iteration (INR) 62
+1 Epic Fight (MSH) 166
+1 Fissure Vent (C13) 107
+1 Great Train Heist (OTJ) 125
+1 Harmonic Prodigy (SOC) 123
+1 Impact Tremors (FDN) 717 *F*
+1 Jace's Sanctum (PORI) 61p
+1 Jailbreak Scheme (OTJ) 53
+1 Jeska's Will (MKC) 156
+1 Klauth's Will (AFC) 51
+1 Konstrari Charm (FRA) 138
+1 Molten Rebuke (ONE) 141
+1 Murmuring Mystic (OTC) 102
+1 Overwhelming Surge (TDM) 115
+1 Primal Command (MM3) 132
+1 Ral, Crackling Wit (BLB) 230
+1 Return from the Wilds (WOE) 181
+1 Reviving Melody (JOU) 138
+1 Riku of Two Reflections (2XM) 214
+1 Riptide Laboratory (MH2) 303
+1 Saheeli's Artistry (MOC) 234
+1 Savage Alliance (INR) 169
+1 Season of Gathering (BLB) 192
+1 Season of the Bold (BLB) 152
+1 Season of Weaving (BLB) 68
+1 Titania's Command (BRO) 194
+1 Trash the Town (OTJ) 186
+1 Valley Floodcaller (BLB) 79
+1 Verdant Command (MH2) 182
+1 Verdant Confluence (CMM) 329
+1 Wesley Crusher, Starfleet Cadet (TRK) 374
+1 Will of the Jeskai (TDC) 40
+1 Will of the Temur (TDC) 24
+1 Winterflame (KTK) 213
+    Out

@@ -1,0 +1,121 @@
+Sarek, Federation Ambassador 
+1 Aura Mutation (NCC) 328
+1 Avatar of Burgeoning Echoes (FRA) 122
+1 Bilbo, Luckwearer / Burglar's Plot (PW26) 15
+1 Botanical Brawler (MOM) 220
+1 Bred for the Hunt (DGM) 59
+1 Captain Jonathan Archer (TRK) 186
+1 Command Tower (PIP) 259
+1 Cultural Exchange (ODY) 79
+1 D'Vana Tendi, Optimistic Ensign (TRK) 236
+1 Deanna Troi, Psychic Counsel (TRK) 499 *F*
+1 Dominion Supervisor (TRK) 195
+1 Dr. John Seward (VOW) 344
+1 Dr. McCoy, Surly Surgeon (TRK) 402
+1 Drowner of Truth / Drowned Jungle (MH3) 253
+1 Druid's Deliverance (RTR) 123
+1 Exotic Orchard (NEC) 168
+1 Eyes in the Skies (PLST) MM3-5
+1 Fathom Mage (CMR) 445
+1 Flatline (WHO) 43
+1 Forest (TRK) 325
+1 Forest (MKM) 276 *F*
+1 Forest (TRK) 316
+3 Forest (TRK) 311
+1 Forest (TRK) 311 *F*
+1 Fortified Village (WHO) 497 *F*
+1 Frog Butler (TMT) 114
+1 Ghalta and Mavren (PLST) MOM-225
+1 Gilder Bairn (EVE) 152
+1 Good-Fortune Unicorn (MOC) 326
+1 Great Forest Druid (ECL) 178
+1 Grove of the Guardian (PRTR) 240★ *F*
+1 Hinterland Harbor (TDC) 371
+1 Island (BRO) 270 *F*
+1 Island (MOM) 278 *F*
+1 Island (THB) 280 *F*
+1 Island (MID) 381 *F*
+1 Island (TRK) 483 *F*
+1 Island (TRK) 308 *F*
+1 Island (TRK) 308
+1 Jace's Projection (WAR) 272
+1 Jolrael, Mwonvuli Recluse (M21) 191
+1 Kianne, Corrupted Memory (DSC) 2
+1 Knights of Dol Amroth (LTR) 59
+1 Knowledge Seeker (TLA) 60
+1 Kona, Rescue Beastie (DSK) 187
+1 Lae'zel, Vlaakith's Champion (CLB) 29
+1 Lakeshore Apothecary (HOB) 43
+1 Legerdemain (TMP) 72
+1 Loot, the Nexus (FRA) 262
+1 Mocking Doppelganger (CLB) 667
+1 Ms. Bumbleflower (BLC) 3 *F*
+1 Noxious Newt (SOS) 155
+1 Otter-Penguin (TLA) 67
+1 Pet Avengers (MSH) 178
+1 Phantom General (ONC) 85
+2 Plains (BRO) 269 *F*
+1 Plains (SNC) 263 *F*
+1 Plains (DMU) 264 *F*
+1 Plains (STX) 367 *F*
+1 Pollywog Prodigy (BLC) 15
+1 Port Town (WHO) 294 *F*
+1 Queen Allenal of Ruadach (DMU) 210 *F*
+1 Radagast the Brown (LTR) 184
+1 Reliquary Tower (SOC) 398
+1 Retrieve the Esper (FIN) 68
+1 Rhys the Redeemed (PLST) SHM-237
+1 Rinoa Heartilly (FIN) 237
+1 Rise from the Tides (UMA) 67
+1 Rootborn Defenses (MM3) 21 *F*
+1 Rosie Cotton of South Lane (LTR) 27 *F*
+1 Serpent Specialist (MSH) 186
+1 Shield Broker (NCC) 29
+1 Silk, Web Weaver (SPM) 145
+1 Simic Ascendancy (RNA) 207
+1 Somberwald Beastmaster (MIC) 30
+1 SP//dr, Piloted by Peni (SPM) 147
+1 Specimen Collector (MH2) 64
+1 Starfleet Academy (TRK) 297
+1 Summoner's Bane (ZEN) 71
+1 Sundering Growth (C19) 203
+1 Sunpetal Grove (BLC) 335
+1 Swiftfoot Boots (BRC) 166
+1 Switcheroo (BBD) 133
+1 Synth Infiltrator (PIP) 40
+1 Temple of Enlightenment (PIP) 304
+1 Temple of Mystery (PIP) 308
+1 Temple of Plenty (BLC) 343
+1 Tender Wildguide (BLB) 196
+1 The Thirteenth Doctor (WHO) 609 *F*
+1 Three Tree Rootweaver (BLB) 198
+1 Trade the Helm (DFT) 69
+1 Vigor (LRW) 240
+1 Vineglimmer Snarl (WHO) 329
+1 Vitu-Ghazi Guildmage (C19) 206
+1 Volo, Guide to Monsters (AFR) 347
+1 Wayfaring Temple (PLST) MM3-202
+    In 
+1 Amanda Grayson, Logic's Link (TRC) 77
+1 Commander Spock (TRC) 2 *F*
+1 Curious Farm Animals (TLA) 14
+1 Damning Verdict (NCC) 15
+1 Diligent Zookeeper (TLA) 171
+1 Enduring Vitality (DSK) 176
+1 Evolution Witness (MH3) 151
+1 Falco Spara, Pactweaver (SNC) 186
+1 Metastatic Evangel (MH3) 35
+1 Perrie, the Pulverizer (NCC) 5 *F*
+1 Rok-Tahk, Budding Scientist (TRK) 211
+1 Skatewing Spy (RNA) 52
+    Out 
+Serpent Specialist out
+Avatar of Burgeoning Echoes out
+Noxious Newt out 
+Pollywog Prodigy out 
+Dr. John Seward out 
+Good-Fortune Unicorn out 
+Fathom Mage out 
+SP//dr, Piloted by Peni out 
+Jace's Projection out 
+Phantom General out 

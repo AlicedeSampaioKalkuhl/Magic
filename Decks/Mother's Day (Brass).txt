@@ -1,0 +1,136 @@
+Admiral Beckett Brass 
+1 Adéwalé, Breaker of Chains (ACR) 136
+1 Admiral Brass, Unsinkable (LCC) 1 *F*
+1 Angrath's Marauders (LCC) 215
+1 Arcane Signet (MIC) 157
+1 Barren Moor (DSC) 262
+1 Blasphemous Act (PIP) 188
+1 Boarding Party (CMR) 163
+1 Brazen Freebooter (CMR) 164 *F*
+1 Breeches, Brazen Plunderer (CMR) 165
+1 Buccaneer's Bravado (RIX) 96 *F*
+1 Burdened Aerialist (MH2) 38
+1 Canyon Slough (OTC) 275
+1 Captain Howler, Sea Scourge (DFT) 194
+1 Captain Lannery Storm (XLN) 136
+1 Captain Storm, Cosmium Raider (LCI) 227
+1 Captivating Crew (C20) 144
+1 Command Tower (LCC) 325
+1 Corsair Captain (LCC) 149
+1 Corsairs of Umbar (LTC) 19
+1 Crafty Cutpurse (C21) 117
+1 Crumbling Necropolis (DMC) 205
+1 Cutthroat Negotiator (MOC) 127
+1 Daring Saboteur (NCC) 217
+1 Deadeye Brawler (RIX) 155
+1 Departed Deckhand (M19) 49
+1 Desert of the Glorified (DRC) 149
+1 Desolate Lighthouse (CLB) 890
+1 Dimir Aqueduct (MKC) 258
+1 Dimir Signet (LCC) 302
+1 Dire Fleet Hoarder (XLN) 102
+1 Dire Fleet Interloper (XLN) 103
+1 Dire Fleet Neckbreaker (RIX) 156
+1 Dire Fleet Poisoner (RIX) 68
+1 Dire Fleet Ravager (CLB) 749
+1 Exotic Orchard (VOC) 173
+1 Fathom Fleet Captain (LCC) 197
+1 Fell Flagship (XLN) 238
+1 Fetid Pools (MKC) 261
+1 Forerunner of the Coalition (RIX) 72
+1 Forgotten Cave (BLC) 305
+1 Francisco, Fowl Marauder (LCC) 81
+1 Greedy Freebooter (LCI) 109
+1 Hazoret's Monument (DMC) 183
+1 Hedron Archive (DMC) 184
+1 Hornswoggle (RIX) 39
+1 Hostage Taker (LCC) 271
+1 Island (DFT) 273 *F*
+1 Island (DFT) 273
+1 Island (MOM) 284 *F*
+1 Island (SNC) 274
+1 Izzet Boilerworks (M3C) 350
+1 Izzet Signet (LCC) 306
+1 Kari Zev, Skyship Raider (DMC) 123
+1 Keen Buccaneer (DFT) 48
+1 Lonely Sandbar (LTC) 319
+1 Lookout's Dispersal (XLN) 62 *F*
+1 Magmakin Artillerist (DFT) 137
+1 Malcolm, Keen-Eyed Navigator (CMR) 79
+1 Marauding Looter (XLN) 225
+1 March of the Drowned (PLST) XLN-112
+1 Merchant Raiders (LCC) 163
+1 Mountain (DFT) 275
+1 Mountain (DFT) 275 *F*
+1 Mountain (PIP) 324
+1 Mountain (ACR) 108
+1 Opt (TDC) 158
+1 Path of Ancestry (BLC) 322
+1 Port Razer (LCC) 230
+1 Prosperous Pirates (XLN) 69
+1 Rakdos Carnarium (C19) 266
+1 Rakdos Signet (LCC) 311
+1 Ramirez DePietro, Pillager (DMC) 38 *F*
+1 Reconnaissance Mission (IKO) 65
+1 Rishadan Footpad (PLST) MMQ-94
+1 Rogue's Passage (C19) 270
+1 Siren Stormtamer (XLN) 79
+1 Siren's Ruse (XLN) 80
+1 Skeleton Crew (LCC) 85
+1 Skyship Plunderer (NCC) 232
+1 Slippery Scoundrel (RIX) 55
+1 Soaring Seacliff (DDI) 37
+1 Sol Ring (LCC) 313
+1 Spyglass Siren (LCI) 78
+1 Storm Fleet Negotiator (LCC) 78
+1 Storm Fleet Sprinter (RIX) 172
+1 Swamp (DFT) 274 *F*
+2 Swamp (DFT) 274
+1 Swamp (PIP) 321
+1 Temple of Deceit (WOC) 170
+1 Temple of Epiphany (BLC) 340
+1 Temple of Malice (OTC) 331
+1 Temple of the False God (MOC) 437
+1 The Indomitable (LCC) 75
+1 Trove Tracker (CMR) 104
+1 Vaan, Street Thief (FIN) 168
+1 Vanquisher's Banner (LTC) 289
+1 Warkite Marauder (LCC) 179
+1 Zara, Renegade Recruiter (LCC) 297
+    Check 
+
+    In 
+1 Admiral's Order (RIX) 31
+1 Angrath, Minotaur Pirate (RIX) 201 *F*
+1 Black Market Connections (LCC) 181
+1 Breeches, Eager Pillager (SLD) 1551
+1 Broadside Bombardiers (LCC) 86
+1 Captain Ripley Vance (CMM) 209
+1 Captain Vargus Wrath (CMR) 273
+1 Coastal Piracy (8ED) 67
+1 Coercive Recruiter (LCC) 222
+1 Daring Piracy (J22) 33
+1 Deadeye Plunderers (XLN) 220
+1 Deadeye Tracker (XLN) 99
+1 Dire Fleet Captain (XLN) 221
+1 Dire Fleet Daredevil (LCC) 223
+1 Dire Fleet Hoarder (XLN) 102
+1 Don Andres, the Renegade (LCC) 6 *F*
+1 Edward Kenway (ACR) 53
+1 Fiery Cannonade (XLN) 143
+1 Kitesail Larcenist (PLCI) 61p
+1 Kukemssa Pirates (MIR) 71
+1 Lightning-Rig Crew (CMR) 190
+1 Malcolm, Alluring Scoundrel (LCI) 63 *F*
+1 Pitiless Plunderer (LCC) 208
+1 Ragavan, Nimble Pilferer (MUL) 21 *F*
+1 Rishadan Cutpurse (MMQ) 93
+1 Ruin Raider (XLN) 118
+1 Ruthless Knave (XLN) 119
+1 Shared Animosity (C20) 158
+1 Spectral Sailor (VOC) 114
+1 Talas Explorer (P02) 49
+1 The Belligerent (LCI) 225
+1 Walk the Plank (PLST) XLN-130
+1 Wily Goblin (XLN) 174
+    Out 

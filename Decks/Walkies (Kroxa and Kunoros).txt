@@ -1,0 +1,104 @@
+Kroxa and Kunoros 
+1 Abdel Adrian, Gorion's Ward (CLB) 2
+1 Altar of Dementia (MH1) 218
+1 Ancient Tomb (UMA) 236
+1 Animate Dead (SOC) 207
+1 Arcane Signet (SOC) 127
+1 Archivist of Oghma (CLB) 4
+1 Arena of Glory (MH3) 215
+1 Badlands (VMA) 291
+1 Birgi, God of Storytelling / Harnfel, Horn of Bounty (KHM) 123
+1 Cabal Ritual (TOR) 51
+1 Cathar Commando (INR) 15
+1 Cavern of Souls (LCI) 269
+1 Chainer, Nightmare Adept (MH2) 289
+1 Chrome Mox (2XM) 240
+1 City of Brass (TMC) 62
+1 City of Traitors (EXO) 143
+1 Command Tower (SOC) 129
+1 Culling the Weak (EXO) 55
+1 Damn (LCC) 191
+1 Demonic Tutor (CMM) 150
+1 Diabolic Intent (BRO) 89
+1 Dragon's Rage Channeler (MH2) 121
+1 Drannith Magistrate (IKO) 11
+1 Dualcaster Mage (C21) 165
+1 Emergence Zone (WAR) 245
+1 Enlightened Tutor (DMR) 6
+1 Entomb (DMR) 82
+1 Ephemerate (MH1) 7
+1 Esper Sentinel (MH2) 12
+1 Faithless Looting (SOC) 244
+1 Felidar Guardian (AER) 19
+1 Fellwar Stone (SOC) 347
+1 Flare of Duplication (MH3) 119
+1 Gemstone Caverns (TSR) 280
+1 Godless Shrine (EOE) 254
+1 Grand Abolisher (BIG) 2
+1 Hexing Squelcher (ECL) 145
+1 Impact Tremors (FDN) 717 *F*
+1 Imperial Recruiter (MH2) 281
+1 Infernal Plunge (ISD) 148
+1 Jeska's Will (MKC) 156
+1 Kiki-Jiki, Mirror Breaker (IMA) 136
+1 Kroxa, Titan of Death's Hunger (MUL) 49
+1 Leonin Relic-Warder (C17) 65
+1 Lion's Eye Diamond (MIR) 307
+1 Luxury Suite (CLB) 355
+1 Mana Confluence (JOU) 163
+1 Mana Vault (4ED) 334
+1 Marsh Flats (MH2) 248
+1 Mayhem Devil (EOC) 121
+1 Molten Duplication (BIG) 14
+1 Mountain (HOB) 197
+1 Mox Amber (DOM) 224
+1 Mox Diamond (STH) 138
+1 Mox Opal (2XM) 275
+1 Necropotence (IMA) 98
+1 Opposition Agent (CMR) 141
+1 Orcish Bowmasters (LTR) 103
+1 Orim's Chant (MH3) 265
+1 Path to Exile (SOC) 159
+1 Phyrexian Tower (MH3) 303
+1 Plains (HOB) 194
+1 Plateau (VMA) 308
+1 Praetor's Grasp (NPH) 71
+1 Professional Face-Breaker (SNC) 116
+1 Pyroblast (EMA) 142
+1 Ragavan, Nimble Pilferer (MH2) 138
+1 Ranger-Captain of Eos (MH1) 21
+1 Raucous Theater (MKM) 266
+1 Razaketh, the Foulblooded (CMM) 181
+1 Reanimate (DSC) 155
+1 Red Elemental Blast (A25) 147
+1 Redirect Lightning (TLA) 151
+1 Reprieve (LTR) 26
+1 Sacred Foundry (EOE) 256
+1 Saw in Half (UNF) 88
+1 Scrubland (VMA) 313
+1 Sensei's Divining Top (2X2) 314
+1 Sevinne's Reclamation (SOC) 170
+1 Shattered Sanctum (SOS) 260
+1 Silence (M14) 35
+1 Simian Spirit Guide (TSR) 190
+1 Smothering Tithe (CMM) 57
+1 Sol Ring (MOC) 381
+1 Spectator Seating (CMM) 427
+1 Stitcher's Supplier (TDC) 196
+1 Sunbaked Canyon (MH1) 247
+1 Swamp (HOB) 196
+1 Swords to Plowshares (SOC) 179
+1 Syr Konrad, the Grim (DSC) 158
+1 Takenuma, Abandoned Mire (NEO) 278
+1 The Meathook Massacre (INR) 122
+1 Touch the Spirit Realm (NEO) 40
+1 Underworld Breach (THB) 161
+1 Urborg, Tomb of Yawgmoth (TSR) 287
+1 Urza's Saga (MH2) 259
+1 Vault of Champions (CMM) 436
+1 Witch Enchanter / Witch-Blessed Meadow (MH3) 239
+1 Zealous Conscripts (INR) 183
+    Check 
+    In 
+
+    Out 

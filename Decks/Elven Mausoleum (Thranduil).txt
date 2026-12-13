@@ -1,0 +1,155 @@
+Thranduil, the Elvenking 
+1 Adventurous Impulse (STA) 49 *F*
+1 Allosaurus Shepherd (JMP) 28
+1 Arbor Elf (A25) 160
+1 Arcane Signet (NEC) 144
+1 Beast Whisperer (KHC) 54
+1 Birthing Pod (SLC) 2011
+1 Bojuka Bog (TDC) 341
+1 Broken Bond (DOM) 157
+1 Command Tower (CMM) 420
+1 Cultivate (TDC) 253
+1 Deepwood Denizen (MH2) 155
+1 Devoted Druid (2X2) 143
+1 Dimir Aqueduct (C19) 239
+1 Diresight (BLB) 91
+1 Discerning Taste (MH2) 82
+1 Distant Melody (LCC) 154
+1 Dread Return (CMM) 153
+1 Dread Summons (MIC) 113
+1 Elvenking's Halls (HOB) 182
+1 Elvish Archdruid (LTC) 237
+1 Elvish Mystic (M14) 169
+1 Elvish Regrower (FDN) 104 *F*
+1 Elvish Warmaster (LTC) 241
+1 Exotic Orchard (PLST) CON-142
+1 Eyeblight Cullers (CMR) 124
+1 Farseek (LTC) 244
+1 Feed the Swarm (C21) 144
+1 Forest (MOM) 281 *F*
+1 Forest (LTR) 271 *F*
+1 Forest (LTR) 280
+1 Forest (LTR) 280 *F*
+1 Forest (LTR) 281
+1 Forest (LTR) 270 *F*
+1 Formidable Speaker (ECL) 366 *F*
+1 Funeral Rites (THB) 97
+1 Glissa Sunseeker (SLD) 491
+1 Golgari Guildmage (RVR) 188
+1 Golgari Rot Farm (C20) 277
+1 Haldir, Lórien Lieutenant (LTC) 39
+1 Harvest Season (SCD) 188
+1 Haunt of the Dead Marshes (LTR) 90
+1 Immaculate Magistrate (CMR) 234
+1 Imperious Perfect (KHC) 64
+1 Island (MID) 381 *F*
+1 Island (SNC) 265 *F*
+1 Island (ONE) 273 *F*
+1 Island (WOE) 270 *F*
+1 Kagha, Shadow Archdruid (CLB) 426 *F*
+1 Legolas Greenleaf (LTC) 40
+1 Legolas, Counter of Kills (LTR) 212
+1 Living Death (TDC) 185
+1 Llanowar Elves (GN3) 101
+1 Llanowar Mentor (TSR) 216
+1 Llanowar Tribe (KHC) 66
+1 Llanowar Visionary (M21) 193
+1 Lys Alana Dignitary (ECL) 180
+1 Lys Alana Scarblade (EMA) 95
+1 Miara, Thorn of the Glade (CMR) 133 *F*
+1 Nature's Lore (CLB) 244
+1 Opulent Palace (C20) 295
+1 Path of Ancestry (LTC) 322
+1 Priest of Titania (PLST) C14-210
+1 Rampant Growth (BLC) 234
+1 Realm Seekers (LTC) 258
+1 Reckless Amplimancer (STX) 141
+1 Rishkar, Peema Renegade (NCC) 305
+1 Safewright Cavalry (ECL) 191 *F*
+1 Savra, Queen of the Golgari (RVR) 218 *F*
+1 Shadowheart, Dark Justiciar (CLB) 499 *E*
+1 Simic Growth Chamber (C20) 311
+1 Sol Ring (LTC) 284
+1 Springbloom Druid (SOC) 287
+1 Stonewood Invoker (DMR) 178 *F*
+3 Swamp (LTR) 266 *F*
+1 Swamp (LTR) 277
+1 Swamp (LTR) 267 *F*
+1 Swiftfoot Boots (TDC) 328
+1 Sylvan Messenger (KHC) 75
+1 Sylvan Ranger (SLD) 779 *F*
+1 Takenuma, Abandoned Mire (NEO) 278
+1 Temple of Deceit (WHO) 314
+1 Temple of Malady (CMM) 1043
+1 Temple of the False God (MKC) 305
+1 Thorn Lieutenant (GN3) 109
+1 Thought Vessel (CLB) 879
+1 Three Visits (CLB) 837
+1 Timberwatch Elf (KHC) 76
+1 Tireless Provisioner (J25) 728
+1 Twilight Mire (TDC) 409
+1 Tyvar Kell (KHM) 287
+1 Unclaimed Territory (C20) 320
+1 Urborg Elf (APC) 90
+1 Voice of the Woods (KHC) 78
+1 Wellwisher (PLST) CMA-166
+1 Wildheart Invoker (CMR) 263
+1 Winding Way (OTC) 213
+1 Zombify (SOA) 36
+In
+1 Argothian Elder (PLST) USG-233
+1 Buried Alive (MH3) 273
+1 Cemetery Tampering (SNC) 69
+1 Dina's Guidance (SOS) 184
+1 Dionus, Elvish Archdruid (J25) 52
+1 Eladamri, Korvecdal (MH3) 149
+1 Elder Druid (6ED) 223
+1 Elrond, Moon-Reader (HOB) 36
+1 Elven Passage (HOB) 181
+1 Entomb (DMR) 426
+1 Fauna Shaman (BRO) 179
+1 Freed from the Real (PLST) SOK-38
+1 Frontier Guide (ZEN) 161
+1 Gifts Ungiven (SS1) 5
+1 Greenseeker (TSP) 198
+1 Iron-Shield Elf (ECL) 108
+1 Izoni, Thousand-Eyed (GRN) 180
+1 Jarad, Golgari Lich Lord (TDC) 293
+1 Krydle of Baldur's Gate (AFR) 226
+1 Lathril, Blade of the Elves (FDN) 349
+1 Leyline of Singularity (GPT) 29
+1 Ripples of Undeath (MH3) 107
+1 Staff of Domination (CMR) 343
+1 Thousand-Year Elixir (C21) 271
+1 Trystan's Command (ECL) 247
+1 Tyvar, Jubilant Brawler (PONE) 218p
+1 Umbral Mantle (PLST) SHM-267
+1 Underrealm Lich (GRN) 211
+1 Woodland Weavemaster (HOB) 143
+Out 
+Arbor Elf out 
+Miara, Thorn of the Glade out 
+Lys Alana Dignitary out 
+Reckless Amplimancer out 
+Stonewood Invoker out 
+Thorn Lieutenant out 
+Sylvan Ranger out 
+Legolas Greenleaf out 
+Llanowar Tribe out 
+Llanowar Visionary out 
+Springbloom Druid out 
+Tireless Provisioner out 
+Elvish Regrower out 
+Legolas, Counter of Kills out
+Safewright Cavalry out 
+Savra, Queen of the Golgari out 
+Sylvan Messenger out 
+Eyeblight Cullers out 
+Broken Bond out 
+Farseek out 
+Nature's Lore out 
+Three Visits out 
+Diresight out 
+Discerning Taste out 
+Funeral Rites out 
+Zombify out 

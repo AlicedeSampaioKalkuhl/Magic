@@ -1,0 +1,157 @@
+Tam, the Posibility 
+Deck 
+1 Abigale, Eloquent First-Year (ECL) 204
+1 Ajani, the Greathearted (WAR) 184
+1 Angrath, Captain of Chaos (WAR) 227
+1 Arcane Signet (LTC) 273
+1 Arlinn Kord / Arlinn, Embraced by the Moon (SOI) 243
+1 Ashiok, Nightmare Muse (THB) 256
+1 Astral Cornucopia (SOC) 342
+1 Atomize (PIP) 94
+1 Carnivorous Canopy (ONE) 162 *F*
+1 Chandra, Torch of Defiance (SS3) 1
+1 Command Tower (CC1) 8
+1 Contagion Clasp (SOM) 144
+1 Contagion Engine (SOM) 145
+1 Crystal Grotto (WOE) 254
+1 Dedicated Commons (FRA) 175 *F*
+1 Dovin, Grand Arbiter (RNA) 167
+1 Elspeth, Knight-Errant (SLD) 701
+1 Everflowing Chalice (40K) 238
+1 Exotic Orchard (LTC) 307
+1 Fatehold Annex (FRA) 177
+2 Forest (FRA) 396 *F*
+1 Forest (FRA) 394
+1 Forest (FRA) 395 *F*
+1 Formidable Commons (FRA) 178
+1 Freyalise, Llanowar's Fury (CC1) 1
+1 Garruk, Apex Predator (M3C) 262
+1 Gideon Jura (SS2) 1
+1 Gideon's Memorial (FRA) 198
+1 Grist, the Hunger Tide (DSC) 220
+1 Heroic Intervention (LTC) 249
+1 Innovative Commons (FRA) 182 *F*
+1 Interplanar Beacon (WAR) 247
+1 Island (FRA) 385
+3 Island (FRA) 387
+1 Jace, Cunning Castaway (XLN) 60
+1 Jared Carthalion (DMC) 2 *F*
+1 Jiang Yanggu (GS1) 22 *F*
+1 Kaito, Cunning Infiltrator (FDN) 44
+1 Karn's Bastion (MOC) 409
+1 Kasmina, Enigmatic Mentor (WAR) 56 *F*
+1 Konstrari Annex (FRA) 183 *F*
+1 Liliana's Talent (MOC) 76
+1 Loyal Tutor (FRA) 14
+1 Lukka, Bound to Ruin (ONE) 363 *F*
+1 Meticulous Commons (FRA) 184
+1 Mountain (FRA) 391
+1 Mountain (FRA) 393
+1 Mountain (FRA) 393 *F*
+1 Mu Yanling (GS1) 1 *F*
+1 Mutational Advantage (PIP) 111
+1 Narset, Parter of Veils (SLD) 1141
+1 Nesting Grounds (NCC) 418
+1 Nicol Bolas, Planeswalker (SLD) 1622
+1 Niko Aris (KHM) 289
+1 Nissa, Voice of Zendikar (OGW) 138
+1 Ob Nixilis Reignited (C19) 124
+1 Patriar's Seal (CLB) 332
+3 Plains (FRA) 384
+1 Protege's Awakening (FRA) 37 *F*
+1 Ral Zarek (C19) 198
+1 Reject Imperfection (ONE) 67
+1 Replicating Ring (KHM) 244
+1 Rings of Brighthearth (CMR) 335
+1 Ripples of Potential (LCC) 77
+1 Rowan's Talent (MOC) 77
+1 Saheeli, Sublime Artificer (WAR) 234
+1 Sanar, Innovative First-Year (ECL) 241
+1 Sandwurm Convergence (NCC) 308
+1 Sol Ring (CC1) 7
+1 Sorin, Lord of Innistrad (LCC) 289
+1 Stingerquill Annex (FRA) 190
+2 Swamp (FRA) 390
+1 Swamp (FRA) 388
+1 Swiftfoot Boots (BRR) 121
+1 Tam, Mindful First-Year (ECL) 380
+1 Tamiyo, Field Researcher (BLC) 100 *F*
+1 Teferi, Temporal Archmage (CMM) 125
+1 Tezzeret's Gambit (STA) 21
+1 The Chain Veil (M15) 215
+1 The Wanderer (CMM) 843
+1 Theorist's Sanctum (FRA) 381
+1 Theorix Annex (FRA) 192
+1 Transformative Commons (FRA) 193
+1 Unnatural Restoration (ONE) 191
+1 Urza's Sylex (BRO) 40
+1 Vigorbloom Annex (FRA) 194 *F*
+1 Vraska, Relic Seeker (XLN) 232
+1 Way of the Healer (FRA) 207
+1 Way of the Mind Sculptor (FRA) 224
+1 Way of the Necromancer (FRA) 239
+1 Way of the Paradox (FRA) 267 *F*
+1 Way of the Pyromancer (FRA) 254
+1 Way of the Warlord (FRA) 255
+
+In 
+1 Basri Ket (M21) 7
+1 Commodore Guff (CMM) 706 *F*
+1 Dihada, Binder of Wills (DMC) 1 *F*
+1 Ichormoon Gauntlet (PONE) 56p
+1 Kaya the Inexorable (KHM) 218
+1 Kaya's Ghostform (PLST) WAR-94
+1 Kiora, Master of the Depths (BFZ) 213
+1 Kirol, Attentive First-Year (ECL) 231
+1 Norn's Annex (CMM) 829
+1 Oath of Ajani (AER) 131
+1 Oath of Gideon (CMM) 830
+1 Oath of Nissa (PLST) OGW-140
+1 Oath of Teferi (DOM) 200
+1 Rowan, Fearless Sparkmage (ELD) 304
+1 Samut, the Tested (HOU) 144
+1 Teferi's Talent (MOC) 82
+1 Teyo, the Shieldmage (WAR) 32
+1 The Ozolith (PIKO) 237p
+1 Wrenn and Realmbreaker (MOM) 217
+
+Out 
+Sol Ring out
+Reject Imperfection out 
+Unnatural Restoration out 
+Tezzeret's Gambit out 
+Dovin Baan out 
+Grist, the Hunger Tide out 
+Niko Aris out 
+Nissa, Voice of Zendikar out 
+Ral Zarek out 
+Sorin, Lord of Innistrad out 
+Gideon Jura out 
+Jiang Yanggu out 
+Carnivorous Canopy out 
+Whsiper of the Dross out 
+
+
+Tokens 
+Beast (m15)
+Chandra, Torch of Defiance Emblem (kld)
+Copy (gk1)
+Elf Druid (cma)
+Elspeth, Knight-Errant Emblem (med)
+Garruk, Apex Predator Emblem (m15)
+Illusion (xln)
+Mowu (gs1)
+Nightmare (thb)
+Ob Nixilis Reignited Emblem (c19)
+Pirate (xln)
+Plant (c18)
+Servo (war)
+Soldier(m20)
+Sorin, Lord of Innistrad Emblem (dka)
+Tamiyo, Field Researcher Emblem (emn)
+Teferi, Temporal Archmage Emblem (c14)
+Thopter (rna)
+Treasure (c19)
+Vampire (dka)
+Wizard (war)
+Zombie Army (war)

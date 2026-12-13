@@ -1,0 +1,122 @@
+    Zimone and Dina and Killian
+1 Agent Venom (SPM) 49
+1 Alandra, Sky Dreamer (MKC) 94
+1 Angelic Purge (INR) 9
+1 Arcane Denial (C13) 28
+1 Atraxa, Grand Unifier (ONE) 196
+1 Awakening Zone (SOC) 262
+1 Azorius Chancery (DSC) 261
+1 Blood Artist (SOC) 209
+1 Bloodghast (SOC) 210
+1 Brawn (MOC) 292
+1 Chasm Skulker (BLC) 164
+1 Coiling Oracle (DMC) 147
+1 Command Tower (MOC) 396
+1 Damia, Sage of Stone (CM2) 2 *F*
+1 Deadly Dispute (OTC) 131
+1 Defiling Daemogoth (SOC) 25
+1 Dimir Aqueduct (DSC) 270
+1 Dina, Soul Steeper (SOC) 305
+1 Dismal Backwater (NEO) 267
+1 Drake Hatcher (FDN) 35
+1 Drogskol Reaver (2X2) 205
+1 Exotic Orchard (NCC) 400
+1 Explore (BLC) 216
+1 Faeburrow Elder (BLC) 252
+1 Faerie Vandal (SNC) 44
+1 Forest (AKH) 254 *F*
+2 Forest (ONE) 271 *F*
+1 Forest (ONE) 266 *F*
+1 Forest (SOS) 271
+1 Forsaken Miner (OTJ) 88
+1 Golgari Rot Farm (CMM) 1001
+1 Gorma, the Gullet (SOC) 3 *F*
+1 Grim Backwoods (SOC) 377
+1 Grim Haruspex (SPG) 152
+1 Infernal Scarring (M21) 105
+1 Invoke the Divine (KHM) 16 *F*
+1 Island (SOS) 268
+1 Island (ONE) 263 *F*
+1 Island (ONE) 366 *F*
+1 Jace, Arcane Strategist (J22) 310
+1 Jarad, Golgari Lich Lord (TDC) 293
+1 Kaervek, the Punisher (OTJ) 92
+1 Karametra's Favor (SCD) 195
+1 Kenrith's Transformation (ELD) 395
+1 Killian's Confidence (SOS) 197
+1 Knights of Dol Amroth (LTR) 432
+1 Knowledge Is Power (MKC) 42
+1 Koma, Cosmos Serpent (MKC) 213
+1 Lat-Nam Adept (BRO) 56
+1 Martyr's Bond (PLST) CMD-19
+1 Midnight Reaper (MIC) 125
+1 Moldervine Reclamation (ONC) 121
+1 Mycoloth (PCA) 68
+1 Opal Palace (KHC) 116
+1 Orzhov Basilica (DRC) 164
+3 Plains (ONE) 267
+1 Prince Imrahil the Fair (LTR) 431
+1 Psychosis Crawler (BLC) 282
+1 Queza, Augur of Agonies (SNC) 391 *F*
+1 Rapier Wit (SOS) 28
+1 Reassembling Skeleton (GN3) 60
+1 Reliquary Tower (TDC) 386
+1 Seedborn Muse (TDC) 268
+1 Severed Strands (2X2) 88 *F*
+1 Shelter (SLD) 1587★ *F*
+1 Simic Growth Chamber (2X2) 331
+1 Skirsdag High Priest (INR) 132
+1 Smothering Abomination (SOC) 226
+1 Solemn Simulacrum (WHO) 246
+1 Staggering Insight (THB) 228
+1 Study Hall (C21) 80
+1 Swamp (ONE) 264 *F*
+1 Swamp (ONE) 269 *F*
+1 Swamp (SOS) 269
+1 Swamp (ECL) 276 *F*
+1 Swamp (ECL) 276
+1 Sylvan Library (CC1) 5
+1 Temple of Deceit (OTC) 328
+1 Temple of Enlightenment (DSC) 308
+1 Temple of Malady (NCC) 433
+1 Temple of Mystery (LCC) 357
+1 Temple of Silence (DMC) 237
+1 Temple of the False God (PLST) C18-285
+1 The Mimeoplasm (2X2) 383 *F*
+1 Thopter Mechanic (BRO) 68
+1 Urban Utopia (GRN) 146
+1 Utter End (PKTK) 210 *F*
+1 Vicious Rivalry (SOS) 241
+1 Wight of the Reliquary (SOC) 338
+1 Wizard Class (BLC) 112
+1 Woe Strider (TDC) 201
+1 Wonder (MH2) 271
+1 Wood Elves (P30A) 5 *F*
+1 Zimone, Quandrix Prodigy (STX) 250
+1 Zulaport Cutthroat (SOC) 233
+        In 
+1 Bandit's Haul (OTJ) 240
+1 Death Begets Life (TDM) 176
+1 Deprive (ROE) 59
+1 Doom Weaver (VOC) 34
+1 Footbottom Feast (CMD) 84
+1 Freestrider Lookout (OTJ) 163
+1 Ghost Town (TMP) 318
+1 Gixian Puppeteer (BRO) 99
+1 Hardbristle Bandit (OTJ) 168
+1 Minn, Wily Illusionist (AFC) 16
+1 Nimble Brigand (OTJ) 58
+1 Noble Hierarch (2XM) 177
+1 Ocular Halo (DIS) 28
+1 Overburden (PCY) 39
+1 Pattern of Rebirth (UDS) 115
+1 Sidisi, Regent of the Mire (TDM) 92
+1 Silverquill Command (STX) 232
+1 Sneaky Snacker (MH3) 205
+1 Twitch (WWK) 43
+1 Unexpected Results (GTC) 203
+        Out 
+Karvek, the Punisher out 
+Defiling Daemogoth out 
+Rapier Wit out 
+Shelter out 

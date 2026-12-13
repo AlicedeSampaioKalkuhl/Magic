@@ -1,0 +1,111 @@
+    Peter Parker
+1 Aunt May (MSC) 768
+1 Azami, Lady of Scrolls (CMM) 672 *F*
+1 Azorius Chancery (MKC) 249
+1 Barrin, Tolarian Archmage (M21) 45
+1 Blossoming Sands (M20) 243
+1 Brokers Hideout (SNC) 248
+1 Candlekeep Sage (CLB) 60
+1 Centaur Nurturer (WAR) 156
+1 Chulane, Teller of Tales (ELD) 326 *F*
+1 Citanul Stalwart (BRO) 175
+1 Clement, the Worrywort (BLB) 209
+1 Clever Conjurer (AFR) 51
+1 Command Tower (C20) 264
+1 Dawnhart Rejuvenator (MID) 301
+1 Daxos, Blessed by the Sun (MUL) 2 *F*
+1 Dour Port-Mage (BLB) 303
+1 Dragonlord Dromoka (TDC) 286
+1 Dreamroot Cascade (WHO) 273
+1 Duggan, Private Detective (WHO) 728 *F*
+1 Earth, Sector 001 (TRK) 281
+1 Echoing Truth (C19) 84
+1 Essence Warden (LTC) 242
+1 Exotic Orchard (MOC) 398
+1 Federation Outpost (TRK) 332 *F*
+1 Filter Out (MAT) 57 *F*
+4 Forest (ONE) 266
+1 Gleeful Sabotage (PLST) SHM-116 *F*
+1 Greenhouse Propagator (FRA) 104
+1 Guy in the Chair (SPM) 102
+1 Heroes' Podium (DMC) 185
+1 Holdout Settlement (OGW) 172
+1 Honor-Worn Shaku (DMC) 187
+1 Impassioned Orator (M20) 306
+2 Island (ONE) 268 *F* *PH*
+1 Island (ONE) 268 *PH*
+1 Jace, Wielder of Mysteries (WAR) 54
+1 Jarvis, Earth's Mightiest Butler (MSC) 34
+1 Kinnan, Bonder Prodigy (IKO) 192
+1 Lifecreed Duo (BLB) 20
+1 Liliana the Faultless (FRA) 200 *F*
+1 Living Totem (M15) 184
+1 Llanowar Elves (M10) 189
+1 Loxodon Restorer (GRN) 20
+1 Magus of the Moat (PLST) FUT-12
+1 Mary Jane Watson (SPM) 229
+1 Merrow Skyswimmer (ECL) 234
+1 Myojin of Cryptic Dreams (NEC) 33
+1 Myojin of Life's Web (PLST) CHK-229 *F*
+1 Nimbleclaw Adept (CLB) 86
+1 Oji, the Exquisite Blade (CLB) 436
+1 Overlord of the Mistmoors (DSK) 23
+1 Path of Ancestry (WHO) 293
+1 Plains (ECL) 274
+1 Plains (DFT) 272
+1 Plains (FIN) 296 *F*
+1 Plains (FRA) 383
+1 Prime Speaker Zegana (LCC) 278
+1 Radiant Fountain (C21) 310
+1 Raff, Weatherlight Stalwart (MUL) 56 *F*
+1 Rescue (DOM) 63
+1 Risa (TRK) 293 *F*
+1 Run Away Together (BLB) 67 *F*
+1 Sakashima the Impostor (PLST) SOK-53
+1 Selesnya Sanctuary (ZNC) 140
+1 Shalai, Voice of Plenty (TDC) 130
+1 Simic Growth Chamber (C20) 311
+1 Simulacrum Shaper (FRA) 113
+1 Skycloud Expanse (PIP) 291
+1 Snap (WOC) 110
+1 Soulmender (M15) 35
+1 South Pole Voyager (TLA) 35
+1 Spider-Girl, Legacy Hero (SPM) 149
+1 Spider-Man India (SPM) 151 *F*
+1 Spider-Man, Brooklyn Visionary (SPM) 115
+1 Spider-Man, Web-Slinger (SPM) 16
+1 Spider-UK (MSC) 777 *F*
+1 Storvald, Frost Giant Jarl (AFC) 55 *F*
+1 Sungrass Prairie (PIP) 295
+1 Supportive Parents (SPM) 119
+1 Tameshi, Reality Architect (NEO) 82
+1 Temple of Enlightenment (BLC) 339
+1 Temple of Mystery (BLC) 342
+1 Temple of Plenty (WOC) 171
+1 The Sixth Doctor (WHO) 443
+1 Thornwood Falls (IKO) 256
+1 Tradewind Rider (SLC) 1997
+1 Tranquil Cove (KHC) 119
+1 Troyan, Gutsy Explorer (SOC) 334
+1 Unsubstantiate (PEMN) 79
+1 Unsummon (FRA) 46
+1 Urban Retreat (SPM) 187
+1 Urza's Ruinous Blast (BRC) 79
+1 Vulcan (TRK) 305
+1 Wood Elves (SLD) 1101
+1 Xenobotanist (TRK) 224
+        In 
+1 Captain Sisay (INV) 237
+1 Celestial Convergence (PCY) 5
+1 Christine Chapel, Combat Medic (TRC) 78
+1 Cryptolith Rite (INR) 189
+1 Energy Tap (4ED) 69
+1 Felidar Sovereign (BFZ) 26
+1 Janice Rand, Essential Aide (TRC) 79
+1 Miles O'Brien, Transporter Ops (TRK) 24
+1 Reverence (SOK) 26
+1 Rok-Tahk, Budding Scientist (TRK) 211
+1 Sickbay (TRK) 268
+1 Survivors' Encampment (HOU) 184
+1 Test of Endurance (DMR) 32
+1 Web of Inertia (JUD) 53

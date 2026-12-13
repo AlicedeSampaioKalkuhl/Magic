@@ -1,0 +1,144 @@
+    Teval, Arbiter 
+1 Aethersnipe (PLST) MM2-39
+1 Arcane Signet (TDC) 105
+1 Army of the Damned (NCC) 242
+1 Ash Barrens (CMM) 419
+1 Barren Moor (C19) 229
+1 Bogwater Lumaret (SOS) 177 *F*
+1 Bone Shards (MH2) 395
+1 Broodheart Engine (DFT) 193
+1 Colossal Grave-Reaver (TDC) 50
+1 Command Tower (ONC) 151
+1 Contaminated Drink (PIP) 99
+1 Deadbridge Chant (DSC) 215
+1 Deranged Assistant (CMR) 65
+1 Desert of the Mindful (DRC) 150
+1 Devourer of Memory (THB) 213
+1 Dismal Backwater (40K) 276
+1 Diversion Unit (DFT) 41
+1 Diviner of Mist (TDC) 20
+1 Dread Return (40K) 200
+1 Dreadhound (MID) 97
+1 Drownyard Temple (TDC) 359
+1 Evolving Wilds (DRC) 154
+1 Exotic Orchard (C20) 273
+1 Festering Thicket (SOC) 371
+1 Fetid Pools (TDC) 363
+1 Forbidden Alchemy (TDC) 152
+1 Foreboding Landscape (MH3) 221
+4 Forest (PIP) 326
+1 Frantic Search (TDC) 153
+1 Gravecrawler (TDC) 93
+1 Ian, Convalescent Charmer (SLD) 1396
+2 Island (ONE) 268
+2 Island (ONE) 268 *F*
+1 Jungle Hollow (M20) 248
+1 Kishla Skimmer (TDM) 201
+1 Kotis, Sibsig Champion (TDC) 5 *F*
+1 Krosan Wayfarer (JUD) 123
+1 Lord of the Forsaken (TDC) 186
+1 Millikin (TDC) 321
+1 Mysterio's Phantasm (SPM) 38
+1 Nyx Weaver (TDC) 298
+1 Opulent Palace (TDM) 264
+1 Overlord of the Balemurk (DSK) 113
+1 Palantír of Orthanc (LTR) 247
+1 Paradox Gardens (SOS) 258
+1 Pest Infestation (C21) 65
+1 Plaguecrafter (SLD) 1116
+1 Poxwalkers (40K) 49
+1 Pristine Talisman (C21) 258
+1 Quincey Harker (VOW) 340
+1 Rain-Slicked Copse (SOC) 397
+1 Rakshasa Vizier (PKTK) 193 *F*
+1 Rakshasa's Bargain (TDM) 214
+1 Raul, Trouble Shooter (PIP) 115
+1 River Kelpie (C19) 93
+1 Sakura-Tribe Elder (TDC) 266
+1 Sami's Curiosity (EOE) 203
+1 Satyr Wayfinder (TDC) 267
+1 Sidisi, Regent of the Mire (TDM) 92
+1 Sinister Hideout (SPM) 184
+1 Slick Imitator (DFT) 62
+1 Sol Ring (TDC) 106
+1 Stitcher's Supplier (TDC) 196
+1 Strong, the Brutish Thespian (PIP) 84
+1 Struggle for Project Purity (PIP) 39
+1 Sultai Soothsayer (2X2) 279
+5 Swamp (VOW) 272
+1 Swamp (VOW) 272 *F*
+1 Symbiote Spider-Man (SPM) 156
+1 Syr Konrad, the Grim (ELD) 107
+1 Tato Farmer (PIP) 86
+1 Temple of Malady (SOC) 413
+1 Tenacious Underdog (PSNC) 97s *F*
+1 Tendrils of Agony (SCG) 75
+1 Terramorphic Expanse (BLC) 345
+1 Teval, the Balanced Scale (TDC) 8 *F*
+1 The Final Days (FIN) 101
+1 The Master, Transcendent (PIP) 6 *F*
+1 Their Number Is Legion (40K) 63
+1 Thornwood Falls (LTC) 338
+1 Timeless Witness (TDC) 274
+1 Titan's Grave (SOS) 266
+1 Tocasia's Dig Site (BRO) 266
+1 Tranquil Thicket (DSC) 318
+1 Umbral Collar Zealot (SOC) 227
+1 Vhal, Candlekeep Researcher (CLB) 387
+1 Vibrant Cityscape (SPM) 188 *F*
+1 Victimize (NCC) 261
+1 Viscera Seer (CMR) 158 *F*
+1 Zimone and Dina (MOM) 257
+    In 
+1 Bilbo, Thief in the Night (HOB) 33
+1 Cemetery Tampering (DSC) 135
+1 Chaotic Chaotician (SLD) 1394
+1 Cybernetic Specialist (TRK) 262
+1 Dakmor Salvage (UMA) 240
+1 Daniels, Temporal Agent (TRK) 232
+1 Darkblast (PLST) GK1-51
+1 Dredger's Insight (DFT) 159
+1 Ebondeath, Dracolich (PAFR) 100a *F*
+1 Emet-Selch, Unsundered / Hades, Sorcerer of Eld (FIN) 218
+1 Enigma Eidolon (DIS) 24
+1 Entropic Eidolon (DIS) 45
+1 Eternity Vessel (ZEN) 200
+1 Golgari Thug (PLST) RAV-87
+1 Gravebreaker Lamia (PTHB) 98p
+1 Healing Technique (C21) 63
+1 Hermit Druid (INR) 202
+1 Hogaak, Arisen Necropolis (MH1) 202
+1 Jace, Wielder of Mysteries (WAR) 54
+1 Kishla Village (TDM) 259
+1 Magus of the Will (2XM) 98
+1 Mesmeric Orb (MRD) 204
+1 Monstrify (EVE) 70
+1 Mosswood Dreadknight / Dread Whispers (PWOE) 231p
+1 Muldrotha, the Gravetide (FDN) 243
+1 Neerdiv, Devious Diver (J25) 36
+1 Ninja Teen (TMT) 67
+1 Oathsworn Vampire (J22) 70
+1 Ominous Roost (MID) 65
+1 Platinum Angel (SLD) 496
+1 Platinum Emperion (SOM) 193
+1 Profane Transfusion (CMR) 145
+1 Psychic Drain (RAV) 220
+1 Repay in Kind (ROE) 125
+1 Rootcoil Creeper (MID) 238
+1 Scotty, Miracle Worker (TRK) 79
+1 Sela, Tal Shiar Paradox (TRK) 128
+1 Sidisi, Brood Tyrant (2X2) 276
+1 Six (MH3) 169
+1 Skull Prophet (IKO) 206 *F*
+1 Soul Conduit (NPH) 158
+1 Spitting Image (C21) 229
+1 Sultai Ascendancy (KTK) 203
+1 Syphon Life (MMA) 100
+1 The Endstone (PEOE) 240p
+1 Timeline Culler (EOE) 121
+1 Torrent Elemental (FRF) 56
+1 Uro, Titan of Nature's Wrath (THB) 229
+1 Vash, Freelance Archaeologist (TRK) 255
+1 Vilis, Broker of Blood (SLD) 1567
+1 Whip of Erebos (DSC) 159
+1 Worm Harvest (C18) 194

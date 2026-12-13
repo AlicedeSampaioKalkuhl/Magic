@@ -1,0 +1,93 @@
+    Mucksling Gang 
+        In 
+1 Abyssal Hunter (MIR) 103
+1 Aggressive Instinct (J25) 623
+1 Ambuscade (2X2) 133
+1 Arcane Signet (TMC) 57
+1 Arni, Renowned Champion (FRA) 243
+1 Assert Perfection (ECL) 164
+1 Band Together (RVR) 132
+1 Betrayal at the Vault (OTJ) 155
+1 Bighorner Rancher (PIP) 73
+1 Bite Down (FDN) 212
+1 Black Market (CLB) 739
+1 Bloodshot Cyclops (8ED) 179
+1 Bolg of the North (HOB) 148
+1 Bolt Bend (WAR) 115
+1 Bottle Golems (MH2) 222
+1 Brawl (MMQ) 178
+1 Burning Anger (CMR) 166
+1 Caldera Pyremaw (TDC) 33
+1 Callous Sell-Sword / Burn Together (WOE) 221
+1 Captain Ripley Vance (MH2) 119
+1 Chandra's Ignition (M3C) 209
+1 Charge of the Forever-Beast (IKO) 147
+1 Contest of Claws (LCC) 24
+1 Dead Reckoning (WWK) 56
+1 Disciple of Bolas (TDC) 178
+1 Disciple of Freyalise / Garden of Freyalise (MH3) 250
+1 Dread Defiler (OGW) 68
+1 Evereth, Viceroy of Plunder (J25) 41
+1 First Responder (NCC) 60
+1 Flesh / Blood (PLST) DGM-128
+1 Fling (AKH) 132
+1 Galuf's Final Act (FIN) 186
+1 Ghalta, Primal Hunger (JMP) 399
+1 Ghitu Fire-Eater (7ED) 184
+1 Gleeful Arsonist (DSC) 56
+1 Gravitic Punch (GRN) 105
+1 Gristleback (GPT) 87
+1 Heartfire Immolator (FDN) 201
+1 Ilysian Caryatid (THB) 174
+1 Iron Fist, Living Weapon (MSH) 138
+1 Jarad, Golgari Lich Lord (GK1) 65
+1 Jenova, Ancient Calamity (FIN) 228
+1 Kazuul's Fury / Kazuul's Cliffs (ZNR) 146
+1 Leafkin Avenger (M21) 220
+1 Legolas, Master Archer (LTR) 173
+1 Life's Legacy (M15) 183
+1 Loki Laufeyson (MSH) 143
+1 Madame Null, Power Broker (TMT) 66
+1 Momentous Fall (ROE) 197
+1 Monstrous Emergence (DSK) 191
+1 Monstrous Vortex (MH3) 162
+1 Morgue Burst (DGM) 86
+1 Murderous Redcap (UMA) 217
+1 Nested Shambler (MH2) 95
+1 Nissa's Judgment (OGW) 139
+1 Nissa's Revelation (GNT) 47
+1 Ob Nixilis of the Black Oath (CMM) 176
+1 Pain for All (PEOE) 151p
+1 Palazzo Archers (ACR) 42
+1 Predator's Rapport (GTC) 129
+1 Pyrrhic Blast (BRO) 148
+1 Rite of Consumption (SHM) 76
+1 Sarkhan's Unsealing (M19) 155
+1 Self-Destruct (FIN) 157
+1 Selvala, Heart of the Wilds (ECC) 116
+1 Sif's Spearmaster (MSC) 765
+1 Sol Ring (C16) 272
+1 Soul Immolation (ECL) 156
+1 Soul's Fire (CMR) 200
+1 Soul's Majesty (CON) 92
+1 Soulblast (CHK) 190
+1 Spikeshot Elder (SOM) 104
+1 Spikeshot Goblin (MRD) 108
+1 Stump Stomp / Burnwillow Clearing (MH3) 259
+1 Susur Secundi, Void Altar (PEOE) 259p
+1 Tend the Pests (STX) 242
+1 Terror of the Peaks (SLD) 2650
+1 The Great Henge (PELD) 161p
+1 The Skullspore Nexus (PLCI) 212p
+1 Thud (M19) 163
+1 Thundermane Dragon (TDC) 38
+1 Tom, Bert, and William (PURL) 2026-1
+1 Too Greedily, Too Deep (LTC) 72
+1 Traitor's Roar (SHM) 200
+1 Vaultborn Tyrant (PBIG) 20p
+1 Venom Blast (SPE) 20
+1 Voldaren Thrillseeker (MOM) 171
+1 Warstorm Surge (M12) 160
+1 Windswift Slice (LTC) 45
+1 Winter, Tormented Loner (FRA) 240
+1 Ziatora, the Incinerator (M3C) 279

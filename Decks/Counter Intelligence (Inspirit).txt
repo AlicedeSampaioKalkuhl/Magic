@@ -1,0 +1,148 @@
+Inspirit 
+1 Alibou, Ancient Witness (EOC) 113
+1 Ancient Den (EOC) 148
+1 Arcane Signet (EOC) 53
+1 Astral Cornucopia (EOC) 131
+1 Battlefield Forge (EOC) 58
+1 Buried Ruin (EOC) 150
+1 Cascade Bluffs (EOC) 153
+1 Cayth, Famed Mechanist (M3C) 6 *F*
+1 Chrome Host Seedshark (EOC) 68
+1 Clifftop Retreat (EOC) 155
+1 Coalition Relic (DDE) 54
+1 Command Tower (EOC) 59
+1 Coretapper (EOC) 132
+1 Crystalline Crawler (EOC) 133
+1 Cyberdrive Awakener (EOC) 69
+1 Darksteel Reactor (EOC) 134
+1 Deepglow Skate (EOC) 70
+1 Dispatch (EOC) 64
+1 Empowered Autogenerator (EOC) 135
+1 Emry, Lurker of the Loch (EOC) 71
+1 Enthusiastic Mechanaut (EOC) 114
+1 Etherium Sculptor (EOC) 72
+1 Everflowing Chalice (EOC) 137
+1 Evolving Wilds (EOC) 158
+1 Exotic Orchard (EOC) 159
+1 Fumigate (EOC) 65
+1 Gavel of the Righteous (EOC) 55
+1 Glacial Fortress (EOC) 160
+1 Glittering Massif (EOC) 22
+1 Golem Foundry (EOC) 138
+1 Grand Architect (2XM) 53
+1 Great Furnace (EOC) 161
+1 Guidelight Optimizer (DFT) 45 *F*
+1 Insight Engine (EOC) 6
+1 Irrigated Farmland (EOC) 162
+3 Island (J25) 86
+1 Jhoira, Weatherlight Captain (EOC) 118
+1 Kappa Cannoneer (EOC) 74
+1 Karn's Bastion (EOC) 163
+1 Kilo, Apogee Mind (EOC) 3
+1 Lonely Sandbar (EOC) 166
+1 Long-Range Sensor (EOC) 11
+1 Lux Artillery (EOC) 140
+1 Lux Cannon (EOC) 141
+1 Mace of the Valiant (ONC) 78
+1 Master Transmuter (BRC) 87
+1 Mm'menon, the Right Hand (EOE) 290
+3 Mountain (J25) 90
+1 Moxite Refinery (EOC) 17
+1 Mystic Monastery (EOC) 170
+1 Organic Extinction (EOC) 66
+1 Patrolling Peacemaker (EOC) 5
+1 Pentad Prism (EOC) 56
+1 Phyrexian Metamorph (EOC) 75
+3 Plains (J25) 81
+1 Power Conduit (NCC) 376
+1 Radiant Summit (EOC) 23
+1 Razortide Bridge (EOC) 171
+1 Relic Amulet (ZNR) 247
+1 Resourceful Defense (EOC) 67
+1 Ripples of Potential (EOC) 77
+1 Rugged Prairie (EOC) 174
+1 Rustvale Bridge (EOC) 175
+1 Seat of the Synod (EOC) 176
+1 Secluded Steppe (EOC) 177
+1 Silverbluff Bridge (EOC) 180
+1 Skycloud Expanse (EOC) 181
+1 Sol Ring (EOC) 57
+1 Solar Array (EOC) 18
+1 Spire of Industry (EOC) 183
+1 Sulfur Falls (EOC) 184
+1 Surge Conductor (EOC) 19
+1 Swords to Plowshares (EOC) 45
+1 Tekuthal, Inquiry Dominus (EOC) 78
+1 Temple of Enlightenment (EOC) 186
+1 Temple of Epiphany (EOC) 187
+1 Temple of Triumph (EOC) 188
+1 Tezzeret the Seeker (SLD) 1111
+1 Tezzeret's Gambit (EOC) 47
+1 The Mycosynth Gardens (EOC) 168
+1 Thirst for Knowledge (EOC) 48
+1 Thought Monitor (EOC) 79
+1 Throne of Geth (2XM) 301 *F*
+1 Thrummingbird (EOC) 80
+1 Titan Forge (EOC) 146
+1 Universal Surveillance (EOC) 81
+1 Uthros Research Craft (EOC) 7
+1 Vivid Creek (PCA) 131
+1 Vivid Meadow (NCC) 446
+1 Voyager Quickwelder (DFT) 37
+1 Vulshok Factory (ONC) 54
+1 Wake the Past (EOC) 128
+1 Weapons Manufacturing (EOE) 168 *F*
+    Considering
+1 Adagia, Windswept Bastion (EOE) 250
+1 Aetheric Amplifier (DRC) 18
+1 All Will Be One (ONE) 118
+1 Archway of Innovation (MH3) 214
+1 Clock of Omens (M13) 202
+1 Craterclaw Colossus (FRA) 78
+1 Drill Too Deep (EOE) 133
+1 Eternity Vessel (ZEN) 200
+1 Ethersworn Canonist (2XM) 14
+1 Extinguisher Battleship (EOE) 242
+1 Fire Nation Turret (TLE) 64
+1 Gemstone Array (5DN) 124
+1 Inventors' Fair (KLD) 247
+1 Kavaron, Memorial World (EOE) 255
+1 Lumen-Class Frigate (EOE) 25
+1 Magistrate's Scepter (M19) 238
+1 Manifold Key (CLB) 319
+1 Mirrodin's Core (JMP) 492
+1 Nesting Grounds (ECC) 155
+1 Power Depot (MH2) 251
+1 Scour for Scrap (EOE) 73
+1 Steelswarm Operator (EOE) 80
+1 Synthesizer Labship (EOE) 81
+1 Tendo Ice Bridge (BOK) 165
+1 The Eternity Elevator (EOE) 241
+1 The Great Mound (MSC) 120
+1 The Ozolith (IKO) 237
+1 Unwinding Clock (NPH) 164
+1 Uthros, Titanic Godcore (EOE) 260
+1 Vexing Puzzlebox (CLB) 343
+1 Vivid Crag (CM2) 276
+1 Warmaker Gunship (EOE) 167
+1 Weather Maker (TMT) 182
+1 Wedgelight Rammer (EOE) 43
+    Out 
+Chrome Host Seedshark out 
+Crystalline Crawler out 
+Jhoira, Weatherlight Captain out 
+Cyberdrive Awakener out 
+Kappa Cannoneer out 
+Thought Monitor out 
+Chain Reaction out 
+Fumigate out 
+Swords to Plowshares out 
+Sol Ring out 
+Arcane Signet out  
+Battlefield Forge out 
+Evolving Wilds out 
+Skycloud Expanse out 
+Master Transmuter out 
+Grand Architect out 
+Phyrexian Metamorph out 
+Deepglow Skate out 

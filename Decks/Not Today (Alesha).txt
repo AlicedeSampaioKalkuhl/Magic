@@ -1,0 +1,128 @@
+    Alesha, Who Smiles At Death
+1 April O'Neil, Kunoichi Trainee (TMT) 3
+1 Arcane Signet (WOC) 145
+1 Baird, Steward of Argive (BLC) 135
+1 Blade Historian (STX) 165 *F*
+1 Blood Artist (2X2) 70
+1 Call of the Ring (LTR) 79
+1 Cathartic Reunion (SS3) 2
+1 Chaos Warp (40K) 205
+1 Claim the Precious (LTR) 81
+1 Clifftop Retreat (TDC) 351
+1 Command Tower (DSC) 96
+1 Dusk / Dawn (CLB) 691
+1 Exotic Orchard (C16) 295
+1 Faithless Looting (LTC) 215
+1 Fallaji Vanguard (BRO) 210
+1 Fetid Heath (NCC) 401
+1 Flame-Kin Zealot (PLST) EMA-201
+1 Flawless Maneuver (TLE) 306
+1 General's Enforcer (PIP) 217
+1 Gollum's Bite (LTR) 85
+1 High Priest of Penance (CLB) 848
+1 Imodane's Recruiter / Train Troops (WOE) 229
+1 Inherited Envelope (LTR) 242
+1 Inkshield (DSC) 221
+1 Isolated Chapel (TDC) 373
+1 Keen Duelist (SLD) 828 *F*
+1 Key to the City (C21) 248
+1 Leave / Chance (PHOU) 153s *F*
+1 Mabel, Valley Hero (FRA) 274 *F*
+1 Manaforge Cinder (SHM) 191
+1 Manifold Key (CLB) 319 *F*
+1 Mardu Devotee (TDM) 16
+1 Masked Meower (SPM) 82
+1 Mechanized Ninja Cavalry (TMT) 156 *F*
+1 Mentor of the Meek (2X2) 340 *F*
+3 Mountain (VOW) 401 *F*
+4 Mountain (MID) 383 *F*
+1 Nahiri's Machinations (SOI) 28
+1 Nahiri's Resolve (MAT) 37
+1 Nasty End (LTR) 99 *F*
+1 Nazgûl (LTR) 100
+1 Nazgûl (LTR) 332
+1 Nazgûl (LTR) 333
+1 Nazgûl (LTR) 334
+1 Nazgûl (LTR) 335
+1 Nazgûl (LTR) 336
+1 Nazgûl (LTR) 337
+1 Nazgûl (LTR) 338
+1 Nazgûl (LTR) 339
+1 Nomad Outpost (DMC) 222
+1 Now for Wrath, Now for Ruin! (LTR) 24
+1 Ominous Asylum (SPM) 181
+1 Path of Ancestry (40K) 287
+5 Plains (MID) 380 *F*
+3 Plains (VOW) 398 *F*
+1 Plains (MH2) 482 *F*
+1 Plargg, Dean of Chaos / Augusta, Dean of Order (STX) 155
+1 Professional Face-Breaker (SNC) 116
+1 Quarrel's End (LTR) 141 *F*
+1 Quintorius, Field Historian (SOC) 326
+1 Rakdos Cackler (PLST) GK2-67
+1 Ranger's Firebrand (LTR) 143
+1 Ringwraiths (LTR) 284
+1 Rogue's Passage (C21) 312
+1 Rugged Prairie (TDC) 389
+1 Sam's Desperate Rescue (LTR) 105
+1 Samwise the Stouthearted (LTR) 449 *F*
+1 Shizo, Death's Storehouse (DMC) 233
+1 Showstopper (DGM) 102
+1 Shrinking Storm (SLD) 441
+1 Smile at Death (TDM) 329
+1 Sol Ring (WHO) 245
+1 Spirit Mascot (SOS) 230
+1 Starlight Spectacular (UNF) 28
+3 Swamp (VOW) 400 *F*
+1 Swamp (LTR) 267 *F*
+3 Swamp (MID) 382 *F*
+1 Taunt from the Rampart (LTC) 71
+1 The Black Breath (LTR) 78 *F*
+1 Thrill of Possibility (LTC) 229
+1 Vault of the Archangel (CLB) 927
+1 Welcoming Vampire (LCC) 140
+1 Witch-king, Sky Scourge (LTC) 511 *F*
+1 Zoyowa Lava-Tongue (LCI) 245
+        In
+1 Access Tunnel (OTC) 270
+1 Agent of Stromgald (ALL) 64a
+1 Alesha, Who Laughs at Fate (FDN) 115
+1 All-Out Assault (TDM) 167
+1 Always Watching (FDC) 10
+1 Bog Initiate (INV) 95
+1 Dolmen Gate (LRW) 256
+1 Firebender Ascension (TLA) 137
+1 Goblin Bombardment (MH2) 279
+1 Impact Tremors (PLST) DTK-140
+1 Imperial Recruiter (MH2) 281
+1 Initiates of the Ebon Hand (5ED) 169
+1 Jaxis, the Troublemaker (SNC) 112
+1 Judith, the Scourge Diva (MUL) 45
+1 Mardu Ascendancy (KTK) 185
+1 Mardu Monument (TDM) 245
+1 Master of Cruelties (2X2) 251
+1 Panharmonicon (2X2) 310
+1 Saavik, Stoic Student (TRK) 406
+1 Serra's Blessing (6ED) 42
+1 Skullclamp (PIP) 238
+1 Slip On the Ring (LTR) 31
+1 Solemn Simulacrum (DRC) 138
+1 Tasha Yar, Out of Time (TRK) 384
+1 The Guardian of Forever (TRC) 344
+    Out 
+Masked Meower out 
+Rakdos Cackler out
+High Priest of Penance out 
+Keen Duelist out 
+Mechanized Ninja Cavalry out
+Zoyowa out 
+Imodane's Recruiter out
+Mentor of the Meek out
+Flame-Kin Zealot out 
+Ranger's Firebrand out 
+Golum's Bite out 
+Chaos Warp out 
+Showstopper out 
+Sol Ring out 
+Arcane Signet out
+Call of the Ring out

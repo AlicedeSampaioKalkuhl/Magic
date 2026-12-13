@@ -1,0 +1,145 @@
+    Koll 
+1 Arcane Signet (WHO) 239
+1 Armored Skyhunter (SOC) 138
+1 Auriok Steelshaper (MRD) 4
+1 Auxiliary Boosters (EOE) 5
+1 Axgard Armory (KHM) 250 *F*
+1 Barbed Spike (MH2) 5
+1 Battlefield Forge (C21) 278
+1 Blade of Selves (CLB) 301
+1 Bladegraft Aspirant (ONE) 122
+1 Bladehold War-Whip (ONE) 197
+1 Boots of Speed (AFR) 133
+1 Boros Garrison (C20) 260
+1 Boros Locket (GRN) 231
+1 Boros Signet (CLU) 220
+1 Brass Knuckles (CMM) 372 *F*
+1 Burnished Hart (MOC) 351
+1 Cliffhaven Kitesail (ZNR) 243
+1 Clifftop Retreat (OTC) 278
+1 Command Tower (OTC) 280
+1 Crown of Gondor (LTC) 75
+1 Crystal Slipper (ELD) 119
+1 Cursed Mirror (C21) 50
+1 Dori, Bearer of Friends (HOB) 94
+1 Dwarven Hammer (KHM) 133
+1 Dwarven Mattock (HOB) 172
+1 Dwarven Mine (ELD) 243
+1 Dwarven Reinforcements (KHM) 134
+1 Explorer's Scope (PIP) 231
+1 Fabrication Foundry (LCI) 12
+1 Field of Souls (VOC) 86
+1 Firion, Wild Rose Warrior (FIN) 137 *F*
+1 Forge Anew (LTR) 17
+1 Foundry Inspector (CMR) 310 *F*
+1 Fuming Effigy (STX) 103
+1 Gilded Pinions (SNC) 238
+1 Glimmerlight (DSK) 249
+1 Glittering Stockpile (SNC) 107
+1 Glóin the Mighty / Easy Pickings (HOB) 227 *F*
+1 Gold Pan (OTJ) 242
+1 Goldvein Pick (FDN) 253
+1 Grapeshot (PLST) DDS-16
+1 Helm of Awakening (PLST) VIS-145
+1 Hexgold Hoverwings (ONE) 14
+1 Inspiring Statuary (BRR) 22
+1 Iron Hills Stalwart (HOB) 102 *F*
+1 Jor Kadeen, First Goldwarden (ONE) 332
+1 Kazuul's Toll Collector (2XM) 133
+1 Kemba, Kha Enduring (ONE) 330 *F*
+1 Kíli the Resourceful (HOB) 17
+1 Lightning Greaves (SOC) 350
+1 Mana Tithe (TSR) 26
+1 Masterwork of Ingenuity (PIP) 234
+1 Mister Gutsy (PIP) 136
+1 Mountain (LTR) 279
+2 Mountain (LTR) 278
+3 Mountain (THB) 253
+1 Mountain (TMT) 194
+2 Mountain (UNF) 243
+1 Nahiri, Storm of Stone (WAR) 233
+1 Nahiri, the Unforgiving (ONE) 343 *F*
+1 Neave Blacktalon (SLD) 1031
+1 Open the Armory (SOI) 32
+1 Ornithopter (DMR) 386
+1 Path of Ancestry (PIP) 279
+1 Path to Exile (SS2) 3
+1 Phyrexian Revoker (M15) 225
+1 Pip-Boy 3000 (PIP) 435
+1 Plains (LTR) 263 *F*
+4 Plains (LTR) 262 *F*
+1 Powerstone Engineer (BRO) 20
+1 Pre-War Formalwear (PIP) 21
+1 Ramosian Greatsword (MOM) 159
+1 Raphael, Tough Turtle (TMT) 104
+1 Reyav, Master Smith (CMR) 290
+1 Rograkh, Son of Rohgahh (CMR) 197
+1 Simian Spirit Guide (TSR) 190
+1 Slayers' Stronghold (ONC) 165
+1 Smelting Vat (BRC) 18
+1 Sol Ring (LTC) 284
+1 Solemn Recruit (CLB) 708
+1 Sram, Senior Edificer (AER) 23
+1 Starnheim Courser (KHM) 32
+1 Sunscorched Divide (OTC) 326
+1 Swiftfoot Boots (FDN) 258
+1 Swords to Plowshares (PIP) 173
+1 Talisman of Conviction (WHO) 247
+1 Temple of Triumph (C21) 327
+1 Thought Vessel (CM2) 224
+1 Ticket Tortoise (DFT) 245
+1 Trading Post (LTC) 288
+1 Unexpected Request (FIN) 167
+1 Valor of the Worthy (KHM) 37
+    In 
+1 Ashnod's Altar (CMM) 368
+1 Birgi, God of Storytelling / Harnfel, Horn of Bounty (KHM) 123
+1 Bruenor Battlehammer (AFR) 219
+1 Buried Ruin (EOC) 150
+1 Cathodion (2XM) 237
+1 Cloudstone Curio (RVR) 255
+1 Crimson Kobolds (LEG) 139
+1 Crookshank Kobolds (LEG) 141
+1 Deathrender (CNS) 197
+1 Embercleave (ELD) 120
+1 Fervent Champion (ELD) 124
+1 Fighter Class (AFR) 222
+1 Ghostfire Blade (KTK) 220
+1 Goblin Bombardment (MH2) 279
+1 Impulsive Pilferer (OTC) 171
+1 Infernal Plunge (ISD) 148
+1 Inventors' Fair (KLD) 247
+1 Kobolds of Kher Keep (MB2) 194
+1 Meekstone (7ED) 307
+1 Memnite (SOM) 174
+1 Mjölnir, Hammer of Thor (MSH) 146
+1 Molten Gatekeeper (MH3) 128
+1 Myr Moonvessel (DST) 133
+1 Nahiri, Forged in Fury (MAT) 36
+1 Oswald Fiddlebender (AFR) 28
+1 Paradise Mantle (5DN) 142
+1 Phyrexian Altar (2X2) 311
+1 Plate Armor (AFR) 32
+1 Priest of Urabrask (NPH) 90
+1 Proper Burial (DIS) 16
+1 Puresteel Paladin (CMM) 51
+1 Relic Seeker (CMR) 382
+1 Restoration Specialist (AER) 21
+1 Runaway Steam-Kin (GRN) 115
+1 Sai of the Shinobi (A25) 230
+1 Sensei's Divining Top (2X2) 314
+1 Sevinne's Reclamation (SOC) 170
+1 Shocking Sharpshooter (TDM) 121
+1 Shuko (BOK) 159
+1 Skirk Prospector (DMR) 137
+1 Skullclamp (PLST) MOC-379
+1 Spellbinder (DST) 143
+1 Springleaf Drum (ECL) 260
+1 Starfield Shepherd (EOE) 37
+1 Steelshaper's Gift (CMM) 59
+1 Stoneforge Mystic (2XM) 31
+1 Sunforger (CMR) 473
+1 Sword of Once and Future (MOM) 265
+1 The Dominion Bracelet (EOE) 239
+1 Warrior's Blades (FRA) 163
+1 Weftstalker Ardent (EOE) 169

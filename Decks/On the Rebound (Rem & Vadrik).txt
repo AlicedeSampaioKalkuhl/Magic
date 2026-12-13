@@ -1,0 +1,106 @@
+    Rem Karolus & Vadrik, Astral Archmage 
+1 Angel of Salvation (MOC) 170
+1 Appeal to Eirdu (ECL) 5
+1 Artistic Refusal (MOM) 46
+1 Aziza, Mage Tower Captain (SOS) 174
+1 Bennie Bracks, Zoologist (MKC) 57
+1 Brimstone Vandal (MID) 130
+1 Calamity of Cinders (BLC) 23
+1 Chant of Vitu-Ghazi (MOC) 177
+1 City on Fire (MOM) 135
+1 Clever Concealment (ONC) 5
+1 Collective Inferno (ECL) 132
+1 Command Tower (NCC) 395
+1 Complete the Circuit (MOM) 351
+1 Conclave's Blessing (RAV) 11
+1 Crackleburr (EVE) 100
+1 Cut Short (MOM) 10
+1 Devouring Light (RVR) 15
+1 Electrodominance (TDC) 212
+1 Ephemeral Shields (PLST) M15-11
+1 Exotic Orchard (OTC) 293
+1 Firmament Sage (MID) 53
+1 Flight of Equenauts (MOC) 186
+1 Geist of Saint Traft (VOC) 155
+1 Halo Hopper (MOM) 260 *F*
+1 Hour of Reckoning (PIP) 161
+1 Into the Time Vortex (WHO) 88
+1 Invasion of Segovia / Caetus, Sea Tyrant of Segovia (MOM) 63
+1 Invocation of Saint Traft (SOI) 246
+1 Island (VOW) 270
+5 Island (MID) 270
+5 Island (MID) 271
+1 Joyful Stormsculptor (MOM) 243
+1 Kasla, the Broken Halo (MOC) 4 *F*
+1 Kher Keep (MOC) 411
+1 Knight-Errant of Eos (MOM) 26
+1 Lantern Flare (VOW) 23
+1 Lost in the Maze (MKM) 64
+1 Meeting of Minds (MOM) 66
+1 Mizzium Mortars (CLB) 803
+1 Mizzix's Mastery (OTC) 175
+1 Moonsilver Spear (GN3) 118
+3 Mountain (VOW) 274
+1 Mountain (MID) 274
+1 Mountain (VOW) 274 *F*
+1 Mountain (VOW) 275 *F*
+1 Mountain (VOW) 275
+1 Mountain (MID) 275
+1 Mystic Monastery (PIP) 275
+1 Obsessive Astronomer (MID) 152
+1 Octavia, Living Thesis (OTC) 103
+1 Ojer Pakpatiq, Deepest Epoch / Temple of Cyclical Time (LCI) 67
+1 Paradise Mantle (SLD) 1236 *F*
+1 Peri Brown (WHO) 26
+5 Plains (MID) 268
+1 Plains (VOW) 268
+3 Plains (VOW) 269
+2 Plains (MID) 269 *F*
+1 Prosperous Partnership (NCC) 78
+1 Saint Traft and Rem Karolus (MOC) 9 *F*
+1 Seraph of the Masses (MOC) 205
+1 Shatter the Source (MOM) 164 *F*
+1 Shivan Branch-Burner (MOM) 165
+1 Shuttle Ace (TRK) 36
+1 Smash to Smithereens (MM2) 124
+1 Springleaf Drum (BRR) 55
+1 Stoke the Flames (MOM) 166
+1 Sun-Dappled Celebrant (ECL) 37
+1 Surreal Memoir (2X2) 127
+1 Survival Cache (PLST) IMA-34
+1 Tal Shiar Analyst (TRK) 174
+1 Temple of Enlightenment (NEC) 180
+1 Temple of Epiphany (OTC) 329
+1 Temple of the False God (C20) 319
+1 Temple of Triumph (OTC) 335
+1 Temporal Cleansing (MOM) 80
+1 The Celestus (MID) 252
+1 Transcendent Message (SCH) 16 *F*
+1 Triplicate Spirits (PLST) M15-40
+1 Wicked Slumber (MOM) 84 *F*
+1 Winter, Team Player (FRA) 256 *F*
+1 Zephyr Singer (MOM) 86 *F*
+
+    In 
+1 Angelfire Ignition (MID) 209
+1 Aurelia's Fury (PLST) GTC-144 *F*
+1 Blossoming Calm (MH2) 327 *F*
+1 Cast Through Time (ROE) 55
+1 Component Collector (MID) 43
+1 Distortion Strike (PLST) IMA-52
+1 Everything Comes to Dust (WHO) 19
+1 Halo Fountain (SNC) 15
+1 Into the Night (VOW) 163
+1 Mark of Asylum (CON) 10
+1 Nomads' Assembly (ROE) 39
+1 Olórin's Searing Light (LTC) 503 *F*
+1 Recurring Insight (ROE) 82
+1 Throne of the God-Pharaoh (AKH) 237
+1 To Arms! (RVR) 30
+1 Wand of the Worldsoul (MOC) 20
+1 Winnowing (ECL) 43
+
+    Out 
+Halo Hopper out 
+Into the Time vortex out 
+Moonsilver Spear out 

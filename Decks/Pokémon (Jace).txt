@@ -1,0 +1,122 @@
+Jace with Obosh 
+1 Angel of the Ruins (BRC) 68
+1 Assemble the Legion (ONC) 115
+1 Barrels of Blasting Jelly (TLA) 254
+1 Black Market (C15) 116
+1 Bojuka Bog (MOC) 391
+1 Brainstone (DSC) 242
+1 Brainstorm (SS1) 3
+1 Brainsurge (FRC) 40
+1 Cascade Bluffs (NCC) 390
+1 Chaos Mutation (40K) 111
+1 Chaos Warp (EOC) 49
+1 Colossal Whale (LTC) 186
+1 Command the Stage (FRA) 77
+1 Command Tower (C20) 264
+1 Cursed Mirror (FRC) 49
+1 Darksteel Angel (FRC) 13
+1 Darkwater Catacombs (WHO) 269
+1 Dedicated Commons (FRA) 175
+1 Deploy to the Front (40K) 184
+1 Desolate Mire (OTC) 287
+1 Doomsday Confluence (WHO) 67
+1 Draconic Visitor (FRA) 368
+1 Dungeoneer's Pack (CLB) 312
+1 Endless Evil (CLB) 665
+1 Exotic Orchard (TDC) 360
+1 Fetid Heath (NCC) 401
+1 Flawless Maneuver (FRC) 25
+1 Gideon's Sacrifice (MKC) 68
+1 Hop to It (BLB) 16
+1 Identity Echo (FRA) 87
+1 Inkwell Leviathan (EMA) 56
+1 Innovative Commons (FRA) 182
+1 Island (MOM) 278 *F*
+1 Island (DFT) 282 *F*
+1 Island (FRA) 283 *F*
+1 Island (FRA) 284 *F*
+1 Jace, Mirror Mage (ZNR) 63 *F*
+1 Jace, Reality Sculptor (FRA) 216
+1 Jace's Machinations (FRA) 337
+1 Join the Maestros (SNC) 85
+1 Launch the Fleet (40K) 188
+1 Magnifying Glass (SOI) 258
+1 Memnarch (SLD) 1626
+1 Memorial to Folly (TDC) 377
+1 Mountain (NEO) 290 *F*
+1 Mountain (MOM) 280 *F*
+1 Mountain (FRA) 287 *F*
+1 Murmuring Volume (FRA) 174 *F*
+1 Overlord of the Mistmoors (FRC) 29
+1 Plains (STX) 366 *F*
+1 Plains (DFT) 278 *F*
+1 Plains (FRA) 282 *F*
+1 Plains (FRA) 281 *F*
+1 Ponder (DSC) 73
+1 Portent (C18) 97
+1 Preordain (CMR) 84
+1 Proteus Staff (FRC) 59
+1 Pyramid of the Pantheon (AKH) 235
+1 Realm-Cloaked Giant / Cast Off (WOC) 71
+1 Recruitment Drive (CLB) 38 *F*
+1 Release the Gremlins (PLST) AER-96
+1 Rugged Prairie (BLC) 327
+1 Secure the Wastes (PIP) 171
+1 Serra's Emissary (FRC) 32
+1 Shard of the Void Dragon (40K) 56
+1 Shroudstomper (DSK) 233
+1 Skycloud Expanse (BLC) 332
+1 Sol Ring (CLB) 871
+1 Spread the Sickness (MM2) 98
+1 Starwinder (EOE) 79
+1 Steady Progress (PLST) MM2-58
+1 Stingerquill Annex (FRA) 190
+1 Sunscorched Divide (PIP) 153
+1 Swamp (SPM) 196 *F*
+1 Swamp (LCI) 397 *F*
+1 Swamp (FRA) 286 *F*
+1 Swamp (FRA) 285 *F*
+1 Swords to Plowshares (MIC) 94
+1 Temple of Deceit (DRC) 176
+1 Temple of Enlightenment (TDC) 401
+1 Temple of Epiphany (TDC) 402
+1 Temple of Malice (VOC) 186
+1 Temple of Triumph (BLC) 344
+1 Terror of the Peaks (M21) 164
+1 The Balrog of Moria (LTC) 46
+1 The Balrog, Durin's Bane (LTR) 405 *F*
+1 The Dalek Emperor (WHO) 120
+1 The Dross Pits (ONE) 251
+1 Theorix Annex (FRA) 192
+1 Thraximundar (2X2) 287
+1 Thunder Dragon (CLB) 810
+1 Vat Emergence (ONE) 112
+1 Vivisurgeon's Insight (ONE) 77
+1 Vraska, Soul of Stone (FRA) 277
+1 Way of the Cryomancer (FRA) 223 *F*
+1 Way of the Mind Sculptor (FRA) 224
+1 Way of the Warlord (FRA) 255
+1 Whisper of the Dross (ONE) 117
+1 Workshop Elders (BRC) 102
+    In 
+1 Brash Taunter (DSC) 161
+1 Divergent Transformations (CMM) 216
+1 Fatehold Annex (FRA) 177
+1 Flux Channeler (CMM) 847
+1 Ghostly Prison (SOC) 146
+1 Gisela, Blade of Goldnight (MKC) 211
+1 Ichormoon Gauntlet (ONE) 56
+1 Kaervek the Merciless (2X2) 236
+1 Karn's Bastion (EOC) 163
+1 Lindblum, Industrial Regency / Mage Siege (FIN) 285
+1 Lukka, Coppercoat Outcast (PIKO) 125p
+1 Meticulous Commons (FRA) 184
+1 Moonlit Meditation (EOE) 69
+1 Nekusar, the Mindrazer (C13) 201
+1 Nicol Bolas, Dragon-God (RVR) 205
+1 Oath of Teferi (DOM) 200
+1 Propaganda (MSC) 151
+1 Sanctum Lurker (FRA) 64
+1 Vronos, Masked Inquisitor (CMM) 729
+1 Yennett, Cryptic Sovereign (CMM) 363
+    Out 

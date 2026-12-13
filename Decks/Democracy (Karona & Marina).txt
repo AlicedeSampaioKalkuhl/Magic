@@ -1,0 +1,92 @@
+    Marina Vendrel & Karona, the False God 
+1 Aragorn, King of Gondor (LTC) 5
+1 Archivist of Gondor (LTC) 18
+1 Archon of Coronation (NCC) 192
+1 Azure Fleet Admiral (CMR) 58
+1 Balemurk Leech (DSK) 84
+1 Bottomless Pool / Locker Room (DSK) 43
+1 Canal Courier (CN2) 28
+1 Central Elevator / Promising Stairs (DSK) 44
+1 Champions of Minas Tirith (LTC) 10
+1 Charred Foyer / Warped Space (PDSK) 129p
+1 Chief Magistrate of Mercadia (MBC) 35
+1 Court of Ambition (CMR) 114
+1 Court of Ardenvale (WOC) 29
+1 Court of Bounty (CMR) 220
+1 Court of Cunning (CMR) 63
+1 Court of Embereth (WOC) 24
+1 Court of Garenbrig (WOC) 25
+1 Court of Grace (FDC) 21
+1 Court of Ire (LTC) 213
+1 Court of Locthwain (WOC) 23
+1 Court of Vantress (WOC) 22
+1 Cramped Vents / Access Maze (DSC) 17
+1 Creeping Peeper (DSK) 46
+1 Crimson Fleet Commodore (PLST) CMR-171
+1 Crown of Gondor (LTC) 75
+1 Crown-Hunter Hireling (CN2) 50
+1 Custodi Lich (NCC) 244
+1 Dawnglade Regent (CMR) 222
+1 Dazzling Theater / Prop Room (PDSK) 3p
+1 Defiled Crypt / Cadaver Lab (DSK) 91
+1 Denethor, Stone Seer (LTC) 20
+1 Derelict Attic / Widow's Walk (DSK) 93
+1 Dollmaker's Shop / Porcelain Gallery (PDSK) 4p
+1 Emberwilde Captain (CMR) 175
+1 Entity Tracker (DSK) 53
+1 Entourage of Trest (CMM) 285
+1 Éomer, King of Rohan (LTC) 52
+1 Experimental Lab / Staff Room (DSC) 33
+1 Fall from Favor (CMM) 93
+1 Faramir, Steward of Gondor (LTC) 54
+1 Fealty to the Realm (LTC) 21
+1 Fear of Infinity (DSK) 214
+1 Forth Eorlingas! (LTC) 56
+1 Funeral Room / Awakening Hall (DSK) 100
+1 Garrulous Sycophant (CN2) 43
+1 Ghostly Dancers (PDSK) 13p
+1 Ghostly Keybearer (DSK) 61
+1 Ginger, Queen of Sweets (FRC) 14
+1 Glassworks / Shattered Yard (DSK) 137
+1 Grand Entryway / Elegant Rotunda (DSK) 287
+1 Grave Venerations (ECC) 29
+1 Greenhouse / Rickety Gazebo (DSK) 181
+1 Gremlin Tamer (DSK) 215
+1 Infernal Phantom (DSK) 141
+1 Inquisitive Glimmer (DSK) 217
+1 Jared Carthalion, True Heir (CMR) 281
+1 Keeper of Keys (CN2) 34
+1 Keys to the House (DSK) 251
+1 Knights of the Black Rose (CN2) 76
+1 Marchesa's Decree (FDC) 113
+1 Meat Locker / Drowned Diner (DSK) 65
+1 Mirror Room / Fractured Realm (DSK) 337
+1 Moldering Gym / Weight Room (DSK) 190
+1 Oath of Eorl (LTC) 64
+1 Optimistic Scavenger (DSK) 21
+1 Painter's Studio / Defaced Gallery (DSK) 147
+1 Palace Sentinels (CMM) 48
+1 Polluted Cistern / Dim Oubliette (DSC) 23
+1 Protector of the Crown (CN2) 21
+1 Queen Marchesa (OTC) 239
+1 Rampaging Soulrager (DSK) 151
+1 Regal Behemoth (CMM) 316
+1 Restricted Office / Lecture Hall (DSK) 227
+1 Roaring Furnace / Steaming Sauna (DSK) 230
+1 Secret Arcade / Dusty Parlor (DSC) 10
+1 Skullsnap Nuisance (DSK) 234
+1 Skyline Despot (CMM) 254
+1 Smoky Lounge / Misty Salon (DSK) 235
+1 Spiked Corridor / Torture Pit (DSC) 28
+1 Staunch Throneguard (CMR) 344
+1 Surgical Suite / Hospital Room (DSK) 34
+1 Tamiyo, Upriser Crowned (FRC) 11
+1 Thorn of the Black Rose (CMM) 190
+1 Throne of the High City (MSC) 274
+1 Throne Warden (CN2) 25
+1 Ticket Booth / Tunnel of Hate (DSK) 158
+1 Underwater Tunnel / Slimy Aquarium (DSK) 79
+1 Unholy Annex / Ritual Chamber (PDSK) 118p
+1 Unwilling Vessel (DSK) 81
+1 Victor, Valgavoth's Seneschal (DSK) 238
+1 Walk-In Closet / Forgotten Cellar (DSK) 205
