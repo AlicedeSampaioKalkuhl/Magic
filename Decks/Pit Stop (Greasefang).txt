@@ -78,8 +78,8 @@
 2 Swamp (NEO) 287 *F*
 1 Swamp (DMU) 270 *F*
 1 Swamp (THB) 283 *F*
-2 Swamp (THB) 282 *F*
-1 Swamp (SNC) 266 *F*
+2 Swamp (DFT) 274
+1 Swamp (DFT) 274 *F*
 1 Tainted Field (MOC) 429
 1 Terramorphic Expanse (DRC) 179
 1 The Prydwen, Steel Flagship (PIP) 22

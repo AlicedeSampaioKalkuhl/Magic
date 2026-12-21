@@ -28,7 +28,6 @@
 1 Forest (BFZ) 271
 1 Galadhrim Ambush (LTC) 38
 1 Galadhrim Brigade (LTC) 546 *F*
-1 Gilt-Leaf Archdruid (PLST) MOR-124
 1 Greater Good (2XM) 170
 1 Harald, King of Skemfar (KHM) 323
 1 Harvest Season (SCD) 188
@@ -43,10 +42,12 @@
 1 Lluwen, Imperfect Naturalist (ECL) 232 *F*
 1 Lothlórien Blade (LTC) 77
 1 Lys Alana Bowmaster (CMR) 241
+1 Lys Alana Dignitary (ECL) 180
 1 Lys Alana Huntmaster (SLD) 772 *F*
-1 Lys Alana Informant (ECL) 181
+1 Lys Alana Informant (ECL) 181 *F*
 1 Marwyn, the Nurturer (KHC) 68
 1 Moon-Vigil Adherents (ECL) 184
+1 Morcant's Loyalist (ECL) 236
 1 Nadier, Agent of the Duskenel (CMR) 135 *F*
 1 Nadier's Nightblade (CMM) 641
 1 Pact of the Serpent (KHC) 9
@@ -69,7 +70,6 @@
 7 Swamp (KHM) 396
 1 Swamp (ZNR) 273 *F*
 1 Swamp (ZNR) 273
-1 Temple of the False God (C21) 326
 1 Timberwatch Elf (SLD) 780 *F*
 1 Tireless Provisioner (J25) 728
 1 Trystan, Callous Cultivator / Trystan, Penitent Culler (ECL) 291
@@ -91,14 +91,9 @@
 1 Ezuri, Renegade Leader (DDU) 1 *F*
 1 Gilt-Leaf Palace (LRW) 268
 1 Leaf-Crowned Visionary (DMU) 167
-1 Morcant's Loyalist (ECL) 236
 1 Virulent Emissary (ECL) 202
     Out 
-Wren's Run Vanquisher out 
-Lluwen, Imperfect Naturalist out 
-Joraga Visionary out 
-Sagewright Cavalry out 
+Wren's Run Vanquisher out
+Safewright Cavalry out 
 Briarblade Adept out 
-Gild-Leaf Archdruid out 
 Stoic Grove-Guide out
-Temple of the False God out 

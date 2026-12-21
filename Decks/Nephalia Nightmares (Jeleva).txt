@@ -1,4 +1,4 @@
-Jeleva, Nephalia's Scourge
+	Jeleva, Nephalia's Scourge
 1 Access Tunnel (STX) 262
 1 Aqueous Form (CMR) 56
 1 Arcane Heist (OTC) 13
@@ -86,13 +86,10 @@ Jeleva, Nephalia's Scourge
 1 Umbris, Fear Manifest (VOC) 38
 1 Wisdom of Ages (SOS) 368 *F*
 1 Xander's Lounge (SNC) 260
-
 	In 
 1 Brazen Bluff (TRK) 140
 1 The Madcap Jester (MBC) 44
 	Out 
-
-
 	Tokens 
 Construct */* token 
 Demon 3/3 token 	

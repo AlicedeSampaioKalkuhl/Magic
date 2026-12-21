@@ -1,8 +1,8 @@
 	Gisa and Geralf 
+1 Afterlife from the Loam (TDC) 25
 1 Archghoul of Thraben (INR) 95
 1 Army of the Damned (MIC) 106
 1 Ash Barrens (CLB) 880
-1 Awaken the Erstwhile (RNA) 61
 1 Bladestitched Skaab (MID) 212
 1 Bojuka Bog (MIC) 167
 1 Calculating Lich (CLB) 742
@@ -12,7 +12,6 @@
 1 Cleaver Skaab (MIC) 11
 1 Command Tower (OTC) 280
 1 Corpse Harvester (LGN) 62
-1 Crawl from the Cellar (MID) 93 *F*
 1 Crowded Crypt (MIC) 17
 1 Cryptbreaker (DRC) 41
 1 Cryptcaller Chariot (DFT) 80 *F*
@@ -40,10 +39,9 @@
 1 Gray Merchant of Asphodel (C14) 146
 1 Grimgrin, Corpse-Born (MUL) 41
 1 Hancock, Ghoulish Mayor (PIP) 45
-1 Island (STX) 368 *F*
-1 Island (STX) 369 *F*
 3 Island (MID) 381
-1 Jason Bright, Glowing Prophet (PIP) 32
+1 Island (STX) 369 *F*
+1 Island (STX) 368 *F*
 1 Key to the City (C21) 248
 1 Laboratory Drudge (CMR) 78
 1 Lazotep Chancellor (DRC) 117
@@ -59,8 +57,6 @@
 1 Mind Stone (PW21) 5 *F*
 1 Mortuary Mire (MIC) 176
 1 Necroduality (VOW) 70
-1 Overseer of the Damned (MIC) 127
-1 Plague Belcher (DRC) 97
 1 Poppet Stitcher / Poppet Factory (MID) 71
 1 Port of Karfell (KHM) 265
 1 Prophet of the Scarab (DRC) 9
@@ -70,21 +66,25 @@
 1 Rot Hulk (DRC) 98
 1 Secluded Courtyard (LCC) 350
 1 Secrets of the Dead (C19) 95
+1 Sibsig Appraiser (TDM) 56
 1 Stitcher Geralf (MIC) 104
-5 Swamp (VOW) 272
-1 Swamp (VOW) 400 *F*
 3 Swamp (VOW) 400
 3 Swamp (MID) 382
+5 Swamp (VOW) 272
+1 Swamp (FDN) 286
 1 Tainted Isle (MIC) 183
 1 Temple of Deceit (CLB) 922
 1 The Flood of Mars (WHO) 360 *F*
+1 The Ghoul, Gunslinger (SLD) 2448
 1 The Scarab God (SLD) 900
+1 The Sibsig Ceremony (TDM) 340
 1 Tomb Tyrant (MIC) 23
 1 Tormod, the Desecrator (CMR) 155
 1 Transmogrant Altar (BRO) 124 *F*
 1 Unclaimed Territory (MIC) 187
 1 Underground River (BRO) 267 *F*
 1 Unholy Grotto (DRC) 182
+1 Welcome the Dead (TDC) 30
 1 Wilhelt, the Rotcleaver (MIC) 2
 1 Zombie Apocalypse (MIC) 131
 1 Zombie Master (DRC) 46
@@ -113,12 +113,10 @@
 1 Warren Soultrader (MH3) 110
 1 Welcome the Dead (TDC) 30
 	Out 
-Jason Bright, Glowing Prophet out 
-Bladestitched Skaab out 
+Jason Bright, Glowing Prophet out  
 Crawl from the Cellar out 
 Plague Belcher out 
 Hancock, Ghoulish Mentor out 
-Death Baron out 
 
 	Tokens 
 Liliana, Defiant Necromancer Emblem 

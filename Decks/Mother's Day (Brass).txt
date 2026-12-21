@@ -8,8 +8,8 @@ Admiral Beckett Brass
 1 Boarding Party (CMR) 163
 1 Brazen Freebooter (CMR) 164 *F*
 1 Breeches, Brazen Plunderer (CMR) 165
+1 Breeches, Eager Pillager (SLD) 1551
 1 Buccaneer's Bravado (RIX) 96 *F*
-1 Burdened Aerialist (MH2) 38
 1 Canyon Slough (OTC) 275
 1 Captain Howler, Sea Scourge (DFT) 194
 1 Captain Lannery Storm (XLN) 136
@@ -23,7 +23,6 @@ Admiral Beckett Brass
 1 Cutthroat Negotiator (MOC) 127
 1 Daring Saboteur (NCC) 217
 1 Deadeye Brawler (RIX) 155
-1 Departed Deckhand (M19) 49
 1 Desert of the Glorified (DRC) 149
 1 Desolate Lighthouse (CLB) 890
 1 Dimir Aqueduct (MKC) 258
@@ -41,22 +40,23 @@ Admiral Beckett Brass
 1 Forgotten Cave (BLC) 305
 1 Francisco, Fowl Marauder (LCC) 81
 1 Greedy Freebooter (LCI) 109
+1 Gutless Plunderer (FDN) 60
 1 Hazoret's Monument (DMC) 183
 1 Hedron Archive (DMC) 184
 1 Hornswoggle (RIX) 39
 1 Hostage Taker (LCC) 271
-1 Island (DFT) 273 *F*
 1 Island (DFT) 273
+1 Island (DFT) 273 *F*
 1 Island (MOM) 284 *F*
 1 Island (SNC) 274
 1 Izzet Boilerworks (M3C) 350
 1 Izzet Signet (LCC) 306
+1 Jhoira, Weatherlight Corsair (FRC) 8
 1 Kari Zev, Skyship Raider (DMC) 123
-1 Keen Buccaneer (DFT) 48
 1 Lonely Sandbar (LTC) 319
 1 Lookout's Dispersal (XLN) 62 *F*
 1 Magmakin Artillerist (DFT) 137
-1 Malcolm, Keen-Eyed Navigator (CMR) 79
+1 Malcolm, Keen-Eyed Navigator (SPG) 2
 1 Marauding Looter (XLN) 225
 1 March of the Drowned (PLST) XLN-112
 1 Merchant Raiders (LCC) 163
@@ -84,9 +84,10 @@ Admiral Beckett Brass
 1 Spyglass Siren (LCI) 78
 1 Storm Fleet Negotiator (LCC) 78
 1 Storm Fleet Sprinter (RIX) 172
-1 Swamp (DFT) 274 *F*
-2 Swamp (DFT) 274
+1 Swamp (THB) 282 *F*
 1 Swamp (PIP) 321
+1 Swamp (SNC) 266 *F*
+1 Swamp (THB) 283 *F*
 1 Temple of Deceit (WOC) 170
 1 Temple of Epiphany (BLC) 340
 1 Temple of Malice (OTC) 331
@@ -97,16 +98,17 @@ Admiral Beckett Brass
 1 Vanquisher's Banner (LTC) 289
 1 Warkite Marauder (LCC) 179
 1 Zara, Renegade Recruiter (LCC) 297
-    Check 
 
     In 
 1 Admiral's Order (RIX) 31
 1 Angrath, Minotaur Pirate (RIX) 201 *F*
 1 Black Market Connections (LCC) 181
-1 Breeches, Eager Pillager (SLD) 1551
+1 Brass's Bounty (RIX) 94
+1 Brazen Buccaneers (XLN) 134
 1 Broadside Bombardiers (LCC) 86
 1 Captain Ripley Vance (CMM) 209
 1 Captain Vargus Wrath (CMR) 273
+1 Careening Mine Cart (LCI) 247
 1 Coastal Piracy (8ED) 67
 1 Coercive Recruiter (LCC) 222
 1 Daring Piracy (J22) 33
@@ -114,19 +116,25 @@ Admiral Beckett Brass
 1 Deadeye Tracker (XLN) 99
 1 Dire Fleet Captain (XLN) 221
 1 Dire Fleet Daredevil (LCC) 223
-1 Dire Fleet Hoarder (XLN) 102
 1 Don Andres, the Renegade (LCC) 6 *F*
 1 Edward Kenway (ACR) 53
 1 Fiery Cannonade (XLN) 143
+1 Hit the Mother Lode (LCI) 153
 1 Kitesail Larcenist (PLCI) 61p
 1 Kukemssa Pirates (MIR) 71
 1 Lightning-Rig Crew (CMR) 190
 1 Malcolm, Alluring Scoundrel (LCI) 63 *F*
+1 Pirate's Pillage (RIX) 109
+1 Pirate's Prize (XLN) 68
 1 Pitiless Plunderer (LCC) 208
+1 Plundering Pirate (LCI) 160
 1 Ragavan, Nimble Pilferer (MUL) 21 *F*
+1 Reckless Lackey (OTJ) 140
 1 Rishadan Cutpurse (MMQ) 93
 1 Ruin Raider (XLN) 118
 1 Ruthless Knave (XLN) 119
+1 Sailor of Means (RIX) 49
+1 Seekers' Squire (XLN) 121
 1 Shared Animosity (C20) 158
 1 Spectral Sailor (VOC) 114
 1 Talas Explorer (P02) 49
