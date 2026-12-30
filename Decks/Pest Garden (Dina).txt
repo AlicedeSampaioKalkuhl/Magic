@@ -91,12 +91,9 @@ Dina, Essence Brewer
 1 Witherbloom Command (SOC) 339
 1 Woodland Cemetery (SOC) 424
 1 Workshop Warchief (GDY) 5 *F*
-    Check 
-
-    In
+In
 1 Blex, Vexing Pest / Search for Blex (STX) 148
 1 Bloodspore Thrinax (CMM) 276
-1 Bristlebane Battler (ECL) 168
 1 Case of the Trampled Garden (MKM) 156
 1 Daemogoth Titan (STX) 174
 1 Desecration Demon (FDN) 603
@@ -104,24 +101,16 @@ Dina, Essence Brewer
 1 Essenceknit Scholar (SOS) 187
 1 Fangren Firstborn (DST) 75
 1 Foul-Tongue Shriek (DTK) 103
-1 Haruspex (40K) 91
 1 Host of the Hereafter (TDM) 193
-1 Impervious Greatwurm (2X2) 152
 1 Marrow Chomper (ARB) 93
-1 Moonshadow (ECL) 110
-1 Obsessive Pursuit (TLA) 112
 1 Pestilent Cauldron / Restorative Burst (STX) 154
-1 Shredder, Shadow Master (TMC) 20
 1 Tend the Pests (STX) 242 *F*
 1 Valentin, Dean of the Vein / Lisette, Dean of the Root (PLST) STX-161
-1 Within Range (TDC) 32
 1 Worldspine Wurm (DSC) 206
-    Out 
-Triarch Stalker out 
-Infernal Decay out 
-Vicious Rivalry out 
-Immoral Bargain out
-Witherbloom Command out 
-Witherbloom Charm out 
-Workshop Warchief out 
-Glorious Decay out 
+Out 
+Triarch Stalker 
+Infernal Decay 
+Vicious Rivalry 
+Immoral Bargain
+Workshop Warchief 
+Glorious Decay 

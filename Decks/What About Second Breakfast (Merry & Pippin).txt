@@ -87,29 +87,22 @@ Merry, Warden of Isengard & Pippin, Warden of Isengard
 1 Whip of Erebos (THS) 110 *F*
 1 Wicker Picker (UNF) 196 *F*
 1 Woodland Cemetery (LTC) 346
-   In 
+In 
 1 Accomplished Alchemist (STX) 119
 1 Experimental Confectioner (WOE) 314
-1 Gyome, Master Chef (C21) 332
+1 Gyome, Master Chef (SOC) 313
 1 High Market (C15) 289
-1 Inspiring Statuary (BRR) 22
 1 Jungle Hollow (PLST) KTK-235
-1 Karn's Bastion (PWAR) 248p
 1 Krark-Clan Ironworks (5DN) 134
-1 Lita, Little Orphan Amphibian (TMT) 19
-1 Phyrexian Reclamation (TDC) 194
 1 Reluctant Role Model (DSK) 26 *F*
 1 Replicator (TRK) 267
 1 Return from the Wilds (WOE) 181
-1 Sidequest: Catch a Fish / Cooking Campsite (FIN) 31
 1 Sorin of House Markov / Sorin, Ravenous Neonate (MH3) 245
-2 Spot, Felis catus (TRC) 29
+1 Spot, Felis catus (TRC) 29
 1 Supper for Spiders (HOB) 86
-1 The Cabbage Merchant (TLE) 134
 1 The Great Henge (PELD) 161p
-1 Witch's Clinic (C21) 81
 1 Ygra, Eater of All (BLB) 241
-    Out 
+Out 
 Meriadoc Branybuck 
 Esence Warden 
 Bill the Pony 
@@ -119,11 +112,3 @@ Gollum, Obessed Stalker
 Murmuring Bosk
 Greta, Sweettoth Scourge 
 Lobelia, Defender of Bag End 
-    Tokens 
-Bird 
-Food 
-Goat 
-Hafling 
-Soldier 
-Treasure
-Treefolk 

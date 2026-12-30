@@ -99,30 +99,28 @@
 1 Zopandrel, Hunger Dominus (ONE) 315
     In 
 1 Anzrag, the Quake-Mole (MKM) 186
-1 Bontu the Glorified (AKH) 82
 1 D'Vana Tendi, Optimistic Ensign (TRK) 236
 1 Figure of Fable (ECL) 224
-1 Fleet Captain Christopher Pike (TRC) 255
+1 Fleet Captain Christopher Pike (TRC) 41
 1 Hada Spy Patrol (C13) 46
-1 Hazoret the Fervent (AKH) 136
-1 Hazoret, Godseeker (DFT) 133
 1 Hythonia the Cruel (THS) 91
 1 Ioreth of the Healing House (LTR) 56
 1 Isu the Abominable (J22) 12
 1 Lighthouse Chronologist (ROE) 75
-1 Loot, the Pathfinder (DFT) 212
-1 Nog, Ambitious Cadet (TRK) 351
-1 Oketra the True (AKH) 21
-1 Purphoros, Bronze-Blooded (THB) 150
-1 Purphoros, God of the Forge (PLST) THS-135
-1 Rhonas the Indomitable (J22) 719
 1 Samut, Voice of Dissent (AKH) 205
 1 Scrying Sheets (CSP) 149
 1 The Enigma Jewel / Locus of Enlightenment (LCI) 55
 1 Varragoth, Bloodsky Sire (KHM) 309
     Out 
-Aetherflux Reservoir out 
-Hexdrinker out 
-Gretchen Titchwillow out 
-1 Snow-covered Forest out 
+Aetherflux Reservoir 
+Hexdrinker 
+Gretchen Titchwillow 
+Kefnet the Mindful 
+Pharika, God of Affliction 
+Thassa, God of the Sea 
+Erebos, Bleak-Hearted 
+Heliod, God of the Sun
+Nylea, Keen-Eyed 
+Thassa, Deep-Dwelling 
+The World Tree
     Tokens 

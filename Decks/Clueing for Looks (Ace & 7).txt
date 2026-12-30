@@ -103,13 +103,11 @@
 1 Confront the Unknown (SOI) 198
 1 Curious Inquiry (MKM) 51
 1 Data, New Life (TRK) 52
-1 Dr. Beverly Crusher (TRK) 13
 1 Dr. Pulaski, Cynical Clinician (TRC) 13
 1 Inventors' Fair (KLD) 247
-1 K-9, Mark I (WHO) 47
 1 Krark-Clan Ironworks (5DN) 134
 1 Lonis, Genetics Expert (CLU) 37
-1 Merchant of Truth (FDC) 39
+1 Merchant of Truth (MKC) 11
 1 Orb of the Emissary (TRC) 484
 1 Pack Leader (M21) 29
 1 Rampage of the Clans (RNA) 134

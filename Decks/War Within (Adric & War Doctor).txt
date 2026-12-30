@@ -96,21 +96,16 @@
 1 Volatile Fjord (KHM) 273 *F*
 1 Wild-Magic Sorcerer (CLB) 816
 1 World at War (ROE) 172
-    In 
+In 
 1 Angelic Benediction (M13) 4
 1 Ardent Plea (ARB) 1
-1 Cursed Recording (DSK) 131
-1 Dreamtide Whale (MH3) 59
 1 Gemstone Caverns (TSP) 274
-1 Gwen Stacy / Ghost-Spider (SPM) 78
-1 Invisible Force Field (MSC) 19
 1 Mox Tantalite (MH1) 226
-1 Scrying Sheets (CSP) 149
+1 Scrying Sheets (SLD) 1606
 1 Suspend (MH2) 68
 1 Suspend Aggression (SOS) 236
-1 Taigam, Master Opportunist (TDM) 60
 1 The Ozolith (IKO) 237
-    Out 
+Out 
 Swiftfoot Boots out
 Ossification  out
 Circle of Confinement out
@@ -121,11 +116,3 @@ Nomad's Assembly out
 Training Grounds  out
 The Parting of the Ways out
 Abdel Adrian, Gorion's Ward  out
-
-     Tokens 
-Angel 
-Bird 
-Kor Soldier 
-Replicated Ring 
-Soldier 
-Spirit 

@@ -90,69 +90,40 @@
 1 Tazri, Beacon of Unity (ZNR) 44
 1 Tazri, Stalwart Survivor (MAT) 56 *F*
     In 
-1 Aang, Air Nomad (TLE) 265
-1 Allied Reinforcements (OGW) 15
 1 Allied Teamwork (TLE) 213
-1 Appa, the Vigilant (TLE) 62
-1 Bloodbond Vampire (JMP) 209
-1 Captain's Claws (OGW) 162
-1 Drana's Chosen (OGW) 84
-1 Gideon, Ally of Zendikar (BFZ) 29
-1 Hagra Diabolist (ZEN) 95
 1 Harabaz Druid (WWK) 105
-1 Hero of Goma Fada (BFZ) 31
 1 Invasion Tactics (TLA) 183
-1 Jet, Freedom Fighter (TLA) 229
-1 Jet, Rebel Leader (TLE) 78
-1 Join the Ranks (WWK) 9
-1 Jwari Shapeshifter (WWK) 32
-1 Katara, Heroic Healer (TLE) 269
 1 Katara, the Fearless (TLA) 230
-1 Kazandu Blademaster (ZEN) 16
-1 Lantern Scout (BFZ) 37
 1 Match the Odds (TLE) 253
 1 Mina and Denn, Wildborn (ZNC) 94
-1 Munda, Ambush Leader (BFZ) 215
-1 Murasa Pyromancer (ZEN) 139
-1 Resolute Blademaster (BFZ) 218
-1 Retreat to Emeria (ZNC) 20
-1 Smellerbee, Rebel Fighter (TLE) 125
-1 Sokka's Charge (TLE) 66
-1 Suki, Kyoshi Warrior (TLA) 243
 1 Sun Warriors (TLA) 244
-1 Swampbenders (TLE) 65
+1 Swampbenders (TLE) 65 *F*
 1 Tale of Momo (TLE) 86
-1 Talus Paladin (WWK) 21
-1 The Blue Spirit (TLE) 90
-1 Tuktuk Scrapper (WWK) 94
-1 Turntimber Ranger (ZEN) 191
 1 United Front (TLA) 39
-1 Veteran Warleader (BFZ) 221
-1 Zulaport Cutthroat (SOC) 233
     Out 
-Momo, Playful Pet out 
-Compassionate Healer Out 
-Deserter's Disciple out 
-Forecasting Fortune teller out 
-Invasion Reinforcements out 
-Halimar Excavator out 
-Jeong Jeong's Deserters out 
-Ondu War Cleric out 
-Serent Steward out 
-Zada's Commando out 
-Drana's Emissary out 
-Glider Kids out 
-Earth Kingdom Jailer out 
-Katara, Bending Prodigy out 
-Rowdy Snowballers out 
-Sokka, Lateral Strategist out 
-Treetop Freedom Fighters out 
-Cliffhaven Vampire out 
-Kyoshi Warriors out 
-Relief Captain out 
-Spawnbinder Mage out 
-Zulaport Chainmage out 
-Kalastria Nightwatch out 
-Shatterskul Recruit out 
-Tajuru Pathwarden out 
-Appa, Loyal Sky Bison out 
+Momo, Playful Pet  
+Compassionate Healer  
+Deserter's Disciple  
+Forecasting Fortune teller  
+Invasion Reinforcements  
+Halimar Excavator 
+Jeong Jeong's Deserters 
+Ondu War Cleric 
+Serent Steward  
+Zada's Commando
+Drana's Emissary 
+Glider Kids 
+Earth Kingdom Jailer  
+Katara, Bending Prodigy 
+Rowdy Snowballers
+Sokka, Lateral Strategist 
+Treetop Freedom Fighters 
+Cliffhaven Vampire 
+Kyoshi Warriors 
+Relief Captain 
+Spawnbinder Mage 
+Zulaport Chainmage 
+Kalastria Nightwatch 
+Shatterskul Recruit  
+Tajuru Pathwarden  
+Appa, Loyal Sky Bison  

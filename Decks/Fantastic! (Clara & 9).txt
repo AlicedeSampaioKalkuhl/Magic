@@ -1,4 +1,4 @@
-    Clara Oswald & The Ninth Doctor 
+Clara Oswald & The Ninth Doctor 
 1 Adric, Mathematical Genius (WHO) 351
 1 As Foretold (WHO) 1060 *F*
 1 Bessie, the Doctor's Roadster (WHO) 171
@@ -81,42 +81,27 @@
 1 Trenzalore Clocktower (WHO) 1054 *F*
 1 Twilight Prophet (RIX) 88
 1 Venser's Journal (C21) 273
-    In 
+In 
 1 Class-F Shuttlecraft (TRK) 259
-1 Colossal Clone Master (TRC) 250
-1 Cultivator's Caravan (FDN) 670
+1 Colossal Clone Master (TRC) 38
+1 Cultivator's Caravan (DRC) 127
 1 Deep Space 9 (TRK) 263
 1 Dominion Saboteur (TRK) 54
 1 Gray and Adira, Forever Joined (TRK) 238
 1 Mox Tantalite (MH1) 226
 1 Shadow of the Second Sun (MH3) 70
-1 The Eternity Elevator (EOE) 241
 1 Weed-Pruner Poplar (MOR) 83
-    Out 
-Herald of Lesharc out 
-Run for Your Life out 
-Copy Enchantment out 
-As Foretold out 
-Loot Dispute out 
-Tamiyo's Journal out 
-Replication Technique out 
-Sakashima the Imposter out 
-Goblin Assault out 
-Sol Ring out  
-TARDIS out 
-Cursed Mirror out 
-Endless Ranks of Death out 
-    Tokens 
-City's Blessing 
-Clue 
-Dragon (KHM)
-Goblin 
-Powerstone 
-Undercity 
-The Monarch 
-The Ring 
-Thopter 
-Replicated Ring     
-Smaug 
-Treasure 
-Zombie 
+Out 
+Herald of Lesharc  
+Run for Your Life  
+Copy Enchantment  
+As Foretold
+Loot Dispute 
+Tamiyo's Journal  
+Replication Technique  
+Sakashima the Imposter 
+Goblin Assault  
+Sol Ring   
+TARDIS  
+Cursed Mirror  
+Endless Ranks of Death 

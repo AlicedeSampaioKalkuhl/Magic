@@ -83,17 +83,15 @@
 1 Weathered Wayfarer (LTC) 183
 1 White Glove Gourmand (PIP) 124
 1 Zulaport Cutthroat (ZNC) 57
-        In 
+In 
 1 Cosmogrand Zenith (PEOE) 9p
-1 Dr. McCoy, Surly Surgeon (TRK) 14
-1 General Kudro of Drannith (IKO) 187
 1 Hanweir Militia Captain / Westvale Cult Leader (SOI) 21
 1 Jirina Kudro (C20) 8
 1 Jirina, Dauntless General (MAT) 32
 1 Samut, Hazoret's Champion (FRA) 251
         Out 
 Colonel Autumn Out 
-Tergrid, God of Fright out 
+Tergrid, God of Fright 
 Elder Arthur Maxson out 
 Ayara's Oathsworn out 
 Judith, the Scourge Diva out 
@@ -102,6 +100,5 @@ Tymna, the Weaver Out
 Pain Seer out 
 Dark Confidant out 
 Serra Ascendant out 
-Chaplain of Alms out 
-Wwathered Wayfarer out 
+Chaplain of Alms out  
 Rohirrim Lancer out 

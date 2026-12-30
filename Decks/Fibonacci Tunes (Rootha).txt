@@ -89,11 +89,8 @@
 1 Volcanic Salvo (SOC) 259
 1 Volcanic Torrent (SOC) 260
 1 Wisdom of Ages (SOS) 71
-    Check 
-
-    In 
+In
 1 Champion of the Path (ECL) 130
-1 Deem Inferior (MH3) 57
 1 Delightful Discovery (J25) 6
 1 Explosive Singularity (NEO) 140
 1 Full Throttle (DFT) 127
@@ -104,16 +101,13 @@
 1 Savage Beating (CMM) 252
 1 Spectral Denial (TDM) 58
 1 Temporal Trespass (FRF) 55
-1 The Emperor of Palamecia / The Lord Master of Hell (FIN) 219
 1 The Scarlet Witch (MSH) 151
-    Out 
-Redoubled Stormsinger out 
-Goldspan Dragon out 
-Creative Technique out 
-Aether Gale out 
-Replication Technique out 
-Subjugate the Hobbits out 
-Dance with Calamity out 
-bottle-Cap blast out 
-
-
+Out 
+Redoubled Stormsinger 
+Goldspan Dragon 
+Creative Technique 
+Aether Gale 
+Replication Technique 
+Subjugate the Hobbits 
+Dance with Calamity 
+bottle-Cap blast 

@@ -99,57 +99,40 @@ Thranduil, the Elvenking
 In
 1 Argothian Elder (PLST) USG-233
 1 Buried Alive (MH3) 273
-1 Cemetery Tampering (SNC) 69
-1 Dina's Guidance (SOS) 184
 1 Dionus, Elvish Archdruid (J25) 52
 1 Eladamri, Korvecdal (MH3) 149
 1 Elder Druid (6ED) 223
-1 Elrond, Moon-Reader (HOB) 36
-1 Elven Passage (HOB) 181
-1 Entomb (DMR) 426
-1 Fauna Shaman (BRO) 179
-1 Freed from the Real (PLST) SOK-38
 1 Frontier Guide (ZEN) 161
-1 Gifts Ungiven (SS1) 5
 1 Greenseeker (TSP) 198
-1 Iron-Shield Elf (ECL) 108
-1 Izoni, Thousand-Eyed (GRN) 180
-1 Jarad, Golgari Lich Lord (TDC) 293
-1 Krydle of Baldur's Gate (AFR) 226
-1 Lathril, Blade of the Elves (FDN) 349
 1 Leyline of Singularity (GPT) 29
 1 Ripples of Undeath (MH3) 107
 1 Staff of Domination (CMR) 343
-1 Thousand-Year Elixir (C21) 271
-1 Trystan's Command (ECL) 247
-1 Tyvar, Jubilant Brawler (PONE) 218p
 1 Umbral Mantle (PLST) SHM-267
 1 Underrealm Lich (GRN) 211
-1 Woodland Weavemaster (HOB) 143
 Out 
-Arbor Elf out 
-Miara, Thorn of the Glade out 
-Lys Alana Dignitary out 
-Reckless Amplimancer out 
-Stonewood Invoker out 
-Thorn Lieutenant out 
-Sylvan Ranger out 
-Legolas Greenleaf out 
-Llanowar Tribe out 
-Llanowar Visionary out 
-Springbloom Druid out 
-Tireless Provisioner out 
-Elvish Regrower out 
-Legolas, Counter of Kills out
-Safewright Cavalry out 
-Savra, Queen of the Golgari out 
-Sylvan Messenger out 
-Eyeblight Cullers out 
-Broken Bond out 
-Farseek out 
-Nature's Lore out 
-Three Visits out 
-Diresight out 
-Discerning Taste out 
-Funeral Rites out 
-Zombify out 
+Arbor Elf
+Miara, Thorn of the Glade 
+Lys Alana Dignitary 
+Reckless Amplimancer 
+Stonewood Invoker 
+Thorn Lieutenant 
+Sylvan Ranger 
+Legolas Greenleaf  
+Llanowar Tribe  
+Llanowar Visionary  
+Springbloom Druid  
+Tireless Provisioner  
+Elvish Regrower  
+Legolas, Counter of Kills 
+Safewright Cavalry  
+Savra, Queen of the Golgari  
+Sylvan Messenger  
+Eyeblight Cullers  
+Broken Bond  
+Farseek  
+Nature's Lore  
+Three Visits  
+Diresight  
+Discerning Taste
+Funeral Rites 
+Zombify  

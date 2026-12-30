@@ -1,5 +1,4 @@
-
-
+Amalia
 1 Abiding Grace (MH2) 1
 1 Acolyte of Aclazotz (LCI) 89
 1 Aetherflux Reservoir (KLD) 192
@@ -84,39 +83,18 @@
 1 Vindictive Vampire (RNA) 90
 1 Witch's Clinic (C21) 81
 1 Zulaport Cutthroat (C20) 142
-    Check 
-
-    In 
-1 Abigale, Poet Laureate / Heroic Stanza (SOS) 170
-1 Anodet Lurker (5DN) 101
-1 Archangel's Light (DKA) 1
-1 Auspicious Ancestor (MIR) 3
-1 Brotherhood Patriarch (ACR) 286
-1 Consuming Corruption (MH3) 84
+In 
 1 Cursebreak (AVR) 14
 1 Deathgreeter (GVL) 33
 1 Divine Offering (MBS) 5
-1 Embalmed Ascendant (DFT) 201
 1 Entropic Eidolon (DIS) 45
-1 Fiendish Panda (FDN) 120
-1 Fix What's Broken (SOS) 188
 1 Ghost Council of Orzhova (MM2) 176
 1 Grasping Shadows / Shadows' Lair (LCI) 108
-1 Guardian Automaton (ORI) 227
 1 Hei Bai, Spirit of Balance (TLA) 225
 1 High Market (AFC) 246
-1 Kokusho, the Evening Star (IMA) 95
 1 Light of Promise (M21) 25
 1 Nocturnal Feeder (JMP) 16
-1 Panicked Bystander / Cackling Culprit (VOW) 28
 1 Paraselene (ISD) 26
-1 Pious Evangel / Wayward Disciple (SOI) 34
-1 Profane Memento (M15) 226
-1 Renounce (MMQ) 42
-1 Righteous Cause (CMA) 21
-1 Sentinel's Mark (RNA) 20
-1 Soul's Grace (ALA) 28
 1 Sunbond (BNG) 28
 1 Sunseed Nurturer (ALA) 29
-1 Vengeant Vampire (G18) GP3 *F*
-    Out 
+Out

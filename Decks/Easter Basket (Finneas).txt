@@ -67,9 +67,7 @@
 1 Valley Questcaller (BLB) 36
 1 Vitu-Ghazi, the City-Tree (WOC) 173
 1 Warren Elder (BLB) 37
-        Check 
-
-    In 
+In 
 1 Alive / Well (DGM) 121
 1 Alpha Status (SCG) 110
 1 Appeal / Authority (HOU) 152
@@ -80,35 +78,27 @@
 1 Doubling Chant (M12) 170
 1 For the Common Good (BLB) 172
 1 Forge of Heroes (CMM) 995
-1 Harvestrite Host (BLB) 15
 1 Hazardroot Herbalist (BLB) 174
 1 Hinterland Sanctifier (FDN) 730
 1 Huatli, Radiant Champion (RIX) 159
 1 Hunter's Talent (BLB) 179
-1 Hushwood Verge (DSK) 261
-1 Intrepid Rabbit (BLB) 17
 1 King Harald's Revenge (KHM) 180
-1 Knight of New Alara (DMC) 156
 1 Nature's Way (JMP) 412
 1 Oakhollow Village (BLB) 258
-1 Patchwork Banner (BLB) 247
-1 Pawpatch Recruit (BLB) 187
 1 Remembrance (USG) 34
 1 Stoneforge Masterwork (OGW) 166
-1 Treeguard Duo (BLB) 200
-1 Vivien, Monsters' Advocate (IKO) 175
 1 Warren Warleader (BLB) 38
-    Out 
-Stocking the Pantry out 
-Epic Proportions out 
-Unflinching Courage out 
-Short Bow out 
-Charge Through out 
-Fanatical Strength out 
-Rabbit Response out 
-Overprotect out 
-Longstalk Brawl out 
-Confidence from Strength out 
-Queen Allenal out 
-Merchant of Truth out 
-10 Hare Apparent out 
+Out 
+Stocking the Pantry  
+Epic Proportions 
+Unflinching Courage 
+Short Bow
+Charge Through
+Fanatical Strength 
+Rabbit Response 
+Overprotect
+Longstalk Brawl 
+Confidence from Strength
+Queen Allenal 
+Merchant of Truth
+Hare Apparent

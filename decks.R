@@ -4,6 +4,9 @@ library(viridis)
 library(ggrepel)
 library(ggwordcloud)
 
+build_next <- read.delim("build_next.txt") |> pull(deck)
+sample(build_next,1)
+
 # If you don't wan to edit your decks from within R, you can import any table with the same column names. 
 Decks<-read.csv("Decks.csv",quote="",stringsAsFactors=F,header=T) |>  
   mutate(won=ifelse(is.na(won),0,won),

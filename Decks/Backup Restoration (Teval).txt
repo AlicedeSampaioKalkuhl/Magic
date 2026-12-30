@@ -1,4 +1,4 @@
-    Teval, Arbiter 
+Teval, Arbiter 
 1 Aethersnipe (PLST) MM2-39
 1 Arcane Signet (TDC) 105
 1 Army of the Damned (NCC) 242
@@ -89,56 +89,31 @@
 1 Victimize (NCC) 261
 1 Viscera Seer (CMR) 158 *F*
 1 Zimone and Dina (MOM) 257
-    In 
-1 Bilbo, Thief in the Night (HOB) 33
-1 Cemetery Tampering (DSC) 135
-1 Chaotic Chaotician (SLD) 1394
+In 
 1 Cybernetic Specialist (TRK) 262
-1 Dakmor Salvage (UMA) 240
 1 Daniels, Temporal Agent (TRK) 232
-1 Darkblast (PLST) GK1-51
 1 Dredger's Insight (DFT) 159
-1 Ebondeath, Dracolich (PAFR) 100a *F*
-1 Emet-Selch, Unsundered / Hades, Sorcerer of Eld (FIN) 218
 1 Enigma Eidolon (DIS) 24
 1 Entropic Eidolon (DIS) 45
 1 Eternity Vessel (ZEN) 200
-1 Golgari Thug (PLST) RAV-87
-1 Gravebreaker Lamia (PTHB) 98p
 1 Healing Technique (C21) 63
 1 Hermit Druid (INR) 202
-1 Hogaak, Arisen Necropolis (MH1) 202
 1 Jace, Wielder of Mysteries (WAR) 54
 1 Kishla Village (TDM) 259
-1 Magus of the Will (2XM) 98
 1 Mesmeric Orb (MRD) 204
-1 Monstrify (EVE) 70
-1 Mosswood Dreadknight / Dread Whispers (PWOE) 231p
-1 Muldrotha, the Gravetide (FDN) 243
 1 Neerdiv, Devious Diver (J25) 36
-1 Ninja Teen (TMT) 67
-1 Oathsworn Vampire (J22) 70
-1 Ominous Roost (MID) 65
-1 Platinum Angel (SLD) 496
 1 Platinum Emperion (SOM) 193
 1 Profane Transfusion (CMR) 145
 1 Psychic Drain (RAV) 220
 1 Repay in Kind (ROE) 125
 1 Rootcoil Creeper (MID) 238
-1 Scotty, Miracle Worker (TRK) 79
+1 Scotty, Miracle Worker (TRK) 79 *F*
 1 Sela, Tal Shiar Paradox (TRK) 128
-1 Sidisi, Brood Tyrant (2X2) 276
-1 Six (MH3) 169
 1 Skull Prophet (IKO) 206 *F*
 1 Soul Conduit (NPH) 158
 1 Spitting Image (C21) 229
-1 Sultai Ascendancy (KTK) 203
-1 Syphon Life (MMA) 100
-1 The Endstone (PEOE) 240p
 1 Timeline Culler (EOE) 121
 1 Torrent Elemental (FRF) 56
-1 Uro, Titan of Nature's Wrath (THB) 229
 1 Vash, Freelance Archaeologist (TRK) 255
 1 Vilis, Broker of Blood (SLD) 1567
-1 Whip of Erebos (DSC) 159
-1 Worm Harvest (C18) 194
+Out

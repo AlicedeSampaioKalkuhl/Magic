@@ -93,7 +93,7 @@
 1 Wrathful Raptors (LCC) 88
 1 Zenith Flare (IKO) 217
 1 Zetalpa, Primal Dawn (C21) 112
-    In 
+In 
 1 Archive Trap (ZEN) 41
 1 Astral Slide (ONS) 4
 1 Complicate (ONS) 76
@@ -101,29 +101,15 @@
 1 Decree of Silence (SCG) 32
 1 Deem Worthy (AKH) 127
 1 Djeru's Resolve (AKH) 11
+1 Godzilla, Doom Inevitable (IKO) 375
 1 Hexhaven Battalion (FRA) 12
 1 Lyra, Tolarian Archangel (FRA) 217
 1 Marauding Brinefang (LCI) 64
-1 Mr. Spock, Science Officer
+1 Mr. Spock, Science Officer (TRK) 74 *F*
 1 Raugrin Triome (PIKO) 251p
 1 Seismic Monstrosaur (LCI) 166
 1 Soaring Sandwing (LCI) 35
 1 Tectonic Reformation (C20) 162
-1 The Theorist, Jace Beleren (FRA) 43
 1 Trumpeting Carnosaur (LCI) 171
-1 Yidaro, Wandering Monster (IKO) 141
-1 Zog, Triceraton Castaway (TMT) 111
-
-    Out 
+Out 
 Past in Flames 
-
-    Tokens 
-Angel 
-Bird 
-City's Blessing 
-Dinosaur 
-Dinosaur 
-Dinosaur Cat 
-Shark 
-Soldier 
-Treasure 

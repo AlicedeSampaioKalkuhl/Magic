@@ -95,25 +95,15 @@
 1 Zimone, Quandrix Prodigy (STX) 250
 1 Zulaport Cutthroat (SOC) 233
         In 
-1 Bandit's Haul (OTJ) 240
 1 Death Begets Life (TDM) 176
 1 Deprive (ROE) 59
-1 Doom Weaver (VOC) 34
+1 Emrakul's Messenger (MH3) 61
 1 Footbottom Feast (CMD) 84
-1 Freestrider Lookout (OTJ) 163
 1 Ghost Town (TMP) 318
 1 Gixian Puppeteer (BRO) 99
-1 Hardbristle Bandit (OTJ) 168
-1 Minn, Wily Illusionist (AFC) 16
-1 Nimble Brigand (OTJ) 58
-1 Noble Hierarch (2XM) 177
-1 Ocular Halo (DIS) 28
 1 Overburden (PCY) 39
 1 Pattern of Rebirth (UDS) 115
-1 Sidisi, Regent of the Mire (TDM) 92
-1 Silverquill Command (STX) 232
-1 Sneaky Snacker (MH3) 205
-1 Twitch (WWK) 43
+1 Springheart Nantuko (MH3) 171
 1 Unexpected Results (GTC) 203
         Out 
 Karvek, the Punisher out 

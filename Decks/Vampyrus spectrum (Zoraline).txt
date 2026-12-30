@@ -94,8 +94,7 @@ Zoraline, Cosmos Caller
 1 Unclaimed Territory (40K) 304
 1 Volatile Fault (LCI) 286
 1 Welcoming Vampire (VOW) 287 *F*
-    Check 
-    In 
+In 
 1 Blighted Bat (JMP) 205
 1 Bloodhunter Bat (JMP) 210
 1 Bloodletter of Aclazotz (LCI) 336
@@ -103,20 +102,14 @@ Zoraline, Cosmos Caller
 1 Dreaded Bat-Cloud (HOB) 66
 1 Duskhunter Bat (DDK) 6
 1 Echoing Deeps (LCI) 271
-1 Elspeth, Storm Slayer (TDM) 11
-1 Final Act (M3C) 104
-1 Ghastly Gloomhunter (ZNR) 103
-1 Grasping Shadows / Shadows' Lair (LCI) 108
+1 Final Act (SOC) 213
 1 Grimclaw Bats (DST) 45
 1 Hidden Necropolis (LCI) 275
-1 Leyline of Hope (DSK) 18
-1 Light of Promise (M21) 25
 1 Lunar Convocation (BLB) 223
 1 Lupinflower Village (BLB) 256
 1 Malakir Familiar (JMP) 253
 1 Marrow Bats (C13) 82
 1 Mudflat Village (BLB) 257
-1 Nesting Grounds (NCC) 418
 1 Nocturnal Hunger (BLB) 102
 1 Regal Bloodlord (M19) 222
 1 Sanguine Evangelist (LCI) 34
@@ -126,9 +119,9 @@ Zoraline, Cosmos Caller
 1 Stargaze (BLB) 114
 1 Starseer Mentor (BLB) 233
 1 Tarrian's Journal / The Tomb of Aclazotz (LCI) 126
+1 Timothar, Baron of Bats (LCC) 210
 1 Urza's Cave (MH3) 234
 1 Vampire Bats (GVL) 35
 1 Wax-Wane Witness (BLB) 39
-
-    Out 
+Out 
 all Elspeth cards out 

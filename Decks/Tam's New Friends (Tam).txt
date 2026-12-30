@@ -93,7 +93,6 @@ Deck
 1 Way of the Paradox (FRA) 267 *F*
 1 Way of the Pyromancer (FRA) 254
 1 Way of the Warlord (FRA) 255
-
 In 
 1 Basri Ket (M21) 7
 1 Commodore Guff (CMM) 706 *F*
@@ -111,47 +110,20 @@ In
 1 Rowan, Fearless Sparkmage (ELD) 304
 1 Samut, the Tested (HOU) 144
 1 Teferi's Talent (MOC) 82
-1 Teyo, the Shieldmage (WAR) 32
 1 The Ozolith (PIKO) 237p
 1 Wrenn and Realmbreaker (MOM) 217
-
 Out 
-Sol Ring out
-Reject Imperfection out 
-Unnatural Restoration out 
-Tezzeret's Gambit out 
-Dovin Baan out 
-Grist, the Hunger Tide out 
-Niko Aris out 
-Nissa, Voice of Zendikar out 
-Ral Zarek out 
-Sorin, Lord of Innistrad out 
-Gideon Jura out 
-Jiang Yanggu out 
-Carnivorous Canopy out 
-Whsiper of the Dross out 
-
-
-Tokens 
-Beast (m15)
-Chandra, Torch of Defiance Emblem (kld)
-Copy (gk1)
-Elf Druid (cma)
-Elspeth, Knight-Errant Emblem (med)
-Garruk, Apex Predator Emblem (m15)
-Illusion (xln)
-Mowu (gs1)
-Nightmare (thb)
-Ob Nixilis Reignited Emblem (c19)
-Pirate (xln)
-Plant (c18)
-Servo (war)
-Soldier(m20)
-Sorin, Lord of Innistrad Emblem (dka)
-Tamiyo, Field Researcher Emblem (emn)
-Teferi, Temporal Archmage Emblem (c14)
-Thopter (rna)
-Treasure (c19)
-Vampire (dka)
-Wizard (war)
-Zombie Army (war)
+Sol Ring
+Reject Imperfection
+Unnatural Restoration
+Tezzeret's Gambit 
+Dovin Baan 
+Grist, the Hunger Tide 
+Niko Aris 
+Nissa, Voice of Zendikar 
+Ral Zarek 
+Sorin, Lord of Innistrad  
+Gideon Jura 
+Jiang Yanggu 
+Carnivorous Canopy 
+Whsiper of the Dross 

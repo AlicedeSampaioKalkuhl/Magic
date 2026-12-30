@@ -91,21 +91,16 @@ Felisa, Fang of Silverquil
 1 Unbounded Potential (MH2) 36
 1 Vengeful Townsfolk (OTJ) 37 *F*
 1 Windbrisk Heights (PIP) 315
-    In
+In
 1 Afterlife Insurance (CLU) 23
 1 Blot Out the Sky (STX) 167
 1 Cauldron Haze (EVE) 84
-1 Cosmogrand Zenith (EOE) 9
-1 Deanna Troi, Psychic Counsel (TRK) 11
 1 Dramatic Finale (STX) 180
-1 Imperious Oligarch (RNA) 184
 1 Marionette Apprentice (MH3) 100
 1 Metastatic Evangel (MH3) 35
-1 Orzhov Enforcer (PLST) RNA-79
 1 Seraph of the Scales (CLU) 208
 1 Syr Vondam, Sunstar Exemplar (EOE) 231
 1 Thalisse, Reverent Medium (TDC) 306
 1 Tithe Taker (WOC) 80
 1 Umbral Juke (STX) 89
-    Out 
-
+Out 

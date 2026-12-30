@@ -84,38 +84,23 @@
 1 Walk-In Closet / Forgotten Cellar (DSK) 341
     In 
 1 Blinkmoth Urn (C18) 197
-1 Blunt the Assault (SOM) 113
 1 Chandra, Awakened Inferno (CMM) 875
-1 Chaotic Transformation (DMU) 117
-1 Charred Foyer / Warped Space (DSK) 129
 1 Chimil, the Inner Sun (LCI) 249
 1 Collective Inferno (ECL) 132
-1 Demolition Stomper (KLD) 206
-1 Fanatic of Rhonas (MH3) 152
-1 Fire-Lit Thicket (2XM) 317
-1 Greenhouse / Rickety Gazebo (DSK) 181
-1 Herd Heirloom (TDM) 144
 1 Incandescent Soulstoke (MM2) 119
-1 Indomitable Creativity (AER) 85
-1 Lava Storm (WTH) 110
 1 Lavakin Brawler (M20) 147
-1 Leyline of Vitality (M11) 183
 1 Lifeline (USG) 299
-1 Mana Echoes (2XM) 136
 1 Mana Reflection (2XM) 175
-1 Painter's Studio / Defaced Gallery (DSK) 147
-1 Praetor's Counsel (C14) 209
 1 Rage Reflection (2XM) 139
-1 Ring of the Lucii (FIN) 269
-1 Ruthless Instincts (FRF) 136
 1 Sight of the Scalelords (DTK) 207
 1 Smokebraider (MM2) 125
-1 Spiked Corridor / Torture Pit (DSC) 28
 1 Tangle (INV) 213
 1 Urza's Armor (PLST) USG-313
-1 Wild Magic Surge (CLB) 206
-1 Winds of Qal Sisma (FRF) 147
 1 Zendikar Resurgent (C17) 160
     Out 
-Swiftfoot Boots out
-Lightning Greaves out 
+Swiftfoot Boots
+Lightning Greaves
+Walk-In Closet / Forgotten Cellar
+Glasswords 
+Moldering Gym 
+Warstorm Surge 

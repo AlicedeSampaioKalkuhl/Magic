@@ -79,23 +79,17 @@
 1 Vengeful Rebirth (PLST) MM2-188
 1 Wayward Swordtooth (LCC) 263
 1 Yedora, Grave Gardener (C21) 70
-    Check 
-
-    In 
-1 Captain Kathryn Janeway (TRK) 187
+In 
 1 Captain Michael Burnham (TRK) 143
 1 Case of the Locked Hothouse (MKM) 155
 1 Crash Landing (GPT) 82
 1 Druid Class (AFR) 180
 1 Early Harvest (9ED) 235
-1 Exploration (DMR) 159
 1 Jaheira's Respite (CLB) 238
 1 Loot, Exuberant Explorer (FDN) 106
 1 Lumra, Bellow of the Woods (BLB) 183
 1 Sunspine Lynx (BLB) 155
 1 Weight of Spires (DIS) 78
-1 Wilderness Elemental (C16) 230
 1 Worldsoul's Rage (MKM) 244
-1 Yarus, Roar of the Old Gods (MKM) 245
-    Out 
+Out 
 swap basics for new cards
